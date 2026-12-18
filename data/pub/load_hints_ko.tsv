@@ -1,0 +1,180 @@
+# 로딩 그림 꿀팁 한글(id	쓰는 그림	한글)
+H000	로딩 화면 오른쪽 위 제목	꿀팁:
+H001	MultiPlayer_Capture#1	화살표가 금을 가리킵니다. 금을 챙기면 화살표가 당신의 은신처를 가리킵니다! 다른 사람들을 피해 그곳으로 가져가세요.
+H002	MultiPlayer_Capture#2	누군가 은신처에 금을 숨기면 곧바로 새 금이 나타납니다.
+H003	MultiPlayer_Check#1	체크포인트는 원하는 순서대로 지나가세요. 화살표가 다음 추천 체크포인트로 가는 길을 알려 줍니다.
+H004	MultiPlayer_Check#2	모든 체크포인트를 가장 먼저 통과하면 승리!
+H005	MultiPlayer_Cruise#1	이 모드엔 경계가 없습니다. 마음대로 하세요.
+H006	MultiPlayer_Cruise#2	이 게임 모드에 힌트가 필요할 리는 없겠죠.
+H007	MultiPlayer_Cruise#3	오른쪽 썸스틱을 위로 밀면 점수판을 켜고 끌 수 있습니다.
+H008	MultiPlayer_Hunter#1	한 명은 헌터, 나머지는 사냥감입니다. 헌터는 사냥감과 부딪쳐 헌터로 만듭니다.
+H009	MultiPlayer_Hunter#2	마지막 사냥감이 잡히면 게임이 끝나고, 마지막에 잡힌 사람이 승리합니다!
+H010	MultiPlayer_Stayaway#1	한 명이 토끼를 가집니다. 가지고 있는 동안 점수가 오르니 지키고 싶겠죠. 다른 플레이어는 부딪쳐서 토끼를 빼앗을 수 있습니다.
+H011	MultiPlayer_Stayaway#2	토끼를 가진 플레이어는 화살표가 없고 다른 플레이어를 잠깐만 볼 수 있습니다. 하지만 다른 플레이어는 그를 확실히 봅니다.
+H012	MultiPlayer_Tag#1	한 명이 술래가 됩니다. 시간이 다 되기 전에 다른 플레이어와 부딪쳐 술래를 넘겨야 합니다.
+H013	MultiPlayer_Tag#2	술래만 화살표가 있고, 가장 가까운 플레이어를 가리킵니다. 술래는 지도에서 다른 플레이어를 볼 수 있지만, 다른 플레이어에겐 술래가 깜빡일 때만 보입니다.
+H014	Paris_Blitz_Loading00#1 Washington_Blitz_Loading00#1	시간이 다 되기 전에 모든 체크포인트를 지나면 블리츠 레이스 승리입니다.
+H015	Paris_Blitz_Loading00#2 Paris_Checkpoint_Loading00#2 Washington_Blitz_Loading00#2 Washington_Checkpoint_Loading00#2	노란 화살표는 다음 추천 체크포인트를 가리키는 나침반입니다.
+H016	Paris_Blitz_Loading01#1 Paris_Checkpoint_Loading01#1 Washington_Blitz_Loading01#1	노란 화살표는 다음 추천 체크포인트를 가리킵니다.
+H017	Paris_Blitz_Loading01#2 Paris_Checkpoint_Loading01#2 Washington_Blitz_Loading01#2 Washington_Checkpoint_Loading01#2	작은 화살표는 체크포인트에 가까워지면 어디서 꺾을지 알려 줍니다.
+H018	Paris_Blitz_Loading02#1	체크포인트는 순서 상관없이 달려도 됩니다. 지도에서 모두 찾아 두세요.
+H019	Paris_Blitz_Loading02#2	화살표는 추천 경로를 안내합니다. 무시하면 그다음은 알아서 하셔야죠.
+H020	Paris_Blitz_Loading03#1 Washington_Blitz_Loading03#1	작은 화살표는 도로로만 안내합니다. 무시하고 지름길로 가도 됩니다.
+H021	Paris_Blitz_Loading03#2 Washington_Blitz_Loading03#2	부딪치고 부수며 달려도 괜찮습니다. 차는 버팁니다.
+H022	Paris_Blitz_Loading04#1 Washington_Blitz_Loading04#1	레이스 시간은 고른 차에 따라 정해집니다. 빠른 차면 레이스도 빠르지만...
+H023	Paris_Blitz_Loading04#2 Washington_Blitz_Loading04#2	...가장 빠른 차가 늘 이기는 건 아닙니다.
+H024	Paris_Blitz_Loading05#1 Washington_Blitz_Loading05#1	지름길을 타세요. 도움이 됩니다.
+H025	Paris_Blitz_Loading05#2	긴 직선 구간에선 밟아서 잃은 시간을 만회하세요.
+H026	Paris_Blitz_Loading06#1 Washington_Blitz_Loading06#1	때로는 속도보다 민첩함이 낫습니다.
+H027	Paris_Blitz_Loading06#2	작은 화살표를 잘 보세요. 당신 편입니다.
+H028	Paris_Blitz_Loading07#1	날씨가 험할수록 침착하게.
+H029	Paris_Blitz_Loading07#2	재앙으로 이끄는 것 같아도 체크포인트를 믿으세요.
+H030	Paris_Blitz_Loading08#1	당신보다 작고 움직이지 않는 건 그냥 뚫고 지나가세요.
+H031	Paris_Blitz_Loading08#2	어두워지고 있으니 밤에 대비하세요.
+H032	Paris_Blitz_Loading09#1	잊지 마세요. 체크포인트는 원하는 순서대로 지나도 됩니다!
+H033	Paris_Blitz_Loading09#2	길을 잃으면 지도를 보세요. 도움은 안 될지 몰라도 멋진 지도니까요.
+H034	Paris_Career_00_Loading00#1	초록 원을 지나가며 소포를 받고 배달하세요.
+H035	Paris_Career_00_Loading00#2	마틸다보다 먼저 마지막 소포를 배달하세요.
+H036	Paris_Career_00_Loading01#1	초록 원을 지나가면 소포가 배달됩니다.
+H037	Paris_Career_00_Loading01#2	마지막 소포를 가장 먼저 배달하세요.
+H038	Paris_Career_00_Loading02#1	초록 원을 지나 스벤의 소포를 받으세요. 조심하세요! 깨지기 쉬우니 박살 내면 안 됩니다!
+H039	Paris_Career_00_Loading02#2	스벤이 기다리는 빨간 사각형에 멈춰 소포를 전해 주세요.
+H040	Paris_Career_00_Loading03#1	초록 원을 지나가며 조간신문을 배달하세요.
+H041	Paris_Career_00_Loading03#2	마틸다보다 먼저 마지막 신문을 배달하세요.
+H042	Paris_Career_01_Loading00#1	시간이 다 되기 전에 손님 다섯 명을 태워 목적지에 데려다주세요.
+H043	Paris_Career_01_Loading00#2	손님을 태우거나 내리려면 빨간 사각형에 멈추세요. 멈출 때마다 시간이 늘어납니다.
+H044	Paris_Career_01_Loading01#1	화살표를 따라가면 체크포인트를 도는 추천 경로입니다.
+H045	Paris_Career_01_Loading01#2	체크포인트는 원하는 순서대로 지나세요. 가장 먼저 모두 통과하세요!
+H046	Paris_Career_01_Loading02#1	올레와 잉가를 태워 시간이 다 되기 전에 목적지에 데려다주세요.
+H047	Paris_Career_01_Loading02#2	태우고 내려 주려면 빨간 사각형에 멈추세요. 멈출 때마다 시간이 늘어납니다.
+H048	Paris_Career_01_Loading03#1	시간이 다 되기 전에 경쟁 택시 회사의 손님을 모두 가로채세요.
+H049	Paris_Career_01_Loading03#2	손님을 태우고 내리려면 빨간 사각형에 멈추세요. 멈출 때마다 시간이 늘어납니다.
+H050	Paris_Career_02_Loading00#1	시간이 다 되기 전에 스벤을 버스 터미널에 데려다주세요.
+H051	Paris_Career_02_Loading00#2 Washington_Career_04_Loading01#2	경찰을 피하세요.
+H052	Paris_Career_02_Loading01#1	학생들을 원하는 곳 어디든 데려다주세요.
+H053	Paris_Career_02_Loading01#2	과일은 몸에 좋습니다.
+H054	Paris_Career_02_Loading02#1	시간이 다 되기 전에 클라인만을 태워 호텔에 내려 주세요.
+H055	Paris_Career_02_Loading02#2	태우고 내려 주려면 빨간 사각형에 멈추세요. 멈출 때마다 시간이 늘어납니다.
+H056	Paris_Career_02_Loading03#1	베리웰시 부인을 원하는 곳 어디든 모셔다드리세요.
+H057	Paris_Career_02_Loading03#2	시간이 다 되기 전에 집에 모셔다드리지 않으면 부인이 화를 냅니다.
+H058	Paris_Career_03_Loading00#1	마틸다보다 먼저 금 자루를 모두 챙기세요. 마지막 자루를 챙기면 금고로 가세요.
+H059	Paris_Career_03_Loading00#2	자루는 순서 상관없이 챙겨도 됩니다. 하지만 마지막엔 금고로 가야 합니다.
+H060	Paris_Career_03_Loading01#1	시간이 다 되기 전에 스벤을 버스 터미널로 호송하세요.
+H061	Paris_Career_03_Loading01#2	스벤의 친구들을 조심하세요. 미트볼 식단 중이랍니다.
+H062	Paris_Career_03_Loading02#1	스칸디나비아 사람들의 탐욕스러운 손아귀에서 상을 지켜 운반하세요.
+H063	Paris_Career_03_Loading02#2	스칸디나비아 사람들은 무슨 일이 있어도 피하세요. 질이 나쁩니다.
+H064	Paris_Career_03_Loading03#1	베리웰시 부인의 보석을 순서 상관없이 챙기세요.
+H065	Paris_Career_03_Loading03#2	마지막 보석을 챙기면 시간이 다 되기 전에 부인 댁으로 돌아가세요.
+H066	Paris_Career_04_Loading00#1	무전으로 알려 주는 환자들을 태우세요. 구급대원은 이미 현장에 있습니다.
+H067	Paris_Career_04_Loading00#2	환자를 태운 뒤 병원으로 데려오세요.
+H068	Paris_Career_04_Loading01#1	충돌 현장에서 클라인만의 경호원을 태우세요.
+H069	Paris_Career_04_Loading01#2	시간이 다 되기 전에 경호원을 병원으로 데려오세요.
+H070	Paris_Career_04_Loading02#1	시간이 다 되기 전에 충돌 현장에 도착하세요.
+H071	Paris_Career_04_Loading02#2	서둘러 병원으로 돌아오세요.
+H072	Paris_Career_04_Loading03#1	시간이 다 되기 전에 할머니를 병원에 모셔다드리세요.
+H073	Paris_Career_04_Loading03#2	실패하면 멍드는 게 손가락만이 아닐 겁니다.
+H074	Paris_Career_05_Loading00#1 Washington_Career_05_Loading00#1	무전으로 알려 주는 체포된 범인들을 태우세요. 경찰관은 이미 현장에 있습니다.
+H075	Paris_Career_05_Loading00#2	범인들을 있어야 할 곳, 감옥으로 데려오세요. 고약한 놈들.
+H076	Paris_Career_05_Loading01#1	잉가가 달아나기 전에 추적하세요.
+H077	Paris_Career_05_Loading01#2	잉가의 차가 고철이 될 때까지 들이받아 멈춰 세우세요.
+H078	Paris_Career_05_Loading02#1	경찰관들을 여러 검문소에 태워다 내려 주세요.
+H079	Paris_Career_05_Loading02#2	시간이 다 되기 전에 모든 검문소에 도착하세요.
+H080	Paris_Career_05_Loading03#1	화살표를 따라 모든 체크포인트를 지나세요. 순서는 상관없습니다.
+H081	Paris_Career_05_Loading03#2	리옹의 겁쟁이들에게 진짜 운전이 뭔지 보여 주세요.
+H082	Paris_Career_06_Loading00#1	올레를 따라가되 너무 가까이 붙지 말고 놓치지도 마세요.
+H083	Paris_Career_06_Loading00#2	스칸디나비아 일당의 은신처가 드러날 때까지 계속 미행하세요.
+H084	Paris_Career_06_Loading01#1	스칸디나비아 배신자들을 태우세요. 당신을 기다리는데 몹시 초조해합니다.
+H085	Paris_Career_06_Loading01#2	시간이 다 되기 전에 경찰서로 데려오세요.
+H086	Paris_Career_06_Loading02#1	올레가 클라인만을 트렁크에 실었습니다!
+H087	Paris_Career_06_Loading02#2	올레의 차가 고철이 될 때까지 들이받아 멈춰 세우세요.
+H088	Paris_Checkpoint_Loading00#1 Washington_Checkpoint_Loading00#1	상대보다 먼저 모든 체크포인트를 지나면 체크포인트 레이스 승리입니다.
+H089	Paris_Checkpoint_Loading02#1 Washington_Checkpoint_Loading02#1	체크포인트는 순서 상관없이 지나도 됩니다. 지도에서 모두 찾아 두세요. 상대들도 그럴 겁니다.
+H090	Paris_Checkpoint_Loading02#2 Washington_Checkpoint_Loading02#2	화살표는 추천 경로를 안내합니다. 때로는 더 좋은 길이 있으니 화살표를 무시하는 걸 겁내지 마세요.
+H091	Paris_Checkpoint_Loading03#1 Washington_Checkpoint_Loading03#1	작은 화살표는 도로로만 안내합니다. 무시하고 지름길을 찾아도 됩니다.
+H092	Paris_Checkpoint_Loading03#2 Washington_Checkpoint_Loading03#2	부딪치고 부수며 달리세요. 차는 버팁니다.
+H093	Paris_Checkpoint_Loading04#1 Washington_Checkpoint_Loading04#1	상대들은 당신이 고른 차에 맞춰 차를 고릅니다. 그들이 당신에게 해 주는 친절은 그게 전부일 겁니다.
+H094	Paris_Checkpoint_Loading04#2	실력이 있으면 빠른 차를, 없으면 느린 차를 고르세요.
+H095	Paris_Checkpoint_Loading05#1	상대들은 무자비합니다. 당신도 그래야죠.
+H096	Paris_Checkpoint_Loading05#2	뒤를 조심하세요. 슬그머니 따라붙을지도 모릅니다.
+H097	Paris_Checkpoint_Loading06#1 Washington_Checkpoint_Loading06#1	지름길을 찾으세요. 도움이 됩니다.
+H098	Paris_Checkpoint_Loading06#2 Washington_Checkpoint_Loading06#2	뒤처졌다면 눈에 덜 띄는 길이 선두를 안겨 줄 수도 있습니다.
+H099	Paris_Checkpoint_Loading07#1	때로는 빠른 차로 크게 점프하면 몇 초를 아낄 수 있습니다.
+H100	Paris_Checkpoint_Loading07#2	지하철 길을 쓸 수 있습니다. 이번 레이스만 빼고요.
+H101	Paris_Checkpoint_Loading08#1	상대를 잘 보세요. 당신이 모르는 걸 알지도 모릅니다.
+H102	Paris_Checkpoint_Loading08#2	경쟁이 너무 버거우면 언제든 더 느린 차를 고르면 됩니다.
+H103	Paris_Checkpoint_Loading09#1	뒤에 헤드라이트가 보이면 아마 상대 중 하나일 겁니다.
+H104	Paris_Checkpoint_Loading09#2	사실 저희도 이 팁들을 진지하게 생각하진 않습니다.
+H105	Washington_Blitz_Loading02#1	체크포인트는 순서 상관없이 지나도 됩니다. 지도에서 모두 찾아 두세요.
+H106	Washington_Blitz_Loading02#2	화살표는 추천 경로를 안내합니다. 무시하면 그다음은 알아서 하셔야죠.
+H107	Washington_Blitz_Loading05#2	기억하세요. 작은 화살표는 도로로만 안내합니다! 공원과 숨은 골목은 직접 찾아야 하는 보물입니다.
+H108	Washington_Blitz_Loading06#2	점프로도, 부딪치면서도 결승선까지 갈 수 있습니다.
+H109	Washington_Blitz_Loading07#1	계속 실패하면 다른 차를 써 보세요.
+H110	Washington_Blitz_Loading07#2	친구 집에서 저녁을 얻어먹었으면 꼭 «잘 먹었습니다»라고 하세요.
+H111	Washington_Blitz_Loading08#1	아무리 어려운 레이스도 실수할 여유는 있습니다.
+H112	Washington_Blitz_Loading08#2	점점 어두워집니다. 밤에 대비하세요.
+H113	Washington_Blitz_Loading09#1	공원은 훌륭한 지름길입니다.
+H114	Washington_Blitz_Loading09#2	노란 눈은 먹지 마세요.
+H115	Washington_Career_00_Loading00#1	초록 원을 지나가면 피자가 배달됩니다.
+H116	Washington_Career_00_Loading00#2	안젤리나보다 먼저 피자를 모두 배달하세요. 순서는 상관없습니다.
+H117	Washington_Career_00_Loading01#1	시간이 다 되기 전에 토르텔리니네 피자를 배달하세요. 그 집 앞 빨간 사각형에 멈추세요.
+H118	Washington_Career_00_Loading01#2	안젤리나를 피하세요. 질이 나쁩니다. 피자가 망가지면 레이스는 끝입니다.
+H119	Washington_Career_00_Loading02#1	시간이 다 되기 전에 아주 중요한 고객에게 피자를 가져가세요.
+H120	Washington_Career_00_Loading02#2	빨간 사각형에 멈추면 피자가 배달됩니다.
+H121	Washington_Career_00_Loading03#1	초록 원을 지나가면 피자가 배달됩니다.
+H122	Washington_Career_00_Loading03#2	상대보다 먼저 피자를 모두 배달하세요. 순서는 상관없습니다.
+H123	Washington_Career_01_Loading00#1	렌터카를 모두 목적지까지 몰고, 목적지마다 차를 바꿔 타세요.
+H124	Washington_Career_01_Loading00#2	새 차로 바꿔 타려면 빨간 사각형에 멈추세요. 바꿀 때마다 시간이 늘어납니다.
+H125	Washington_Career_01_Loading01#1	시간이 다 되기 전에 피키 씨를 사고 난 그의 차까지 태워다 주세요.
+H126	Washington_Career_01_Loading01#2	차를 바꿔 타려면 빨간 사각형에 멈추세요.
+H127	Washington_Career_01_Loading02#1	안젤리나보다 먼저 마이클 토르텔리니에게 렌터카를 가져다주세요.
+H128	Washington_Career_01_Loading02#2	초록 원을 지나가면 차가 인도됩니다.
+H129	Washington_Career_01_Loading03#1	렌터카를 인도 장소까지 몰고 가세요.
+H130	Washington_Career_01_Loading03#2	상대보다 먼저 목적지에 도착하세요.
+H131	Washington_Career_02_Loading00#1	마이클 토르텔리니를 역까지 태워다 주세요. 가는 길엔 그의 지시를 따르세요.
+H132	Washington_Career_02_Loading00#2	시계를 잘 보세요. 기차는 기다려 주지 않습니다.
+H133	Washington_Career_02_Loading01#1	종이 울리기 전에 신랑 들러리를 교회에 데려다주세요.
+H134	Washington_Career_02_Loading01#2	안젤리나보다 먼저 도착하지 못하면 결혼식은 취소입니다!
+H135	Washington_Career_02_Loading02#1	스테파노를 태우고 그의 형 마이클 토르텔리니를 미행하세요.
+H136	Washington_Career_02_Loading02#2	마이클에게 너무 가까이 붙지 말되 놓치지도 마세요.
+H137	Washington_Career_02_Loading03#1	피키 씨와 그의 사악한 푸들 플러피를 도그쇼에 데려다주세요.
+H138	Washington_Career_02_Loading03#2	시간이 다 되기 전에 피키 씨를 집에 데려다주세요.
+H139	Washington_Career_03_Loading00#1	손님을 태워 동네를 한 바퀴 돌고 가게로 돌아오세요. 손님을 내리고 새 손님을 태우려면 빨간 사각형에 멈추세요.
+H140	Washington_Career_03_Loading00#2	안젤리나보다 먼저 판매를 끝내세요!
+H141	Washington_Career_03_Loading01#1	마이클을 태우고 드라이브하세요. 그의 지시를 잘 듣고 그대로 따르세요.
+H142	Washington_Career_03_Loading01#2	무슨 일이든 대비하세요. 피자와 폭주까지. 그 순서대로요.
+H143	Washington_Career_03_Loading02#1	영화배우를 태우고 시내를 한 바퀴 도세요. 시키는 대로 하세요. 엄청난 부자니까요.
+H144	Washington_Career_03_Loading02#2	그가 됐다고 하면 그와 차를 멀쩡히 가게로 데려오세요.
+H145	Washington_Career_03_Loading03#1	피키 씨의 차를 시운전하세요.
+H146	Washington_Career_03_Loading03#2	아주 조심하고 부딪치지 마세요! 엄청 망가지기 쉽습니다!
+H147	Washington_Career_04_Loading00#1	마이클의 스턴트 코스에서 모든 체크포인트를 지나세요.
+H148	Washington_Career_04_Loading00#2	다 지나면 마이클의 다른 스턴트맨과 결승선까지 경주하세요.
+H149	Washington_Career_04_Loading01#1	안젤리나와 모든 체크포인트를 도는 경주를 하세요. 체크포인트는 순서 상관없이 지나도 됩니다.
+H150	Washington_Career_04_Loading02#1	조지타운을 지나며 안젤리나를 쫓으세요.
+H151	Washington_Career_04_Loading02#2	안젤리나의 차가 고철이 될 때까지 들이받아 멈춰 세우세요.
+H152	Washington_Career_04_Loading03#1	다른 스턴트 운전사들과 모든 체크포인트를 도는 경주를 하세요.
+H153	Washington_Career_04_Loading03#2	모든 체크포인트를 가장 먼저 지나세요. 아니면 마이클이 치즈를 던질 겁니다.
+H154	Washington_Career_05_Loading00#2	범인들을 경찰서로 데려오면 철창에 넣겠습니다.
+H155	Washington_Career_05_Loading01#1	시간이 다 되기 전에 스테파노와 마이클을 찾으세요.
+H156	Washington_Career_05_Loading01#2	누가 다치기 전에 무슨 수를 써서든 스테파노를 멈춰 세우세요.
+H157	Washington_Career_05_Loading02#1	상관의 지시를 따르세요. 그가 신호를 추적하고 있습니다.
+H158	Washington_Career_05_Loading02#2	시간이 다 되기 전에 신호의 출처를 찾으세요.
+H159	Washington_Career_05_Loading03#1	화살표를 따라 가장 가까운 영화배우에게 가서 멈추도록 설득하세요.
+H160	Washington_Career_05_Loading03#2	시간이 다 되기 전에 영화배우들을 데려오세요.
+H161	Washington_Career_06_Loading00#1	시간이 다 되기 전에 랑데부 장소로 가세요.
+H162	Washington_Career_06_Loading00#2	랑데부에 카메라 가져가는 걸 잊지 마세요.
+H163	Washington_Career_06_Loading01#1	스테파노가 잘나가는 제작자와 랑데부한다고 믿는 곳으로 그를 태워다 주세요.
+H164	Washington_Career_06_Loading01#2	중요한 랑데부니 늦지 마세요.
+H165	Washington_Career_06_Loading02#1	최고의 랑데부 스타일로 잘나가는 제작자를 쫓으세요.
+H166	Washington_Career_06_Loading02#2	들이받으며 랑데부해서 그를 멈춰 세우세요.
+H167	Washington_Checkpoint_Loading01#1	노란 화살표는 다음 체크포인트를 가리킵니다.
+H168	Washington_Checkpoint_Loading04#2	실력이 있으면 빠른 차를, 없으면 느린 차를 고르세요. 상대들은 당신의 선택에 맞춥니다.
+H169	Washington_Checkpoint_Loading05#1	날씨가 험할 땐 침착해야 합니다.
+H170	Washington_Checkpoint_Loading05#2	뒤를 조심하세요. 상대들은 무자비합니다.
+H171	Washington_Checkpoint_Loading07#1	가장 빠른 차가 늘 이기는 건 아닙니다.
+H172	Washington_Checkpoint_Loading07#2	미로 같은 레이스라면 체크포인트를 도는 길이 여러 가지라는 뜻입니다.
+H173	Washington_Checkpoint_Loading08#1	급커브에선 차를 안정시키세요. 뒤집히면 곤란하니까요.
+H174	Washington_Checkpoint_Loading08#2	추워지고 있습니다. 겨울이 코앞입니다.
+H175	Washington_Checkpoint_Loading09#1	이 화면들 참아 준 롭에게 앤디가 안부를.
+H176	Washington_Checkpoint_Loading09#2	저희 레이스 이름들, 꽤 재치 있지 않나요?
+X001	Paris_Career_05_Loading00 설명 상자(글 파일에 없음)	그냥 놀려 주고 싶어서, 여기엔 예상과 전혀 다른 글을 넣었습니다.
+X002	Paris_Career_05_Loading00 지도 위 빨간 도장	(그대로 둠 — 하스피 12-17 «도장은 그대로»)

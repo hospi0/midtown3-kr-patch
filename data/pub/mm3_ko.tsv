@@ -1,0 +1,2963 @@
+# 게임 글 한글(id	SID	한글) — 원문은 빠짐
+id	SID	KO
+L1_0001	SID_ERROR	오류!
+L1_0002	SID_LANGUAGE	한국어
+L1_0003	SID_PRESS_START	START를 눌러 시작
+L1_0004	SID_DISCLAIMER	경고: 이 게임에 묘사된 차량 주행은 현실과 다를 수 있으며 실제로는 위험할 수 있습니다. 실제 도로에서는 이러한 주행 동작을 따라 하지 마십시오.
+L1_0005	SID_COPYRIGHT	저작권 및 상표는 각 소유자의 자산입니다.
+L1_0006	SID_GAME_TITLE	미드타운 매드니스 3
+L1_0007	SID_CRUISE_TITLE	크루즈
+L1_0008	SID_BLITZ_TITLE	블리츠
+L1_0009	SID_CHECKPOINT_TITLE	체크포인트
+L1_0010	SID_GAMESETUP_TITLE	게임 설정
+L1_0011	SID_CONTROLLERSETUP_TITLE	컨트롤러 설정
+L1_0012	SID_SOUNDSETUP_TITLE	사운드 설정
+L1_0013	SID_CAREER	비밀 임무
+L1_0014	SID_SINGLE_PLAYER	싱글 레이스
+L1_0015	SID_MULTIPLAYER	멀티플레이어
+L1_0016	SID_ONLINE	온라인
+L1_0017	SID_OPTIONS	옵션
+L1_0018	SID_PROFILES	프로필
+L1_0019	SID_BACK	뒤로
+L1_0020	SID_CONTINUE	계속
+L1_0021	SID_RACE_SETUP	레이스 설정
+L1_0022	SID_CRUISE	크루즈
+L1_0023	SID_BLITZ	블리츠
+L1_0024	SID_CHECKPOINT	체크포인트
+L1_0025	SID_MP_MODE_1	골드 쟁탈전
+L1_0026	SID_MP_MODE_2	술래잡기
+L1_0027	SID_MP_MODE_3	헌터
+L1_0028	SID_MP_MODE_4	도망자
+L1_0029	SID_MODE_ANY	모두
+L1_0030	SID_MP_SECONDS_UNTIL_RACE_STARTS	레이스 시작까지 %1초.
+L1_0031	SID_MP_SECONDS_UNTIL_RACE_RESTARTS	레이스 재시작까지 %1초.
+L1_0032	SID_CITY	도시
+L1_0033	SID_RACE_TYPE	레이스 유형
+L1_0034	SID_RACE	레이스
+L1_0035	SID_RACE_AREA	레이스 구역
+L1_0036	SID_TRAFFIC_DENSITY	교통량
+L1_0037	SID_PEDS_DENSITY	보행자 밀도
+L1_0038	SID_COPS_DENSITY	경찰 밀도
+L1_0039	SID_TIME_LIMIT	제한 시간
+L1_0040	SID_GOLD_LIMIT	골드 제한
+L1_0041	SID_GOLD_WEIGHT	골드 무게
+L1_0042	SID_SCORE_LIMIT	점수 제한
+L1_0043	SID_OPPONENTS	상대
+L1_0044	SID_CAR_CLASS	차량 등급
+L1_0045	SID_TEAMS	팀전
+L1_0046	SID_IT_MODE	최초 술래
+L1_0047	SID_HUNTER_MODE	최초 헌터
+L1_0048	SID_DROP_LOCATIONS	보관 장소
+L1_0049	SID_ENVIRONMENT	환경
+L1_0050	SID_LIMIT_NONE	없음
+L1_0051	SID_GOLD_LIMIT_UNITS	%1칸
+L1_0052	SID_TIME_LIMIT_UNITS	%1분
+L1_0053	SID_GOLD_WEIGHT_NONE	없음
+L1_0054	SID_GOLD_WEIGHT_LOW	적음
+L1_0055	SID_GOLD_WEIGHT_HIGH	많음
+L1_0056	SID_CAR_CLASS_HOST	호스트 차량
+L1_0057	SID_CAR_CLASS_FREE	자유
+L1_0058	SID_IT_MODE_HOST	호스트
+L1_0059	SID_IT_MODE_RANDOM	무작위
+L1_0060	SID_DROP_RANDOM	무작위
+L1_0061	SID_DROP_FIXED	고정
+L1_0062	SID_SKILL_LEVEL_SHORT	실력
+L1_0063	SID_SKILL_LEVEL	실력 수준
+L1_0064	SID_SKILL_LEVEL_0	초급
+L1_0065	SID_SKILL_LEVEL_1	중급
+L1_0066	SID_SKILL_LEVEL_2	고급
+L1_0067	SID_SKILL_LEVEL_ANY	모두
+L1_0068	SID_CONNECTION_0	낮음
+L1_0069	SID_CONNECTION_1	평균 이하
+L1_0070	SID_CONNECTION_2	평균
+L1_0071	SID_CONNECTION_3	좋음
+L1_0072	SID_CONNECTION_4	우수
+L1_0073	SID_AREA_RANDOM	무작위
+L1_0074	SID_AREA_UNLIMITED	무제한
+L1_0075	SID_AREA_0_0	개선문 구역
+L1_0076	SID_AREA_0_1	마들렌의 구역
+L1_0077	SID_AREA_0_2	성지
+L1_0078	SID_AREA_0_3	귀스타브의 탑
+L1_0079	SID_AREA_0_4	앵발리드 구역
+L1_0080	SID_AREA_0_5	파리 시테 섬
+L1_0081	SID_AREA_1_0	조지의 동네
+L1_0082	SID_AREA_1_1	포기 보텀
+L1_0083	SID_AREA_1_2	올드타운
+L1_0084	SID_AREA_1_3	타이들 베이슨
+L1_0085	SID_AREA_1_4	더 몰
+L1_0086	SID_AREA_1_5	더 힐
+L1_0087	SID_GAME_SETUP	게임 설정
+L1_0088	SID_VIEW_SETUP	화면 설정
+L1_0089	SID_CONTROLLER_SETUP	컨트롤러 설정
+L1_0090	SID_SOUND_SETUP	사운드 설정
+L1_0091	SID_TRACK_RECORDS	기록
+L1_0092	SID_CREDITS	크레딧
+L1_0093	SID_DEMOS	게임 데모
+L1_0094	SID_TIME_OF_DAY	시간대
+L1_0095	SID_TOD_DAY	정오
+L1_0096	SID_TOD_NIGHT	밤
+L1_0097	SID_TOD_DAWN	아침
+L1_0098	SID_TOD_DUSK	저녁
+L1_0099	SID_WEATHER	날씨
+L1_0100	SID_WEATHER_CLEAR	맑음
+L1_0101	SID_WEATHER_RAIN	비
+L1_0102	SID_WEATHER_SNOW	눈
+L1_0103	SID_SEASON	계절
+L1_0104	SID_SEASON_SPRING	봄
+L1_0105	SID_SEASON_SUMMER	여름
+L1_0106	SID_SEASON_AUTUMN	가을
+L1_0107	SID_SEASON_WINTER	겨울
+L1_0108	SID_DENSITY_NONE	없음
+L1_0109	SID_DENSITY_VERY_LIGHT	매우 적음
+L1_0110	SID_DENSITY_LIGHT	적음
+L1_0111	SID_DENSITY_MEDIUM	보통
+L1_0112	SID_DENSITY_HEAVY	많음
+L1_0113	SID_DENSITY_VERY_HEAVY	매우 많음
+L1_0114	SID_MPH	mph
+L1_0115	SID_KPH	kph
+L1_0116	SID_CAR_TOPSPEED	최고 속도
+L1_0117	SID_CAR_ACCELERATION	가속력
+L1_0118	SID_CAR_MASS	무게
+L1_0119	SID_CAR_HANDLING	핸들링
+L1_0120	SID_CAR_DURABILITY	내구성
+L1_0121	SID_EDIT_LICENSEPLATE	번호판 편집
+L1_0122	SID_TRANSMISSION	변속기
+L1_0123	SID_TRANSMISSION_AUTOMATIC	자동
+L1_0124	SID_TRANSMISSION_MANUAL	수동
+L1_0125	SID_CITY_1	파리
+L1_0126	SID_CITY_2	워싱턴 DC
+L1_0127	SID_CITY_SHORT_1	파리
+L1_0128	SID_CITY_SHORT_2	DC
+L1_0129	SID_CITY_ANY	모두
+L1_0130	SID_TEAM_1	블루 팀
+L1_0131	SID_TEAM_2	레드 팀
+L1_0132	SID_PLAYER_X	플레이어 %1
+L1_0133	SID_CAREER_STATUS	커리어 현황
+L1_0134	SID_CAREER_JOB_DESCRIPTION	정보
+L1_0135	SID_CAREER_MISSION_DESCRIPTION	간단 브리핑
+L1_0136	SID_LBT_SELECT_PROFILE	프로필 선택
+L1_0137	SID_LBT_PROFILES	프로필
+L1_0138	SID_LBT_PLAYLIST	플레이리스트
+L1_0139	SID_LBT_MP_GAMES	게임
+L1_0140	SID_LBT_OL_FRIENDS	친구
+L1_0141	SID_LBT_MP_PLAYERS	플레이어
+L1_0142	SID_LBT_OL_FRIEND_STATUS	상태
+L1_0143	SID_LBT_OL_FEEDBACK	피드백
+L1_0144	SID_LBT_OL_FEEDBACK_CONFIRM	피드백 확인
+L1_0145	SID_LBT_MP_GAME_INFO	게임 정보
+L1_0146	SID_LBT_MP_GAME_STATUS	상태
+L1_0147	SID_LBT_MP_LOBBY	로비 - 플레이어
+L1_0148	SID_VK_DONE	완료
+L1_0149	SID_VK_SHIFT	Shift
+L1_0150	SID_VK_CAPS_LOCK	Caps Lock
+L1_0151	SID_VK_SYMBOLS	기호
+L1_0152	SID_VK_ACCENTS	악센트
+L1_0153	SID_VK_ALPHABET	알파벳
+L1_0154	SID_VK_SPACE	스페이스
+L1_0155	SID_VK_BACKSPACE	백스페이스
+L1_0158	SID_VK_ERROR_TOO_SHORT	프로필 이름은 비워 둘 수 없습니다!
+L1_0159	SID_VK_CREATE_PROFILE	새 프로필의 이름을 입력하세요.
+L1_0160	SID_VK_RENAME_PROFILE	이 프로필의 새 이름을 입력하세요.
+L1_0161	SID_VK_RENAME_HOST	호스트의 이름을 입력하세요.
+L1_0162	SID_VK_LICENCEPLATE_EDIT	플레이어 %1 - 번호판 편집
+L1_0163	SID_PROFILE_CREATE_NEW	새 프로필 만들기
+L1_0164	SID_PROFILE_SELECT	프로필 선택
+L1_0165	SID_PROFILE_CREATE	새로 만들기
+L1_0166	SID_PROFILE_DELETE	삭제
+L1_0167	SID_PROFILE_RENAME	이름 변경
+L1_0168	SID_CURRENT_PROFILE	현재 프로필
+L1_0169	SID_PROFILE_SAVING	프로필을 저장하는 중입니다. Xbox 본체의 전원을 끄지 마십시오.
+L1_0170	SID_PROFILE_DELETE_ASK	프로필 "%1"을(를) 삭제하시겠습니까?
+L1_0171	SID_PROFILE_OVERWRITE_ASK	프로필 "%1"이(가) 이미 있습니다. 덮어쓰시겠습니까?
+L1_0172	SID_PROFILE_CREATE_ASK	이 게임을 하려면 플레이어 프로필이 필요합니다. 기본 프로필인 Player1이 만들어졌습니다. 이름을 바꾸시겠습니까? 바꾸고 싶으시죠?
+L1_0173	SID_PROFILE_NO_SPACE	Xbox에 게임을 저장할 여유 블록이 부족합니다. 플레이하려면 블록을 %1개 이상 더 확보해야 합니다. A 버튼을 눌러 블록을 확보하세요.
+L1_0174	SID_PROFILE_NO_SPACE_ON_CREATE	Xbox에 새 프로필을 저장할 여유 블록이 부족합니다. 블록을 %1개 이상 더 확보해야 합니다. 블록을 확보하시겠습니까?
+L1_0175	SID_PROFILE_DAMAGED_ASK	프로필 "%1"이(가) 손상되어 불러올 수 없습니다. 프로필을 삭제하시겠습니까?
+L1_0176	SID_PROFILE_TOO_MANY	표시할 수 있는 프로필 수(최대 50개)를 초과했습니다. 프로필을 %1개 삭제해 주세요. 계속하려면 A 버튼을 누르세요.
+L1_0177	SID_PROFILE_TOO_MANY_ON_CREATE	표시할 수 있는 프로필 수(최대 50개)를 초과했습니다. 새 프로필을 만들기 전에 프로필을 %1개 삭제해 주세요. 계속하려면 A 버튼을 누르세요.
+L1_0178	SID_PROFILE_BASENAME	플레이어
+L1_0179	SID_PROFILE_BASESAVENAME	프로필: 
+L1_0180	SID_PROFILE_CARS	차량: %1/%2
+L1_0181	SID_PROFILE_BLITZ	블리츠: %1/%2
+L1_0182	SID_PROFILE_CHECKPOINT	체크포인트: %1/%2
+L1_0183	SID_PROFILE_UNEMPLOYED	무직
+L1_0184	SID_PROFILE_COMPLETED	비밀 임무 완료
+L1_0185	SID_HIGHSCORE_BASSAVENAME	최고 점수
+L1_0186	SID_HIGHSCORE_DAMAGED_ASK	최고 점수 데이터가 손상되어 불러올 수 없습니다. A 버튼을 눌러 최고 점수를 초기화하세요.
+L1_0187	SID_BEST_TIME_PLAYER	내 최고 기록:
+L1_0188	SID_BEST_TIME_EVER	역대 최고 기록:
+L1_0189	SID_SETUP_RESTORE_DEFAULT	기본 설정 복원
+L1_0190	SID_OFT_CAREER	도시가 당신을 필요로 합니다. 독일 레이싱 스타와 이탈리아 영화 제작자가 일상인, 상상할 수 있는 가장 짜릿한 일자리에 지원하세요.
+L1_0191	SID_OFT_SINGLE_RACE	시간 또는 상대와 경쟁하거나, 시내를 크루즈로 돌아다녀 보세요.
+L1_0192	SID_OFT_MULTIPLAYER	다양한 멋진 게임 모드에서 친구 및 적과 대결하거나 온라인으로 즐기세요.
+L1_0193	SID_OFT_OPTIONS	게임 설정을 조정하고, 크레딧, 게임 데모, 미드타운 매드니스 보너스 영상을 볼 수 있습니다.
+L1_0194	SID_OFT_PROFILES	프로필을 선택하거나 편집하세요. 안 해도 되고요.
+L1_0195	SID_OFT_SIGN_IN	Xbox Live에 로그인해서 게임할 준비가 되었음을 세상에 알리세요.
+L1_0196	SID_OFT_SIGN_OUT	Xbox Live에서 로그아웃합니다. 하지만 곧 다시 오세요!
+L1_0197	SID_OFT_GAME_SETUP	게임 설정을 변경합니다.
+L1_0198	SID_OFT_CONTROLLER_SETUP	컨트롤러 구성과 진동 옵션을 설정합니다.
+L1_0199	SID_OFT_VIEW_SETUP	화면 옵션을 변경합니다.
+L1_0200	SID_OFT_SOUND_SETUP	볼륨을 조절하고 사용자 플레이리스트를 편집합니다.
+L1_0201	SID_OFT_TRACK_RECORDS	기록을 확인합니다. 너무 민망하지만 않다면요.
+L1_0202	SID_OFT_CREDITS	게임 크레딧을 봅니다. 부탁드립니다.
+L1_0203	SID_OFT_DEMOS	다른 게임의 데모를 봅니다. 지금 하는 게임이 뭔지는 잊지 마세요!
+L1_0204	SID_OFT_OPT_UNITS	미터법(kph)과 야드파운드법(mph)을 전환합니다.
+L1_0205	SID_OFT_OPT_SUBTITLES	게임 내 자막을 켜거나 끕니다.
+L1_0206	SID_OFT_OPT_LANGUAGE	게임에서 사용할 언어를 선택합니다.
+L1_0207	SID_OFT_OPT_MAP_ROTATION	게임 내 미니맵 회전을 켜거나 끕니다.
+L1_0208	SID_OFT_OPT_HUD_DETAIL	레이스 중 HUD를 켜거나 끕니다.
+L1_0209	SID_OFT_OPT_SCORES	플레이어 점수 목록을 켜거나 끕니다.
+L1_0210	SID_OFT_OPT_CARVOL	차량 볼륨을 조절합니다.
+L1_0211	SID_OFT_OPT_MUSICVOL	음악 볼륨을 조절합니다. 볼륨 좀 높여 보세요.
+L1_0212	SID_OFT_OPT_ENVVOL	환경음 볼륨을 조절합니다.
+L1_0213	SID_OFT_OPT_SFXVOL	효과음 볼륨을 조절합니다. 충돌 소리 같은 것들요.
+L1_0214	SID_OFT_OPT_VOVOL	음성 볼륨을 조절합니다. 배우들은 무시하세요. 신경도 안 쓸걸요.
+L1_0215	SID_OFT_OPT_PLAYLIST	내가 추출한 음악으로 플레이리스트를 편집할 수 있게 합니다.
+L1_0216	SID_OFT_SRT_CRUISE	아무 차나 타고 도시를 둘러보세요. 무엇을 발견하게 될지 아무도 모릅니다!
+L1_0217	SID_OFT_SRT_BLITZ	좋아하는 차로 시간과 경쟁하세요. 레이스 시간은 선택한 차량에 따라 조정됩니다.
+L1_0218	SID_OFT_SRT_CHECKPOINT	경쟁자보다 먼저 결승선을 통과하세요. 상대 차량은 내 차량에 맞춰 정해지므로, 내가 빠르면 상대도 빠릅니다.
+L1_0219	SID_OFT_MPT_CRUISE	친구와 함께 도시를 마음껏 휘저어 보세요. 시간 제한도, 파손으로 인한 탈락도 없이 당신과 도시뿐입니다.
+L1_0220	SID_OFT_MPT_CHECKPOINT	이번에는 혼자가 아닙니다. 경쟁자보다 먼저 결승선을 통과하세요. 본때를 보여 주세요.
+L1_0221	SID_OFT_MPT_GOLD	금 자루를 챙겨 다른 사람이 가로채기 전에 은신처에 숨기세요! 금을 가장 많이 숨긴 플레이어 또는 팀이 승리합니다!
+L1_0222	SID_OFT_MPT_IT	한 명이 술래 표식을 가지고 시작하며, 시간이 다 되기 전에 넘겨야 합니다. 못 넘기면 탈락입니다! 마지막까지 달린 차량이 승리합니다. 팀전에서는 더욱 지독해집니다.
+L1_0223	SID_OFT_MPT_RABBIT	토끼를 잡아 최대한 오래 도망 다니세요! 토끼를 가지고 있으면 점수가 오르고, 최고 점수를 얻은 사람이 승리합니다! 팀전에서 말도 안 되게 잘 어울립니다.
+L1_0224	SID_OFT_MPT_HUNTER	한 명은 헌터이고 나머지는 사냥감입니다. 헌터는 사냥감을 잡으러 나서고, 잡힌 사냥감은 차례로 헌터가 됩니다. 마지막까지 잡히지 않은 사냥감이 승리합니다.
+L1_0225	SID_OFT_MT_SPLITSCREEN	Xbox 본체 한 대로 친구와 대결하세요. 화면을 분할하니까 됩니다.
+L1_0226	SID_OFT_MT_SYSTEM_LINK	Xbox를 로컬 네트워크에 연결해서 누가 최고인지 친구들에게 보여 주세요.
+L1_0227	SID_OFT_MT_ONLINE	온라인으로 접속하세요! 덤빌 테면 덤벼 보라고요!
+L1_0228	SID_OFT_PRF_SELECT	기존 프로필을 선택하고 이전 게임을 이어서 합니다.
+L1_0229	SID_OFT_PRF_NEW	새 프로필을 만들고 처음부터 게임을 시작합니다.
+L1_0230	SID_OFT_PRF_RENAME	프로필 이름을 변경합니다. 지금 이름이 지겹다면요.
+L1_0231	SID_OFT_PRF_DELETE	프로필을 삭제합니다. 그냥 날려 버리세요. 묵은 것은 보내고 새것을 맞이하는 거죠.
+L1_0232	SID_OFT_WEATHER	날씨 설정을 변경합니다.
+L1_0233	SID_OFT_TIME	시간대를 변경합니다.
+L1_0234	SID_OFT_SEASON	계절을 변경합니다. 풋볼 시즌 얘기가 아니에요.
+L1_0235	SID_OFT_OPPONENTS	경쟁할 상대의 수를 선택합니다.
+L1_0236	SID_OFT_RACE	원하는 체크포인트 레이스를 선택합니다.
+L1_0237	SID_OFT_PEDS_DENSITY	도시의 보행자 밀도를 변경합니다. 걱정 마세요, 방해되진 않을 겁니다.
+L1_0238	SID_OFT_AMBIENT_DENSITY	도시의 교통량을 변경합니다. 많을수록 엉망이 됩니다.
+L1_0239	SID_OFT_COPS_DENSITY	도시의 경찰차 수를 조절합니다. 경찰이 많을수록 추격전도 많아집니다.
+L1_0240	SID_OFT_SCORE_LIMIT	정해진 점수에 가장 먼저 도달한 사람이 승리합니다.
+L1_0241	SID_OFT_TIME_LIMIT	제한 시간이 끝났을 때 금을 가장 많이 숨긴 팀 또는 플레이어가 승리합니다! 시간 제한을 원하지 않으면 '없음'으로 설정하세요.
+L1_0242	SID_OFT_GOLD_LIMIT	정해진 양의 금을 가장 먼저 모은 팀 또는 플레이어가 승리합니다! 금 제한을 원하지 않으면 '없음'으로 설정하세요.
+L1_0243	SID_OFT_GOLD_WEIGHT	금의 무게가 차량 성능에 미치는 영향을 조절합니다.
+L1_0244	SID_OFT_ENVIRONMENT	날씨가 마음에 안 드나요? 그럼 직접 만드세요!
+L1_0245	SID_OFT_INITIAL_IT	스포츠맨십 넘치는 호스트라면 술래 표식을 가지고 시작합니다. 아니라면 레이스 시작 시 누구에게든 주어질 수 있습니다. 당신도 포함해서요.
+L1_0246	SID_OFT_RACE_AREA	도시를 막아 주는 레이스 구역을 선택하세요. 강력히 추천합니다.
+L1_0247	SID_OFT_CAR_CLASS	모든 플레이어의 차량 선택을 내가 레이스에 사용하는 차량으로 제한하려면 여기에서 설정할 수 있습니다.
+L1_0248	SID_OFT_USE_TEAMS	팀을 이뤄 공동의 승리를 노리거나, 팀 없이 홀로 싸우세요.
+L1_0249	SID_OFT_DROP_LOCATIONS	금을 매번 고정된 장소에 숨기거나, 숨기는 지점을 매번 무작위로 정합니다.
+L1_0250	SID_OFT_INITIAL_HUNTER	헌터로 시작하고 싶다면 그렇게 하세요. 아니라면 플레이어 중 한 명이 무작위로 역할을 맡게 됩니다. 그게 당신일 수도 있고요.
+L1_0251	SID_OFT_QUICK_MATCH	원하는 게임을 빠르게 찾아 바로 달리세요.
+L1_0252	SID_OFT_QM_GAME_TYPE	퀵매치로 즐길 게임 유형을 선택합니다. 무슨 일이든 각오하세요.
+L1_0253	SID_OFT_OPTIMATCH	지금 하고 싶은 게임에 딱 맞는 게임을 찾습니다.
+L1_0254	SID_OFT_OM_GAME_TYPE	옵티매치를 제한할 게임 유형을 선택합니다.
+L1_0255	SID_OFT_OM_CITY	플레이할 도시를 선택합니다.
+L1_0256	SID_OFT_OM_SKILL	검색할 최대 실력 수준을 선택합니다.
+L1_0257	SID_OFT_OM_CAR_CLASS	특정 차량 등급으로 제한된 게임을 찾도록 검색을 변경합니다.
+L1_0258	SID_OFT_CREATE_GAME	Xbox Live에서 미드타운 매드니스 게임을 호스트합니다.
+L1_0259	SID_OFT_FRIENDS	친구를 관리하고 초대장을 확인하는 등의 작업을 할 수 있습니다.
+L1_0260	SID_OFT_RECENT_PLAYERS	방금 함께 플레이한 사람들을 확인하고, 다음 게임을 위해 친구 목록에 추가하세요.
+L1_0261	SID_OFT_APPEAR_OFFLINE	온라인 상태를 유지하면서 보이지 않게 하려면 이 옵션을 켜세요.
+L1_0262	SID_OFT_APPEAR_ONLINE	온라인 상태이며 플레이할 준비가 되었음을 친구들에게 알립니다.
+L1_0263	SID_OFT_DOWNLOAD_CONTENT	미드타운을 더 큰 매드니스로 업그레이드하세요!
+L1_0264	SID_OFT_MP_START_GAME	현재 로그인한 모든 플레이어와 함께 게임을 시작합니다.
+L1_0265	SID_OFT_MP_SETTINGS	게임 설정을 변경합니다.
+L1_0266	SID_OFT_MP_QUIT_GAME_HOST	이 게임을 종료하고 모든 플레이어의 연결을 끊습니다.
+L1_0267	SID_OFT_MP_QUIT_GAME_CLIENT	이 게임을 종료합니다.
+L1_0268	SID_OFT_MP_PLAYERS	이 게임에 참여할 수 있는 플레이어 수를 선택합니다.
+L1_0269	SID_OFT_MP_SKILL	옵티매치 플레이어에게 예상 실력 수준을 알려 주어, 불쌍한 초보자들이 짓밟히지 않게 하세요!
+L1_0270	SID_OFT_MP_INVITE_MODE	누구나 참여할 수 있는 게임으로 할까요? 아니면 친구들만?
+L1_0271	SID_ONFOCUS_HIDEOUT	은신처 발견! 새 차량 스킨을 사용할 수 있습니다!
+L1_0272	SID_SOUND_MUSIC_VOLUME	음악 볼륨
+L1_0273	SID_SOUND_CAR_VOLUME	차량 볼륨
+L1_0274	SID_SOUND_SFX_VOLUME	효과음 볼륨
+L1_0275	SID_SOUND_VO_VOLUME	음성 볼륨
+L1_0276	SID_SOUND_ENV_VOLUME	환경음 볼륨
+L1_0277	SID_SOUND_PLAYLIST_EDIT	플레이리스트 편집
+L1_0278	SID_SOUND_PL_ADD	추가
+L1_0279	SID_SOUND_PL_ADD_ALL	모두 추가
+L1_0280	SID_SOUND_PL_REMOVE	제거
+L1_0281	SID_SOUND_PL_REMOVE_ALL	모두 제거
+L1_0282	SID_SOUND_PLAYLIST	플레이리스트
+L1_0283	SID_SOUND_PL_SOUNDTRACK	사운드트랙
+L1_0284	SID_SOUND_PL_SONG	노래
+L1_0285	SID_SOUND_PL_SELECT	사운드트랙 선택
+L1_0286	SID_OPTION_VOICE_MASK	음성 변조
+L1_0287	SID_OPTION_VM_NONE	사용 안 함
+L1_0288	SID_OPTION_VM_ANONYMOUS	익명
+L1_0289	SID_OPTION_VM_CARTOON	만화 캐릭터
+L1_0290	SID_OPTION_VM_BIGGUY	거구
+L1_0291	SID_OPTION_VM_CHILD	어린이
+L1_0292	SID_OPTION_VM_ROBOT	로봇
+L1_0293	SID_OPTION_VM_DARKMASTER	암흑의 지배자
+L1_0294	SID_OPTION_VM_WHISPER	속삭임
+L1_0295	SID_OPTION_VM_CUSTOM	사용자 지정
+L1_0296	SID_OPTION_VM_CUSTOM_ENERGY	스펙트럼 에너지 가중치
+L1_0297	SID_OPTION_VM_CUSTOM_PITCH	피치 배율
+L1_0298	SID_OPTION_VM_CUSTOM_WHISPER	속삭임 값
+L1_0299	SID_OPTION_VM_CUSTOM_ROBOTIC	로봇 값
+L1_0300	SID_OPTION_VM_CUSTOM_DISABLED	사용 안 함
+L1_0301	SID_OPTION_LANGUAGE	언어
+L1_0302	SID_OPTION_MINIMAP	지도 회전
+L1_0303	SID_OPTION_HUD_DETAIL	HUD
+L1_0304	SID_OPTION_SUBTITLES	자막
+L1_0305	SID_OPTION_SCORES	점수 목록
+L1_0306	SID_OPTION_UNITS	단위 체계
+L1_0307	SID_OPTION_METRIC	미터법(kph)
+L1_0308	SID_OPTION_IMPERIAL	야드파운드법(mph)
+L1_0309	SID_CONTROLLER_PLAYER	플레이어
+L1_0310	SID_CONTROLLER_CONFIG	구성
+L1_0311	SID_CONTROLLER_RUMBLE	진동
+L1_0312	SID_CONTROLLER_PAUSE	일시정지
+L1_0313	SID_CONTROLLER_BRAKE	브레이크 / 후진
+L1_0314	SID_CONTROLLER_ACCELERATE	가속
+L1_0315	SID_CONTROLLER_HORN	경적 / 사이렌
+L1_0316	SID_CONTROLLER_E-BRAKE	비상 브레이크
+L1_0317	SID_CONTROLLER_CAMERA	카메라 시점 변경
+L1_0318	SID_CONTROLLER_LOOK	시선 돌리기
+L1_0319	SID_CONTROLLER_GEAR_UP	기어 올리기
+L1_0320	SID_CONTROLLER_GEAR_DOWN	기어 내리기
+L1_0321	SID_CONTROLLER_STEER	좌/우 조향
+L1_0322	SID_CONTROLLER_MAPZOOM	클릭하여 지도 확대
+L1_0323	SID_CONTROLLER_LIGHT	헤드라이트
+L1_0324	SID_CONTROLLER_RESET	차량 위치 초기화
+L1_0325	SID_CONTROLLER_TOGGLE_TEAM	팀/전체 채팅 전환
+L1_0326	SID_CONTROLLER_LOOK_2	시선 돌리기. 위로 밀면 점수판을 전환합니다.
+L1_0327	SID_CONTROLLER_LOST	플레이어 %1님, 컨트롤러를 포트 %2에 다시 연결해 주세요.
+L1_0328	SID_SPLIT_SCREEN	분할 화면
+L1_0329	SID_SYSTEM_LINK_PLAY	시스템 링크
+L1_0330	SID_ONLINE_PLAY	Xbox Live
+L1_0331	SID_ATTRACT_MODE	데모 - START를 눌러 플레이
+L1_0332	SID_MP_SETTINGS	설정
+L1_0333	SID_MP_QUIT_GAME	게임 종료
+L1_0334	SID_MP_CREATE_GAME	새 게임 만들기
+L1_0335	SID_MP_START_GAME	게임 시작
+L1_0336	SID_MP_LOCALHOST	나
+L1_0337	SID_MP_QUIT_CONFIRM	이 게임을 종료하고 모든 플레이어의 연결을 끊으시겠습니까?
+L1_0338	SID_MP_QUIT_CONFIRM_INVITE	초대를 수락하면 이 게임이 종료되고 모든 플레이어의 연결이 끊어집니다. 계속하시겠습니까?
+L1_0339	SID_MP_QUIT_CONFIRM_JOIN	다른 게임에 참가하면 이 게임이 종료되고 모든 플레이어의 연결이 끊어집니다. 계속하시겠습니까?
+L1_0340	SID_MP_KICK	플레이어 강퇴
+L1_0341	SID_MP_PLAYER_LEFT	%1님이 게임을 나갔습니다!
+L1_0342	SID_MP_PLAYER_JOINED	%1님이 게임에 참가했습니다!
+L1_0343	SID_MP_PLAYER_WRECKED	%1님이 파손으로 탈락했습니다!
+L1_0344	SID_MP_CONNECTING	게임에 연결하는 중...
+L1_0345	SID_MP_CLIENT_KICKED	호스트가 게임에서 강퇴했습니다. 계속하려면 A 버튼을 누르세요.
+L1_0346	SID_MP_CLIENT_HOST_FULL	이 게임 세션은 더 이상 사용할 수 없습니다. 계속하려면 A 버튼을 누르세요.
+L1_0347	SID_MP_CLIENT_GENERIC_ERROR	게임 연결이 끊어졌습니다. 계속하려면 A 버튼을 누르세요.
+L1_0348	SID_MP_CLIENT_HOST_DISCONNECT	호스트가 게임을 닫았습니다. 계속하려면 A 버튼을 누르세요.
+L1_0349	SID_MP_CLIENT_NO_REPLY	이 게임 세션은 더 이상 사용할 수 없습니다. 계속하려면 A 버튼을 누르세요.
+L1_0350	SID_MP_SELECT_VEHICLE	차량 변경
+L1_0351	SID_MP_SELECT_TEAM	팀
+L1_0352	SID_MP_HOST_CHANGE_SETUP	게임 설정 변경
+L1_0353	SID_MP_HOST_CHANGE_ENVIRONMENT	환경 변경
+L1_0354	SID_MP_WAITING	플레이어를 기다리는 중...
+L1_0355	SID_MP_SPECTATING	관전 중
+L1_0356	SID_MP_PLAYER_WINNER	%1님이 승리했습니다!
+L1_0357	SID_MP_RED_WINNER	레드 팀이 승리했습니다!
+L1_0358	SID_MP_BLUE_WINNER	블루 팀이 승리했습니다!
+L1_0359	SID_MP_GAME_OVER	게임이 끝났습니다!
+L1_0360	SID_MP_YOU_WRECKED	파손으로 탈락!
+L1_0361	SID_MP_YOU_TIMEDOUT	시간 초과!
+L1_0362	SID_MP_YOU_FINISHED	완주했습니다!
+L1_0363	SID_MP_YOU_OUT	탈락했습니다!
+L1_0364	SID_MP_YOU_WINNER	승리했습니다!
+L1_0365	SID_MP_YOU_LOST	패배했습니다!
+L1_0366	SID_MP_WAITING_FOR_HOST_TO_START	호스트가 %1을(를) 시작하기를 기다리는 중
+L1_0367	SID_MP_DEFERRED_MODE	지연 모드
+L1_0368	SID_MP_WAITING_FOR_PLAYERS_TO_JOIN	플레이어 참가를 기다리는 중
+L1_0369	SID_MP_RESTART_RACE_TO_START	%1을(를) 시작하려면 레이스를 다시 시작하세요
+L1_0370	SID_MP_READY_TO_RESTART	재시작 준비 완료
+L1_0371	SID_MP_SPECTATE	관전
+L1_0372	SID_MP_RACE_DID_NOT_FINISH	레이스를 완주하지 못했습니다!
+L1_0373	SID_MP_PLAYER_OPTIONS	플레이어 옵션
+L1_0374	SID_MP_INSERT_MORE_CONTROLLERS	분할 화면으로 플레이하려면 컨트롤러가 두 개 이상 연결되어 있어야 합니다. 계속하려면 A 버튼을 누르세요.
+L1_0375	SID_MP_PLLIST_RED_TEAM	레드 팀
+L1_0376	SID_MP_PLLIST_BLUE_TEAM	블루 팀
+L1_0377	SID_MP_PLLIST_NOT_INGAME	게임 중 아님
+L1_0378	SID_MP_PLLIST_HUNTERS	헌터
+L1_0379	SID_MP_PLLIST_PREY	사냥감
+L1_0380	SID_MP_HOST_BUSY	호스트를 기다리는 중
+L1_0381	SID_MP_WALKIETALKIEINFO_ON	상대 팀 음소거됨
+L1_0382	SID_MP_WALKIETALKIEINFO_OFF	상대 팀 음소거 해제됨
+L1_0383	SID_MP_RESULTS	결과
+L1_0384	SID_MP_NEXT_PLAYER	다음 플레이어
+L1_0385	SID_MP_PREV_PLAYER	이전 플레이어
+L1_0386	SID_SL_INFO_GAME_TYPE	게임 유형:
+L1_0387	SID_SL_INFO_CITY	도시:
+L1_0388	SID_SL_INFO_HOST	호스트:
+L1_0389	SID_SL_INFO_PLAYERS	플레이어:
+L1_0390	SID_SL_INFO_FREE_SLOTS	빈 자리:
+L1_0391	SID_SL_INFO_NO_HOST	참가할 수 있는 게임이 없습니다. Y 버튼을 눌러 새 게임을 만드세요.
+L1_0392	SID_SL_ERROR_NO_CABLE	사용할 수 있는 연결이 없습니다. 케이블을 확인해 주세요.
+L1_0393	SID_OL_QUICKMATCH	퀵매치
+L1_0394	SID_OL_OPTIMATCH	옵티매치
+L1_0395	SID_OL_SPEED	속도
+L1_0396	SID_OL_GAME_TYPE	게임 유형
+L1_0397	SID_OL_CITY	도시
+L1_0398	SID_OL_INVITE_MODE	초대 모드
+L1_0399	SID_OL_INVITE_MODE_PUBLIC	공개
+L1_0400	SID_OL_INVITE_MODE_FRIENDS	친구만
+L1_0401	SID_OL_MATCH_CREATE	게임 호스트
+L1_0402	SID_OL_MATCH_FIND	매치 찾기
+L1_0403	SID_OL_MATCH_REFRESH	게임 목록 새로 고침
+L1_0404	SID_OL_HOST	게임 이름
+L1_0405	SID_OL_STATUS	상태
+L1_0406	SID_OL_NOF_PLAYERS	플레이어
+L1_0407	SID_OL_QOS	연결
+L1_0408	SID_OL_JOIN	참가
+L1_0409	SID_OL_LOCALHOST	나
+L1_0410	SID_OL_INVITE_FRIENDS	친구 초대
+L1_0411	SID_QM_DETAILS	퀵매치 상세 정보
+L1_0412	SID_QM_ACCEPT	매치 수락
+L1_0413	SID_QM_MATCH_NEXT	매치 선택
+L1_0414	SID_OM_MATCHES	참가 가능한 매치
+L1_0415	SID_OL_SIGN_IN	로그인
+L1_0416	SID_OL_SIGN_OUT	로그아웃
+L1_0417	SID_OL_PLAYERS	플레이어
+L1_0418	SID_OL_FRIENDS	친구
+L1_0419	SID_OL_RECENT_PLAYERS	최근 플레이어
+L1_0420	SID_OL_PLAYERS_AND_FRIENDS	플레이어/친구
+L1_0421	SID_OL_MATCH_SEARCHING	게임을 검색하는 중...
+L1_0422	SID_OL_DOWNLOAD	새 콘텐츠 다운로드
+L1_0423	SID_OL_APPEAR_ONLINE	상태: 온라인으로 표시
+L1_0424	SID_OL_APPEAR_OFFLINE	상태: 오프라인으로 표시
+L1_0425	SID_OL_MATCH_EMPTY	게임을 찾을 수 없습니다.
+L1_0426	SID_OL_CROSSGAME_CONFIRM	Xbox Live 게임에 참가하려고 합니다. 계속하시겠습니까?
+L1_0427	SID_OL_CONTENT_CONFIRM	현재 게임이 종료됩니다. 계속하시겠습니까?
+L1_0428	SID_OL_CONTENT_BROKEN	다운로드한 콘텐츠 중 일부가 손상되어 사용할 수 없으며 삭제됩니다. 지금 콘텐츠를 다시 다운로드하시겠습니까?
+L1_0429	SID_OL_NO_PLAYERS	이 게임에 연결된 플레이어가 없습니다. 친구 목록을 사용해 플레이어를 초대하세요.
+L1_0430	SID_OL_NO_FRIENDS	친구가 없습니다. 게임에 접속한 뒤 플레이어 목록에서 새 친구를 추가하거나, 최근 플레이어 목록에서 방금 함께 플레이한 사람을 찾아 추가하세요.
+L1_0431	SID_OL_NO_RECENT_PLAYERS	현재 Xbox Live 게임을 나간 플레이어나 마지막으로 플레이한 게임의 플레이어에게 친구 요청과 피드백을 보냅니다.
+L1_0432	SID_OL_SIGN_IN_TITLE	Xbox Live - 로그인
+L1_0433	SID_OL_SELECT_ACCOUNT	게이머태그를 선택하거나 Y 버튼을 눌러 새 계정을 만드세요.
+L1_0434	SID_OL_ACCOUNT_GUEST	게스트
+L1_0435	SID_OL_ENTER_PASSCODE	방향 패드, X, Y 또는 왼쪽/오른쪽 트리거를 사용해 이 계정의 4자리 암호를 입력하세요.
+L1_0436	SID_OL_SIGNED_IN	%1님이 로그인했습니다. 계속하려면 A 버튼을 누르세요.
+L1_0437	SID_OL_ESRB_WARNING	ESRB 공지: 온라인 플레이 중에는 게임 경험이 달라질 수 있습니다.
+L1_0438	SID_OL_NO_CONTROLLER	컨트롤러를 연결하세요.
+L1_0439	SID_OL_SIGNING_IN	로그인하는 중...
+L1_0440	SID_OL_NEW_ACCOUNT_ASK	새 계정을 만들기 위해 Xbox 대시보드를 실행하시겠습니까?
+L1_0441	SID_OL_PASSCODE_ERROR	입력한 암호가 계정 %1과(와) 일치하지 않습니다. 다시 시도하려면 A 버튼을 누르세요.
+L1_0442	SID_OL_OVERRIDE_QOS_ASK	연결 상태가 좋지 않아 이 게임에 참여할 수 없습니다. 그래도 연결하시겠습니까?
+L1_0443	SID_OL_ERROR_NO_CABLE	사용할 수 있는 연결이 없습니다. 케이블을 확인해 주세요. 연결이 끊어져 Xbox Live에서 로그아웃되었습니다. 계속하려면 A 버튼을 누르세요.
+L1_0444	SID_OL_ERROR_NO_ACCOUNT	사용자 계정을 찾을 수 없습니다. A 버튼을 눌러 Xbox 대시보드를 실행하고 새 사용자를 만드세요.
+L1_0445	SID_OL_ERROR_NO_NETWORK	Xbox 본체가 Xbox Live에 연결할 수 없습니다. Xbox 대시보드를 실행해 연결 문제를 해결하시겠습니까?
+L1_0446	SID_OL_ERROR_SERVICE_DEAD	Xbox 본체가 Xbox Live에 연결할 수 없습니다. Xbox 대시보드를 실행해 연결 문제를 해결하시겠습니까?
+L1_0447	SID_OL_ERROR_UPDATE_REQUIRED	Xbox Live 서비스의 필수 업데이트가 있습니다. 지금 업데이트를 다운로드하시겠습니까? 업데이트가 끝날 때까지 Xbox Live에 연결할 수 없습니다.
+L1_0448	SID_OL_ERROR_BAD_ACCOUNT	Xbox Live에서 중요한 메시지가 도착했습니다. Xbox 대시보드를 실행해 지금 읽으시겠습니까? 이 메시지를 읽기 전에는 Xbox Live에 연결할 수 없습니다.
+L1_0449	SID_OL_ERROR_SERVICE_BUSY	Xbox Live 서비스가 혼잡합니다. 다시 로그인하시겠습니까?
+L1_0450	SID_OL_ERROR_NEW_MESSAGE	새 Xbox Live 메시지가 있습니다. Xbox 대시보드를 실행해 지금 읽으시겠습니까?
+L1_0451	SID_OL_ERROR_ACCOUNT_MANAGEMENT	Xbox Live에서 중요한 메시지가 도착했습니다. Xbox 대시보드를 실행해 지금 읽으시겠습니까? 이 메시지를 읽기 전에는 Xbox Live에 연결할 수 없습니다.
+L1_0452	SID_OL_ERROR_DUPLICATE_LOGON	다른 사람이 내 계정으로 로그인하여 Xbox Live에서 로그아웃되었습니다. 계속하려면 A 버튼을 누르세요.
+L1_0453	SID_OL_ERROR_MAX_FRIENDS	친구 목록이 가득 차서 친구 추가 요청에 실패했습니다. 계속하려면 A 버튼을 누르세요.
+L1_0454	SID_FR_OFFLINE	오프라인
+L1_0455	SID_FR_PLAYING	%1 플레이 중
+L1_0456	SID_FR_ONLINE_IN_TITLE	%1에서 참여 가능
+L1_0457	SID_FR_INVITE_RECEIVED	%1을(를) 플레이하고 싶어 함
+L1_0458	SID_FR_INVITE_SENT	플레이에 초대됨
+L1_0459	SID_FR_INVITE_ACCEPTED	초대를 수락했습니다
+L1_0460	SID_FR_INVITE_REJECTED	초대를 거절했습니다
+L1_0461	SID_FR_REQUEST_RECEIVED	친구가 되고 싶어 함
+L1_0462	SID_FR_REQUEST_SENT	친구 요청을 보냈습니다
+L1_0463	SID_FR_VOICESTATUS_OFF	음성: 끔
+L1_0464	SID_FR_VOICESTATUS_ON	음성: 켬
+L1_0465	SID_FR_VOICESTATUS_TV	TV로 음성 출력
+L1_0466	SID_FR_ADD	친구 추가
+L1_0467	SID_FR_INVITE	친구 초대
+L1_0468	SID_FR_JOIN	친구에게 참가
+L1_0469	SID_FR_REMOVE	친구 삭제
+L1_0470	SID_FR_CANCEL_INVITE	초대 취소
+L1_0471	SID_FR_ACCEPT_INVITE	초대 수락
+L1_0472	SID_FR_DECLINE_INVITE	초대 거절
+L1_0473	SID_FR_CANCEL_REQUEST	친구 요청 취소
+L1_0474	SID_FR_ACCEPT_REQUEST	친구 요청 수락
+L1_0475	SID_FR_DECLINE_REQUEST	친구 요청 거절
+L1_0476	SID_FR_STOP_REQUEST	향후 요청 차단
+L1_0477	SID_FR_VOICE_ON	켬
+L1_0478	SID_FR_VOICE_MUTED	음소거됨
+L1_0479	SID_FR_VOICE	음성
+L1_0480	SID_FR_FEEDBACK	피드백 보내기
+L1_0481	SID_FR_SWAP_DISC	초대를 수락했습니다 - "%1" 디스크를 넣거나, B 버튼을 눌러 취소하세요.
+L1_0482	SID_FR_NICKNAME	(%1)
+L1_0483	SID_FB_XUID	게이머태그: %1
+L1_0484	SID_FB_NICKNAME	닉네임: %1
+L1_0485	SID_FB_GAMENAME	게임 이름: %1
+L1_0486	SID_FB_DATE	날짜: %1
+L1_0487	SID_FB_TITLE	아래 목록에서 의견을 선택하세요.
+L1_0488	SID_FB_FEEDBACK	피드백:
+L1_0489	SID_FB_GOOD_MATCH	훌륭한 세션
+L1_0490	SID_FB_GOOD_ATTITUDE	좋은 태도
+L1_0491	SID_FB_COMPLAINT	신고:
+L1_0492	SID_FB_BAD_NAME	부적절한 이름
+L1_0493	SID_FB_CURSING	욕설 또는 외설
+L1_0494	SID_FB_SPAMMING	고함
+L1_0495	SID_FB_POOR_GAMEPLAY	부정행위
+L1_0496	SID_FB_THREATS	협박 또는 괴롭힘
+L1_0497	SID_FB_DISCLAIMER	Xbox Live 커뮤니티는 사용자들이 직접 관리합니다. 한 플레이어에 대해 여러 사용자의 신고가 접수되면 음성 차단, 접속 제한, 계정 해지로 이어질 수 있습니다.
+L1_0498	SID_FB_CONFIRM	신고를 진행하려면 A 버튼을, 취소하려면 B 버튼을 누르세요.
+L1_0499	SID_CHOOSE_HOST	호스트 선택
+L1_0500	SID_LOBBY	로비
+L1_0501	SID_PLAYER_READY	준비
+L1_0502	SID_BUTTON_SELECT	선택
+L1_0503	SID_BUTTON_BACK	뒤로
+L1_0504	SID_BUTTON_DETAILS	상세 정보
+L1_0505	SID_BUTTON_JOIN	참가
+L1_0506	SID_BUTTON_NEW_ACCOUNT	새 계정
+L1_0507	SID_BUTTON_OK	확인
+L1_0508	SID_BUTTON_CANCEL	취소
+L1_0509	SID_BUTTON_MENU	메뉴
+L1_0510	SID_CONFIRM_DEMO	현재 게임이 종료됩니다. 계속하시겠습니까?
+L1_0511	SID_CONFIRM_SURE	계속하시겠습니까?
+L1_0512	SID_CONFIRM_YES	예
+L1_0513	SID_CONFIRM_NO	아니요
+L1_0514	SID_SETTING_ON	켬
+L1_0515	SID_SETTING_OFF	끔
+L1_0516	SID_PAUSED	일시정지됨
+L1_0517	SID_PAUSE_RESTART	레이스 다시 시작
+L1_0518	SID_PAUSE_RESUME	레이스 계속
+L1_0519	SID_PAUSE_EXIT	레이스 종료
+L1_0520	SID_PAUSE_RESTART_CRUISE	크루즈 다시 시작
+L1_0521	SID_PAUSE_RESUME_CRUISE	크루즈 계속
+L1_0522	SID_PAUSE_EXIT_CRUISE	메뉴로 나가기
+L1_0523	SID_PAUSE_REPLAY	리플레이 보기
+L1_0524	SID_PAUSE_RESUME_REPLAY	리플레이 계속
+L1_0525	SID_PAUSE_NEXT_RACE	다음 레이스
+L1_0526	SID_OFT_MOVIE	미드타운 매드니스 3 제작 과정의 비하인드 스토리와, 모션 캡처의 위대함을 좇는 한 남자의 도전기.
+L1_0527	SID_MOVIE	보너스 영상
+L1_0528	SID_FLASH_CHECKPOINT	체크포인트!
+L1_0529	SID_RACE_WINNER	축하합니다!
+L1_0530	SID_RACE_LOSER_WRECKED	파손으로 탈락! 레이스 종료...
+L1_0531	SID_RACE_LOSER_TIMEOUT	시간 초과! 레이스 종료...
+L1_0532	SID_RACE_LOSER	레이스 종료...
+L1_0533	SID_RACE_TRY_AGAIN	다시 도전하세요!
+L1_0534	SID_RACE_TIED	동점!
+L1_0535	SID_RACE_BEST_TIME_EVER	이 레이스의 새 기록을 세웠습니다!
+L1_0536	SID_UNLOCK_CAR	축하합니다! 새 차량 %1 %2을(를) 잠금 해제했습니다. 계속하려면 A 버튼을 누르세요.
+L1_0537	SID_UNLOCK_RACE_BLITZ	축하합니다! 새 블리츠 레이스를 잠금 해제했습니다! 계속하려면 A 버튼을 누르세요.
+L1_0538	SID_UNLOCK_RACE_CAREER	축하합니다! 새 비밀 임무를 잠금 해제했습니다! 계속하려면 A 버튼을 누르세요.
+L1_0539	SID_UNLOCK_RACE_CHECKPOINT	축하합니다! 새 체크포인트 레이스를 잠금 해제했습니다! 계속하려면 A 버튼을 누르세요.
+L1_0540	SID_UNLOCK_BEST_PROFILE_TIME	축하합니다! 이 트랙에서 개인 최고 기록을 경신했습니다! 계속하려면 A 버튼을 누르세요.
+L1_0541	SID_UNLOCK_BEST_EVER_TIME	축하합니다! 이 트랙의 역대 최고 기록을 경신했습니다! 계속하려면 A 버튼을 누르세요.
+L1_0542	SID_ONLY_PARAMETER	%1
+L1_0543	SID_MP_CHECK_FINISHED	%1님이 완주했습니다!
+L1_0544	SID_MP_HUNTER_START	%1님이 헌터로 시작합니다!
+L1_0545	SID_MP_HUNTER_WARNING	헌터를 피하세요!
+L1_0546	SID_MP_HUNTER_NEW	%1님이 헌터가 되었습니다!
+L1_0547	SID_MP_HUNTER_INSTRUCTION	사냥감에게 부딪치세요!
+L1_0548	SID_MP_TAG_START	%1님이 술래가 되어 부스트를 받았습니다!
+L1_0549	SID_MP_TAG_WARNING	술래가 된 플레이어를 피하세요!
+L1_0550	SID_MP_TAG_NEW	당신이 술래가 되어 부스트를 받았습니다!
+L1_0551	SID_MP_TAG_INSTRUCTION	다른 플레이어에게 부딪쳐 술래를 넘기세요!
+L1_0552	SID_MP_TAG_OUT	%1님이 탈락했습니다!
+L1_0553	SID_MP_STAYAWAY_START	%1님이 토끼를 잡아 속도가 느려졌습니다!
+L1_0554	SID_MP_STAYAWAY_WARNING	%1님에게 부딪쳐 토끼를 빼앗으세요!
+L1_0555	SID_MP_STAYAWAY_NEW	토끼를 잡았지만 속도가 느려졌습니다!
+L1_0556	SID_MP_STAYAWAY_INSTRUCTION	다른 플레이어들을 피하세요!
+L1_0557	SID_MP_GOLD_START	금이 생성되었습니다!
+L1_0558	SID_MP_GOLD_START2	금을 차지하세요!
+L1_0559	SID_MP_GOLD_PICKUP	금을 은신처에 숨기세요!
+L1_0560	SID_MP_GOLD_PICKUP2	%1님이 금을 가지고 있습니다!
+L1_0561	SID_MP_GOLD_PICKUP3	%1님이 은신처로 향하고 있습니다!
+L1_0562	SID_MP_GOLD_DROPOFF1	금을 숨겼습니다!
+L1_0563	SID_MP_GOLD_DROPOFF2	%1님이 금을 숨겼습니다!
+L1_0564	SID_MP_GOLD_NEW	새 금이 생성되었습니다!
+L1_0565	SID_MP_GOLD_SNATCH	%1님이 %2님에게서 금을 빼앗았습니다!
+L1_0566	SID_MP_HOSTINFO_GAME_NAME	게임 이름: 
+L1_0567	SID_MP_HOSTINFO_GAME_MODE	게임 모드: 
+L1_0568	SID_MP_HOSTINFO_CITY	도시: 
+L1_0569	SID_MP_HOSTINFO_PEDS	보행자: 
+L1_0570	SID_MP_HOSTINFO_SEASON	계절: 
+L1_0571	SID_MP_HOSTINFO_TIMEOFDAY	시간대: 
+L1_0572	SID_MP_HOSTINFO_WEATHER	날씨: 
+L1_0573	SID_MP_HOSTINFO_CARCLASS	차량 등급: 
+L1_0574	SID_MP_HOSTINFO_USETEAMS	팀전: 
+L1_0575	SID_MP_HOSTINFO_TIMELIMIT	제한 시간: 
+L1_0576	SID_MP_HOSTINFO_SCORELIMIT	점수 제한: 
+L1_0577	SID_MP_HOSTINFO_GOLDLIMIT	골드 제한: 
+L1_0578	SID_MP_HOSTINFO_MINUTES	 분
+L1_0579	SID_MP_HOSTINFO_BARS	 칸
+L1_0580	SID_MP_HOSTINFO_RACE	레이스: 
+L1_0581	SID_MP_HOSTINFO_RACEAREA	레이스 구역: 
+L1_0582	SID_MP_HOSTINFO_DROPLOCATION	보관 장소: 
+L1_0583	SID_MP_HOSTINFO_INITHUNTER	최초 헌터: 
+L1_0584	SID_MP_HOSTINFO_INITTAG	최초 술래: 
+L1_0585	SID_MP_HOSTINFO_MAXPLAYERS	최대 플레이어: 
+L1_0586	SID_MP_SID_MP_RACE_IS_IN_PROGRESS	레이스 진행 중...
+L1_0587	SID_MP_IGL_HUNTERS	-헌터-
+L1_0588	SID_MP_IGL_PREY	-사냥감-
+L1_0589	SID_MP_IGL_RED_TEAM	-레드 팀-
+L1_0590	SID_MP_IGL_BLUE_TEAM	-블루 팀-
+L1_0591	SID_MP_IGL_NOT_IN_RACE	-레이스 불참-
+L1_0592	SID_MP_RESETTING_CAR_IN_X_SECONDS	%1초 후 차량 위치 초기화
+L1_0593	SID_CARCLASS_0	Koenigsegg
+L1_0594	SID_CARCLASS_1	레이스카
+L1_0595	SID_CARCLASS_2	스포츠카
+L1_0596	SID_CARCLASS_3	투어링카
+L1_0597	SID_CARCLASS_4	경찰차
+L1_0598	SID_CARCLASS_5	별난 차량
+L1_0599	SID_CARCLASS_6	택시
+L1_0600	SID_CARCLASS_7	탱크
+L1_0601	SID_CARCLASS_8	버스
+L1_0602	SID_CAR_MF_1	Chevrolet
+L1_0603	SID_CAR_MODEL_1	SSR
+L1_0604	SID_CAR_SHORT_1	Chevrolet SSR
+L1_0605	SID_CAR_MF_2	Audi
+L1_0606	SID_CAR_MODEL_2	TT
+L1_0607	SID_CAR_SHORT_2	Audi TT
+L1_0608	SID_CAR_MF_3	Audi
+L1_0609	SID_CAR_MODEL_3	S4 Avant
+L1_0610	SID_CAR_SHORT_3	S4 Avant
+L1_0611	SID_CAR_MF_6	Freightliner
+L1_0612	SID_CAR_MODEL_6	Century Class S/T
+L1_0613	SID_CAR_SHORT_6	Century Class S/T
+L1_0614	SID_CAR_MF_7	HUMMER
+L1_0615	SID_CAR_MODEL_7	H2 SUV
+L1_0616	SID_CAR_SHORT_7	HUMMER H2 SUV
+L1_0617	SID_CAR_MF_8	Ford
+L1_0618	SID_CAR_MODEL_8	1967 Mustang 2+2 Fastback
+L1_0619	SID_CAR_SHORT_8	1967 2+2 Fastback
+L1_0620	SID_CAR_MF_9	Volkswagen
+L1_0621	SID_CAR_MODEL_9	New Beetle RSi
+L1_0622	SID_CAR_SHORT_9	New Beetle RSi
+L1_0623	SID_CAR_MF_10	Chrysler
+L1_0624	SID_CAR_MODEL_10	PT Turbo
+L1_0625	SID_CAR_SHORT_10	Chrysler PT Turbo
+L1_0626	SID_CAR_MF_11	Dodge
+L1_0627	SID_CAR_MODEL_11	Viper SRT-10
+L1_0628	SID_CAR_SHORT_11	Viper SRT-10
+L1_0629	SID_CAR_MF_12	MINI
+L1_0630	SID_CAR_MODEL_12	Cooper S
+L1_0631	SID_CAR_SHORT_12	MINI Cooper S
+L1_0632	SID_CAR_MF_14	Cadillac
+L1_0633	SID_CAR_MODEL_14	1959 Eldorado Seville
+L1_0634	SID_CAR_SHORT_14	1959 Eldorado Seville
+L1_0635	SID_CAR_MF_15	Koenigsegg
+L1_0636	SID_CAR_MODEL_15	CC
+L1_0637	SID_CAR_SHORT_15	Koenigsegg CC
+L1_0638	SID_CAR_MF_16	Chrysler
+L1_0639	SID_CAR_MODEL_16	Crossfire
+L1_0640	SID_CAR_SHORT_16	Chrysler Crossfire
+L1_0641	SID_CAR_MF_18	Lotus
+L1_0642	SID_CAR_MODEL_18	Esprit V8
+L1_0643	SID_CAR_SHORT_18	Lotus Esprit V8
+L1_0644	SID_CAR_MF_19	Cadillac
+L1_0645	SID_CAR_MODEL_19	Escalade
+L1_0646	SID_CAR_SHORT_19	Escalade
+L1_0647	SID_CAR_MF_21	Opel
+L1_0648	SID_CAR_MODEL_21	Astra
+L1_0649	SID_CAR_SHORT_21	Opel Astra
+L1_0650	SID_CAR_MF_23	Renault
+L1_0651	SID_CAR_MODEL_23	1985 R5
+L1_0652	SID_CAR_SHORT_23	Renault R5
+L1_0653	SID_CAR_MF_24	Saab
+L1_0654	SID_CAR_MODEL_24	9-3 Turbo
+L1_0655	SID_CAR_SHORT_24	Saab 9-3
+L1_0656	SID_CAR_MF_25	Chevrolet
+L1_0657	SID_CAR_MODEL_25	Corvette Z06
+L1_0658	SID_CAR_SHORT_25	Chevrolet Corvette Z06
+L1_0660	SID_CAR_MODEL_50	FLE
+L1_0661	SID_CAR_SHORT_50	FLE
+L1_0663	SID_CAR_MODEL_101	소방차
+L1_0664	SID_CAR_SHORT_101	소방차
+L1_0666	SID_CAR_MODEL_102	장갑차
+L1_0667	SID_CAR_SHORT_102	장갑차
+L1_0669	SID_CAR_MODEL_103	쓰레기 수거차
+L1_0670	SID_CAR_SHORT_103	쓰레기 수거차
+L1_0672	SID_CAR_MODEL_104	리무진
+L1_0673	SID_CAR_SHORT_104	리무진
+L1_0675	SID_CAR_MODEL_105	시멘트 믹서 트럭
+L1_0676	SID_CAR_SHORT_105	시멘트 믹서 트럭
+L1_0677	SID_CAR_MF_106	파리
+L1_0678	SID_CAR_MODEL_106	버스
+L1_0679	SID_CAR_SHORT_106	파리 버스
+L1_0680	SID_CAR_MF_107	파리
+L1_0681	SID_CAR_MODEL_107	경찰
+L1_0682	SID_CAR_SHORT_107	파리 경찰
+L1_0683	SID_CAR_MF_108	파리
+L1_0684	SID_CAR_MODEL_108	택시
+L1_0685	SID_CAR_SHORT_108	파리 택시
+L1_0686	SID_CAR_MF_109	워싱턴 DC
+L1_0687	SID_CAR_MODEL_109	경찰
+L1_0688	SID_CAR_SHORT_109	DC 경찰
+L1_0689	SID_CAR_MF_110	워싱턴 DC
+L1_0690	SID_CAR_MODEL_110	택시
+L1_0691	SID_CAR_SHORT_110	DC 택시
+L1_0693	SID_CAR_MODEL_111	구급차
+L1_0694	SID_CAR_SHORT_111	구급차
+L1_0696	SID_CAR_MODEL_113	SUV (악당)
+L1_0697	SID_CAR_SHORT_113	SUV (악당)
+L1_0698	SID_CAR_MF_115	워싱턴 DC
+L1_0699	SID_CAR_MODEL_115	버스
+L1_0700	SID_CAR_SHORT_115	DC 버스
+L1_0852	SID_CAR_MODEL_666	Serpent Mk2
+L1_0853	SID_CAR_SHORT_666	Serpent Mk2
+L1_0855	SID_CAR_MODEL_667	Asp
+L1_0856	SID_CAR_SHORT_667	Asp
+L2_0000	SID_CARCRASH_CAREER	차량이 파손으로 탈락했습니다!
+L2_0001	SID_DICEPOWERUP_BREAK	멋져요! DICE 슈퍼 브레이크 은신처를 발견했습니다!
+L2_0002	SID_DICEPOWERUP_DAMAGE	좋았어, 베이비! DICE 무손상 은신처를 발견했습니다!
+L2_0003	SID_DICEPOWERUP_SPEED	우와! DICE 가속 은신처를 발견했습니다!
+L2_0004	SID_HIDEOUT_WRONGCAR	이 페인트는 다른 차량용입니다!
+L2_0005	SID_RACE_FAILED	레이스 실패!
+L2_0006	SID_RACE_WON	레이스 승리!
+L2_0007	SID_CAREER_HOTSHOTPRODUCER	잘나가는 제작자
+L2_0008	SID_CAREER_MRPICKIE	피키 씨
+L2_0009	SID_BLITZ_1_1	새로운 출발
+L2_0010	SID_BLITZ_1_2	개선문
+L2_0011	SID_BLITZ_1_3	와일드 프렌치 웨스트
+L2_0012	SID_BLITZ_1_4	파리 한 조각
+L2_0013	SID_BLITZ_1_5	기념비적
+L2_0014	SID_BLITZ_1_6	집으로 가는 먼 길
+L2_0015	SID_BLITZ_1_7	추억의 90년대
+L2_0016	SID_BLITZ_1_8	사크레 점프!
+L2_0017	SID_BLITZ_1_9	노트르 녹턴
+L2_0018	SID_BLITZ_1_10	몬스터 마라톤
+L2_0019	SID_BLITZ_1_11	블리츠 11
+L2_0020	SID_BLITZ_1_12	블리츠 12
+L2_0021	SID_BLITZ_1_13	블리츠 13
+L2_0022	SID_BLITZ_1_14	블리츠 14
+L2_0023	SID_BLITZ_1_15	블리츠 15
+L2_0024	SID_BLITZ_1_16	블리츠 16
+L2_0025	SID_BLITZ_1_17	블리츠 17
+L2_0026	SID_BLITZ_1_18	블리츠 18
+L2_0027	SID_BLITZ_1_19	블리츠 19
+L2_0028	SID_BLITZ_1_20	블리츠 20
+L2_0029	SID_B1R1QB	이 게임이 처음이라면 이 레이스가 딱 맞습니다.
+L2_0030	SID_B1R2QB	샹젤리제를 승리의 질주로 달리고, 진정한 예술가답게 마무리하세요!
+L2_0031	SID_B1R3QB	파리 서쪽을 돌고 돌아 다시 돌아옵니다! 농담 아닙니다!
+L2_0032	SID_B1R4QB	파리의 맛있는 명소들을 뷔페처럼 즐겨 보세요. 화살표를 꼭 따라갈 필요는 없다는 것도 잊지 마세요!
+L2_0033	SID_B1R5QB	기념물 주변을 한 바퀴 돌아보세요. 어둠을 무서워하지 말고요.
+L2_0034	SID_B1R6QB	마지막 구간에서 시계가 진짜로 째깍거리기 시작합니다.
+L2_0035	SID_B1R7QB	옛 90년대 거리를 이리저리 헤치고 나아가세요.
+L2_0036	SID_B1R8QB	언덕 위 교회에 멋진 공원이 있다더군요. 곧 가 보게 되실 거예요.
+L2_0037	SID_B1R9QB	이 레이스를 정복하면 밤은 당신 차지입니다.
+L2_0038	SID_B1R10QB	이 레이스에는 모든 것이 담겨 있습니다.
+L2_0039	SID_BLITZ_2_1	워싱턴의 새벽
+L2_0040	SID_BLITZ_2_2	동쪽이 곧 서쪽
+L2_0041	SID_BLITZ_2_3	그린 투어
+L2_0042	SID_BLITZ_2_4	로터리 돌아가기
+L2_0043	SID_BLITZ_2_5	호수 마을
+L2_0044	SID_BLITZ_2_6	골목 고양이
+L2_0045	SID_BLITZ_2_7	앤디의 서클
+L2_0046	SID_BLITZ_2_8	삼각형
+L2_0047	SID_BLITZ_2_9	마을에서 마을로
+L2_0048	SID_BLITZ_2_10	전부 다
+L2_0049	SID_BLITZ_2_11	블리츠 11
+L2_0050	SID_BLITZ_2_12	블리츠 12
+L2_0051	SID_BLITZ_2_13	블리츠 13
+L2_0052	SID_BLITZ_2_14	블리츠 14
+L2_0053	SID_BLITZ_2_15	블리츠 15
+L2_0054	SID_BLITZ_2_16	블리츠 16
+L2_0055	SID_BLITZ_2_17	블리츠 17
+L2_0056	SID_BLITZ_2_18	블리츠 18
+L2_0057	SID_BLITZ_2_19	블리츠 19
+L2_0058	SID_BLITZ_2_20	블리츠 20
+L2_0059	SID_B2R1QB	아침의 갓 내린 커피 같은 레이스입니다. 그게 어떤 건진 모르겠지만요.
+L2_0060	SID_B2R2QB	쉬워 보일 수 있습니다. 솔직히 말하면 별로 어렵지도 않아요!
+L2_0061	SID_B2R3QB	이 레이스에서는 멈춰서 꽃향기도 맡을 수 있습니다. 그 정도로 쉽습니다.
+L2_0062	SID_B2R4QB	이렇게 저렇게 하면 해낼 수 있습니다.
+L2_0063	SID_B2R5QB	힌트 하나 줄게, 꼬마야. 공원을 가로질러 가렴. 그러면 모두가 편해져.
+L2_0064	SID_B2R6QB	이 레이스를 이기려면 고양이처럼 골목길을 살금살금 빠져나가야 합니다.
+L2_0065	SID_B2R7QB	이 코스를 만든 디자이너를 알아요. 다른 길로 가도 된다고 하더군요. 저는 그 말을 믿습니다.
+L2_0066	SID_B2R8QB	수학 문제보다 더 골치 아픈 레이스입니다. 나눗셈은 제대로 하세요!
+L2_0067	SID_B2R9QB	여기 사는 사람인가요, 아니면 그냥 뽐내는 건가요? 이 레이스를 이기고 알려 주세요.
+L2_0068	SID_B2R10QB	샌드위치를 챙기세요. 시간이 좀 걸립니다.
+L2_0069	SID_CHKPT_1_1	이 동네는 처음이세요?
+L2_0070	SID_CHKPT_1_2	시내로 가자
+L2_0071	SID_CHKPT_1_3	다리 관광
+L2_0072	SID_CHKPT_1_4	블록 락
+L2_0073	SID_CHKPT_1_5	이리저리 꺾어서
+L2_0074	SID_CHKPT_1_6	고속도로 순찰
+L2_0075	SID_CHKPT_1_7	탑에서 탑으로
+L2_0076	SID_CHKPT_1_8	지하철
+L2_0077	SID_CHKPT_1_9	북에서 남으로
+L2_0078	SID_CHKPT_1_10	샹젤리제의 광기
+L2_0079	SID_CHKPT_1_11	체크포인트 11
+L2_0080	SID_CHKPT_1_12	체크포인트 12
+L2_0081	SID_CHKPT_1_13	체크포인트 13
+L2_0082	SID_CHKPT_1_14	체크포인트 14
+L2_0083	SID_CHKPT_1_15	체크포인트 15
+L2_0084	SID_CHKPT_1_16	체크포인트 16
+L2_0085	SID_CHKPT_1_17	체크포인트 17
+L2_0086	SID_CHKPT_1_18	체크포인트 18
+L2_0087	SID_CHKPT_1_19	체크포인트 19
+L2_0088	SID_CHKPT_1_20	체크포인트 20
+L2_0089	SID_C1R1QB	이걸 해 보세요. 마음에 들지도 몰라요.
+L2_0090	SID_C1R2QB	언제든 시내로 갈 수 있다는 건 알죠?
+L2_0091	SID_C1R3QB	센 강을 원한다고? 센 강을 감당할 수는 없을걸! (물론 화살표를 무시하고 직접 길을 만든다면 얘기가 다르지만요.)
+L2_0092	SID_C1R4QB	사각형 같은 레이스입니다. 사실은 아니지만요.
+L2_0093	SID_C1R5QB	이리저리 꺾이게 될 거라는 걸 이미 알고 계시죠.
+L2_0094	SID_C1R6QB	돌고 돌고 돌고 돌고 돌고 돌고 돌고 돌다가 우와 라 라!
+L2_0095	SID_C1R7QB	관광객이 되고 싶다고? 에펠탑에 가고 싶다고? 화살표가 알려 주는 길로 갈래, 아니면 네 길로 갈래? 네 마음이야, 꼬마야.
+L2_0096	SID_C1R8QB	이 레이스는 지하철과 아무 상관이 없습니다. 그래도 꽤 멋집니다.
+L2_0097	SID_C1R9QB	그 길을 곧장 따라가다가 공원 바로 옆에서 좌회전해서 쭉 가면 도착이야. 거의.
+L2_0098	SID_C1R10QB	이 레이스를 끝내는 방법은 수백만 가지고, 레이스도 그걸 알고 있습니다. 화살표는 약한 사람들이나 따르는 거죠.
+L2_0099	SID_CHKPT_2_1	공원 마을
+L2_0100	SID_CHKPT_2_2	피키의 장난
+L2_0101	SID_CHKPT_2_3	터널 레이서
+L2_0102	SID_CHKPT_2_4	잔디와 아스팔트
+L2_0103	SID_CHKPT_2_5	차이나메이즈
+L2_0104	SID_CHKPT_2_6	블로커스
+L2_0105	SID_CHKPT_2_7	두 번째 공원 질주
+L2_0106	SID_CHKPT_2_8	좋은 옛 조지타운
+L2_0107	SID_CHKPT_2_9	블록 앤 롤
+L2_0108	SID_CHKPT_2_10	빅 원
+L2_0109	SID_CHKPT_2_11	체크포인트 11
+L2_0110	SID_CHKPT_2_12	체크포인트 12
+L2_0111	SID_CHKPT_2_13	체크포인트 13
+L2_0112	SID_CHKPT_2_14	체크포인트 14
+L2_0113	SID_CHKPT_2_15	체크포인트 15
+L2_0114	SID_CHKPT_2_16	체크포인트 16
+L2_0115	SID_CHKPT_2_17	체크포인트 17
+L2_0116	SID_CHKPT_2_18	체크포인트 18
+L2_0117	SID_CHKPT_2_19	체크포인트 19
+L2_0118	SID_CHKPT_2_20	체크포인트 20
+L2_0119	SID_C2R1QB	공원과 정겨운 옛 조지타운을 지나 곧장 달리세요. 다른 레이스카들에게 먼저 도착하게 두면 안 됩니다!
+L2_0120	SID_C2R2QB	이 사람을 모른다면, 조만간 알게 될 겁니다.
+L2_0121	SID_C2R3QB	이 레이스에서 무엇을 지나게 될지 절대 짐작하지 못할 겁니다.
+L2_0122	SID_C2R4QB	모든 것이 그 안에 있습니다. 믿기지 않으면 직접 가서 확인해 보세요.
+L2_0123	SID_C2R5QB	라이트를 켜세요. 하지만 구경하려고 멈추지는 마세요. 다른 사람들은 안 멈출 테니까요!
+L2_0124	SID_C2R6QB	오늘 아침은 길이 좀 젖었습니다. 하지만 당신이라면 해낼 수 있다는 걸 압니다.
+L2_0125	SID_C2R7QB	복수하러 돌아왔습니다. 더 설명이 필요할까요?
+L2_0126	SID_C2R8QB	이 레이스를 끝내는 다른 방법도 있다는 걸 굳이 말할 필요는 없겠죠. 지도만 봐도 어지럽네요!
+L2_0127	SID_C2R9QB	조심하세요. 이 블록들을 도는 급커브에서는 차가 뒤집힐 수 있습니다.
+L2_0128	SID_C2R10QB	이거예요. 이게 바로 빅 원입니다. 나를 자랑스럽게 해 주세요.
+L2_0129	SID_CAREER_1_J_1	배달원
+L2_0130	SID_CAREER_1_J_2	택시 기사
+L2_0131	SID_CAREER_1_J_3	운전기사
+L2_0132	SID_CAREER_1_J_4	경비원
+L2_0133	SID_CAREER_1_J_5	구급대원
+L2_0134	SID_CAREER_1_J_6	경찰관
+L2_0135	SID_CAREER_1_J_7	특수 요원
+L2_0136	SID_C1J1QB	수상한 것이 없는지 눈을 크게 뜬 채 배달원으로 일하세요.
+L2_0137	SID_C1J2QB	택시를 몰면서 스칸디나비아 사람들, 특히 스벤(그리고 발가락 양말)에 관한 정보를 알아내 보세요.
+L2_0138	SID_C1J3QB	고급 손님들을 원하는 곳까지 모시되, 클라인만이 최우선입니다. 정체를 들키면 안 됩니다!
+L2_0139	SID_C1J4QB	귀중한 물품과 위험한 죄수를 이송해야 합니다. 특히 그 수상한 스칸디나비아 사람들을 포함해 무슨 일이든 대비하세요.
+L2_0140	SID_C1J5QB	클라인만 납치 사건의 뒷수습을 하세요. 납치범들에 관한 정보가 있는지 주의 깊게 살피세요.
+L2_0141	SID_C1J6QB	경찰로 일하면서 스칸디나비아 납치범들을 추적하세요.
+L2_0142	SID_C1J7QB	남은 스칸디나비아 사람들을 잡아들이고 클라인만을 구하세요. 발가락 양말도 가져오세요.
+L2_0143	SID_CAREER_1_J_1_M_1	새벽 배달
+L2_0144	SID_CAREER_1_J_1_M_2	약탈자들
+L2_0145	SID_CAREER_1_J_1_M_3	스벤의 소포
+L2_0146	SID_CAREER_1_J_1_M_4	클라인만 사건
+L2_0147	SID_CAREER_1_J_2_M_1	택시 순번
+L2_0148	SID_CAREER_1_J_2_M_2	야간 운전사
+L2_0149	SID_CAREER_1_J_2_M_3	미트볼
+L2_0150	SID_CAREER_1_J_2_M_4	다운 언더
+L2_0151	SID_CAREER_1_J_3_M_1	맹추격
+L2_0152	SID_CAREER_1_J_3_M_2	졸업식 날
+L2_0153	SID_CAREER_1_J_3_M_3	클라인만의 도착
+L2_0154	SID_CAREER_1_J_3_M_4	베리웰시 부인 모시기
+L2_0155	SID_CAREER_1_J_4_M_1	금을 향해 달려라
+L2_0156	SID_CAREER_1_J_4_M_2	스벤의 최후
+L2_0157	SID_CAREER_1_J_4_M_3	클라인만의 시상식
+L2_0158	SID_CAREER_1_J_4_M_4	베리웰시 부인의 보석
+L2_0159	SID_CAREER_1_J_5_M_1	긴급 순찰
+L2_0160	SID_CAREER_1_J_5_M_2	경호원
+L2_0161	SID_CAREER_1_J_5_M_3	도심 붕괴
+L2_0162	SID_CAREER_1_J_5_M_4	베리웰시 부인 구하기
+L2_0163	SID_CAREER_1_J_6_M_1	프랑스 거리의 블루스
+L2_0164	SID_CAREER_1_J_6_M_2	잉가의 탈주
+L2_0165	SID_CAREER_1_J_6_M_3	검문소
+L2_0166	SID_CAREER_1_J_6_M_4	리옹에서 온 녀석들
+L2_0167	SID_CAREER_1_J_7_M_1	스칸디나비아의 그림자
+L2_0168	SID_CAREER_1_J_7_M_2	배신자들
+L2_0169	SID_CAREER_1_J_7_M_3	절박한 시간
+L2_0170	SID_C1J1M1QB	이것이 우리의 아침 경로입니다. 소포를 수거해서 목적지에 배달하세요. 마틸다보다 먼저 끝내세요. 그 애는 태도를 좀 고쳐야 합니다. 자, 출발!
+L2_0171	SID_C1J1M2QB	안녕, 마틸다야. 상자 던지기 대회에 나가 볼래? 그렇다면 오늘 밤에 나랑 친구들을 보러 와. 용기가 있다면 말이지.
+L2_0172	SID_C1J1M3QB	스칸디나비아 출신 레이스 팬 스벤이 버스 정류장에 소포를 두고 갔습니다. 가서 찾아 그의 호텔로 배달하세요. 이 소포를 원했던 마틸다가 기분이 상해 있으니 조심하세요. 서두르세요!
+L2_0173	SID_C1J1M4QB	오늘 헤드라인은 온통 디터 클라인만의 파리 방문 소식입니다. 그러니 당신과 마틸다가 지금 당장 〈르 주르날 파리지앵〉 조간을 내보내 주세요!
+L2_0174	SID_C1J2M1QB	오늘은 주간 근무입니다. 무전으로 임무를 알려 드리겠습니다. 근무가 끝나기 전에 승객 다섯 명을 목적지까지 태워 주세요.
+L2_0175	SID_C1J2M2QB	안녕, 또 마틸다야. 용기가 있다면 시내에서 만나서 다른 몇 명이랑 같이 레이스하자. 무슨 말인지 알지?
+L2_0176	SID_C1J2M3QB	스칸디나비아 출신 레이스 팬 올레와 잉가가 디터 클라인만의 시상식을 보러 왔습니다. 두 사람을 태워 스벤이라는 남자가 기다리는 호텔로 데려다 주세요.
+L2_0177	SID_C1J2M4QB	당신 택시의 무전기를 우리 최대 경쟁사의 주파수에 맞춰 놨습니다. 그쪽 손님 다섯 명을 가로채세요. 단, 마틸다가 그쪽에서 추가로 일하고 있으니 조심하세요.
+L2_0178	SID_C1J3M1QB	스벤이라는 스칸디나비아 사람이 버스 정류장까지 빨리 가고 싶어 합니다. 경찰과 마주치지 않기를 원하고 있습니다.
+L2_0179	SID_C1J3M2QB	졸업생 두 명이 우리에게서 리무진을 빌렸습니다. 원하는 곳 어디든 태워 주고 시키는 대로 하세요. 가능하면 차를 망가뜨리지 말고요.
+L2_0180	SID_C1J3M3QB	유명한 디터 클라인만이 시상식 참석차 파리에 도착하며, 우리 리무진 서비스가 그의 이동을 맡습니다. 가서 그를 태워 팔레 루아얄로 모시세요.
+L2_0181	SID_C1J3M4QB	가장 중요한 고객 중 한 분인 베리웰시 부인이 파리에서 볼일을 몇 가지 보려고 합니다. 원하는 곳으로 모시세요. 부인을 화나게 하면 당신이 직접 책임져야 합니다.
+L2_0182	SID_C1J4M1QB	우리는 매일 파리 은행들 앞에서 돈 자루를 수거해 중앙 금고로 옮깁니다. 오늘은 당신과 마틸다가 이 일을 해내야 합니다.
+L2_0183	SID_C1J4M2QB	스벤이 붙잡혔고, 이제 클라인만이 파리에 있으니 경찰이 스벤을 스칸디나비아 당국으로 추방할 겁니다. 이송은 우리가 맡지만, 스벤의 친구들이 무슨 짓을 할지 모르니 조심하세요.
+L2_0184	SID_C1J4M3QB	며칠 전 배달원이 클라인만의 상 모조품을 스벤에게 배달한 모양입니다. 스칸디나비아 사람들이 바꿔치기를 시도할지 모르니, 시상식 전에 진품을 안전한 곳으로 옮기세요.
+L2_0185	SID_C1J4M4QB	베리웰시 부인이 보석을 주문했고 수령해 오길 원합니다. 여러 장소를 돌며 물건을 받아 부인에게 가져다주세요. 부인이 화내기 전에요.
+L2_0186	SID_C1J5M1QB	무전으로 환자를 알려 드리면 태워서 병원으로 데려가세요.
+L2_0187	SID_C1J5M2QB	검은 밴 두 대가 클라인만의 리무진을 들이받고 그를 납치했습니다. 경호원은 현장에 남겨졌습니다. 그는 병원에 가야 하니 맡아 주세요.
+L2_0188	SID_C1J5M3QB	긴급 상황! 우리 구급차 한 대가 충돌했습니다. 즉시 현장에 가서 환자를 태워 병원으로 데려오세요! 서두르세요, 시간이 매우 촉박합니다!
+L2_0189	SID_C1J5M4QB	베리웰시 부인이 전화를 했는데, 손가락이 부러졌답니다. 병원으로 모셔 가세요. 하지만 아주 조심하세요. 부인을 화나게 하거나 안전하게 운전하지 못하면 파리 전체를 고소할 겁니다.
+L2_0190	SID_C1J6M1QB	체포된 범인들을 무전으로 알려 드릴 테니 태워서 경찰서로 데려오세요. 오늘이 가기 전에 쓰레기 같은 놈들 다섯 명을 데려오세요.
+L2_0191	SID_C1J6M2QB	스칸디나비아 납치범 중 한 명인 잉가의 위치를 파악했습니다. 추적해서 멈춰 세우세요. 클라인만을 어디에 숨겼는지 알고 있을지도 모릅니다.
+L2_0192	SID_C1J6M3QB	납치범들이 파리를 빠져나가지 못하도록 시내 곳곳에 검문소를 설치하고 있습니다. 하지만 지원 인력이 필요합니다. 경찰관 몇 명을 태우고 검문소마다 한 명씩 내려 주세요.
+L2_0193	SID_C1J6M4QB	리옹에서 온 동료 몇 명이 자기들이 우리보다 훨씬 운전을 잘한다고 주장합니다. 그 말이 틀렸다는 걸 증명하세요.
+L2_0194	SID_C1J7M1QB	올레의 휴대전화 신호를 포착했습니다. 따라가되 너무 가까이 붙지 말고 시야에서 놓치지도 마세요! 필요한 정보를 그가 알려 주는 순간 놈들을 잡을 수 있습니다!
+L2_0195	SID_C1J7M2QB	올레가 안내한 은신처를 수색했지만 클라인만의 행방은 알아내지 못했습니다. 하지만 부하들과 거래를 했습니다. 면책을 보장하면 올레, 잉가, 스벤에게 불리한 증언을 하겠답니다. 그들을 데려오세요.
+L2_0196	SID_C1J7M3QB	스칸디나비아 사람들의 증언은 올레, 잉가, 스벤을 가리킵니다. 잉가와 스벤은 처리했지만 올레는 아직 도주 중이며, 트렁크에 클라인만을 싣고 있을 게 분명합니다! 가서 잡으세요!
+L2_0197	SID_CAREER_2_J_1	피자 배달원
+L2_0198	SID_CAREER_2_J_2	렌터카 기사
+L2_0199	SID_CAREER_2_J_3	리무진 기사
+L2_0200	SID_CAREER_2_J_4	자동차 영업사원
+L2_0201	SID_CAREER_2_J_5	스턴트 카 운전사
+L2_0202	SID_CAREER_2_J_6	경찰관
+L2_0203	SID_CAREER_2_J_7	사립 탐정
+L2_0204	SID_C2J1QB	위아래 가리지 않고 피자를 배달하며 토르텔리니 형제가 무슨 일을 꾸미는지 알아보세요.
+L2_0205	SID_C2J2QB	워싱턴 곳곳에서 렌터카를 수령해 운전하고, 마이클 토르텔리니를 특히 주시하세요. 뭔가 꾸미고 있습니다.
+L2_0206	SID_C2J3QB	우리 쪽 사람이 큰 물고기를 노리는 것 같습니다. 그러니 부유층에게 가까이 다가가 리무진을 운전하세요. 마이클이 어떤 거래를 노리는지 알아내세요.
+L2_0207	SID_C2J4QB	자동차 영업사원으로 위장해서 차 몇 대를 마이클의 구역으로 넘겨 보세요.
+L2_0208	SID_C2J5QB	〈퀵 앤 슬리퍼리〉 촬영장에서 생방송 중입니다. 영화를 완성할 머스탱을 운전하며 마이클이 진짜 어떤 사람인지 알아보세요.
+L2_0209	SID_C2J6QB	경찰로 일하며 워싱턴의 거리를 깨끗하게 지키고, 토르텔리니 가문의 불화가 손쓸 수 없게 번지지 않도록 하세요.
+L2_0210	SID_C2J7QB	이 음모의 실마리를 정리하고 진짜 악당을 잡아들이세요.
+L2_0211	SID_CAREER_2_J_1_M_1	표준 배달
+L2_0212	SID_CAREER_2_J_1_M_2	안젤리나의 실수
+L2_0213	SID_CAREER_2_J_1_M_3	느끼한 치즈
+L2_0214	SID_CAREER_2_J_1_M_4	연례 피자 레이스
+L2_0215	SID_CAREER_2_J_2_M_1	렌터카 레이서
+L2_0216	SID_CAREER_2_J_2_M_2	피키 씨의 차
+L2_0217	SID_CAREER_2_J_2_M_3	주말용 차
+L2_0218	SID_CAREER_2_J_2_M_4	렌터카 레이서
+L2_0219	SID_CAREER_2_J_3_M_1	형
+L2_0220	SID_CAREER_2_J_3_M_2	신랑 들러리
+L2_0221	SID_CAREER_2_J_3_M_3	동생
+L2_0222	SID_CAREER_2_J_3_M_4	피키와 플러피
+L2_0223	SID_CAREER_2_J_4_M_1	그 차를 팔아라!
+L2_0224	SID_CAREER_2_J_4_M_2	마이클의 물색
+L2_0225	SID_CAREER_2_J_4_M_3	디바의 예절
+L2_0226	SID_CAREER_2_J_4_M_4	피키 씨의 거래
+L2_0227	SID_CAREER_2_J_5_M_1	퀵
+L2_0228	SID_CAREER_2_J_5_M_2	슬리퍼리
+L2_0229	SID_CAREER_2_J_5_M_3	추격전
+L2_0230	SID_CAREER_2_J_5_M_4	제작 편집
+L2_0231	SID_CAREER_2_J_6_M_1	악당들
+L2_0232	SID_CAREER_2_J_6_M_2	스테파노의 광기
+L2_0233	SID_CAREER_2_J_6_M_3	장난 전화
+L2_0234	SID_CAREER_2_J_6_M_4	브랫 팩
+L2_0235	SID_CAREER_2_J_7_M_1	포토 찬스
+L2_0236	SID_CAREER_2_J_7_M_2	둘을 하나로
+L2_0237	SID_CAREER_2_J_7_M_3	핫샷의 탈출
+L2_0238	SID_C2J1M1QB	지글지글 뜨거운 피자를 배달해야 합니다. 당신과 안젤리나가 맡아 주세요. 먼저 배달하면 당신이 최고입니다!
+L2_0239	SID_C2J1M2QB	안젤리나가 토르텔리니 형제의 배달을 망쳤습니다! 형제가 실제로 주문한 피자를 그들의 아파트로 가져가세요. 하지만 조심하세요! 안젤리나는 보너스를 잃어서 화가 나 있습니다.
+L2_0240	SID_C2J1M3QB	듀폰 서클 근처에 있는 아주 중요한 인물에게 늦은 밤 특별 배달이 있습니다. 이 피자는 예술 작품이니 망가뜨리지 마세요. 아, 구매자가 누군지 알아보더라도 아무에게도 말하지 마세요.
+L2_0241	SID_C2J1M4QB	연례 피자 레이스가 열릴 시간입니다! 대통령님께 마지막 피자를 가장 먼저 배달해서 시내의 아마추어 배달원들을 이기세요!
+L2_0242	SID_C2J2M1QB	시내 곳곳으로 돌려야 할 렌터카가 한 무더기 있습니다. 직접 운전해서 가져다 놓고, 저 안젤리나라는 애보다 먼저 여기로 돌아오세요!
+L2_0243	SID_C2J2M2QB	〈퀵 앤 슬리퍼리〉의 시나리오 작가 피키 씨가 우리 차 한 대를 박살 냈고, 현장에서 그를 도와야 합니다. 렌터카 한 대로 그를 태워 가세요. 하지만 조심하세요. 보통 골칫거리가 아닙니다.
+L2_0244	SID_C2J2M3QB	마이클 토르텔리니가 주말에 쓸 고급 차를 빌리려는데, 그의 동료도 한 대 원하는 모양입니다. 안젤리나가 맡았으니 그녀보다 먼저 해내세요!
+L2_0245	SID_C2J2M4QB	워싱턴의 다른 장소로 보내야 할 차량이 넘쳐 납니다. 당신이 가장 먼저 차를 가져다 놓으면 보너스는 당신 겁니다!
+L2_0246	SID_C2J3M1QB	마이클 토르텔리니가 기차역까지 태워 달라고 하는데, 폼 나게 이동하고 싶어 합니다. 그를 모셔다 드리고 그의 변덕을 모두 받아 주세요.
+L2_0247	SID_C2J3M2QB	마을에 결혼식이 있는데 신랑 들러리가 반지를 들고 늦었습니다! 안젤리나는 이미 신랑 신부를 태우고 출발했습니다. 신랑 들러리를 태우고 먼저 교회에 도착하세요.
+L2_0248	SID_C2J3M3QB	알고 싶지 않은 이유로 스테파노 토르텔리니가 형을 따라다니려 합니다. 그의 지시를 따르세요. 마이클에게 너무 가까이 붙지 말고, 시야에서 놓치지도 마세요!
+L2_0249	SID_C2J3M4QB	피키 씨가 사나운 푸들 플러피를 데리고 여러 도그쇼에 가려는데, 우리 회사를 이동 수단으로 골랐습니다. 그를 도그쇼에 데려다 주되, 무슨 일이 있어도 화나게 하지 마세요! 그의 푸들은 미쳤습니다.
+L2_0250	SID_C2J4M1QB	오늘 팔아야 할 차량이 한 무더기입니다. 당신이라면 해낼 수 있다는 걸 압니다. 고객들을 시승시켜서 저 안젤리나라는 애보다 먼저 할당량을 채우세요!
+L2_0251	SID_C2J4M2QB	마이클 토르텔리니가 〈퀵 앤 슬리퍼리〉에 쓸 차를 물색하고 있습니다. 멋진 스포츠카를 원하는데, 그에게 팔 사람은 당신입니다! 내 눈이 틀리지 않았다는 걸 증명하고, 그분 말씀대로 하세요.
+L2_0252	SID_C2J4M3QB	〈퀵 앤 슬리퍼리〉의 최고 인기 영화배우 한 명이 우리에게서 차를 살지도 모릅니다! 상상이 가나요? 스포츠카를 찾고 있다고 하니, 이 판매를 성사시키세요. 알겠죠?
+L2_0253	SID_C2J4M4QB	아이고. 피키 씨가 새 차를 사려고 낡은 차를 팔겠다고 합니다. 시승해서 성능을 확인해 봐야 하는데, 좀 낡았으니 아주 조심하세요. 알겠죠?
+L2_0254	SID_C2J5M1QB	아주 지독한 스턴트 트랙을 준비했는데, 마지막은 근사한 카 체이스로 끝납니다. 겁쟁이가 아니라는 걸 보여 주고 좋은 영상을 찍어 주세요. 알았죠?
+L2_0255	SID_C2J5M2QB	우리 영웅들이 경찰에게 쫓기는 장면이 있는데, 스턴트 드라이버로 당신을 쓸지 안젤리나를 쓸지 모르겠습니다. 나가서 왜 당신을 써야 하는지 보여 주세요!
+L2_0256	SID_C2J5M3QB	이건 마음에 들 거야, 꼬마야. 안젤리나가 도주 차량을 운전할 텐데, 네가 그녀를 설득해서 멈추게 해야 해.
+L2_0257	SID_C2J5M4QB	자, 상황은 이렇습니다. 여러분 중 몇 명을 해고해야 합니다. 누구인지는 모르겠고요. 그러니 차를 타고 시내를 달리면서, 제가 남기고 싶은 사람이 바로 당신임을 보여 주세요. 알겠죠?
+L2_0258	SID_C2J6M1QB	워싱턴은 악당으로 가득하고, 그들을 잡아들일 사람은 당신입니다. 체포된 범죄자들이 이송을 기다리고 있습니다. 임무를 다하세요, 경관!
+L2_0259	SID_C2J6M2QB	스테파노 토르텔리니가 격분해서 형을 쫓고 있습니다. 누군가 다치기 전에 어떤 수단을 써서든 그를 멈춰 세우세요.
+L2_0260	SID_C2J6M3QB	마이클 토르텔리니가 누군가 자신에게 이상한 전화를 건다고 신고했습니다. 다음 통화를 역추적할 예정이니, 당신이 차에서 신호를 따라갈 준비를 하고 있어야 합니다.
+L2_0261	SID_C2J6M4QB	버릇없는 영화배우들이 〈퀵 앤 슬리퍼리〉 세트장에서 차를 여러 대 훔쳐 시내를 마구 질주하고 있습니다. 나가서 그들을 멈추게 하고, 법은 그들에게도 적용된다는 걸 보여 주세요.
+L2_0262	SID_C2J7M1QB	잘나가는 제작자가 마이클 토르텔리니와 거래하고 있다는 확실한 증거가 필요합니다. 그들이 만나는 장소와 시간을 알고 있으니, 카메라를 들고 둘이 함께 있는 사진을 몇 장 찍으세요.
+L2_0263	SID_C2J7M2QB	마이클과 스테파노 둘 다 잘나가는 제작자와 거래하는 모양입니다. 당신이 제작자의 운전기사로 위장하세요. 스테파노를 태워 마이클에게 데려다 주고, 무슨 일이 일어나는지 봅시다.
+L2_0264	SID_C2J7M3QB	형제가 화해했고 잘나가는 제작자의 정체가 드러났습니다. 하지만 그가 필름을 들고 달아나려 합니다! 그를 멈춰 세워 주겠습니까?
+L2_0265	SID_C1J1E1	안녕하세요, 배달 기사로 새 일을 시작하신 걸 환영합니다.
+L2_0266	SID_C1J1E2	여기서는 파리 곳곳에 온갖 물건을 배달하게 될 거예요...
+L2_0267	SID_C1J1E3	...제가 신입이라고 해서 막 부려 먹어도 된다는 뜻은 아니에요, 알겠죠?
+L2_0268	SID_C1J1E4	얌전히 굴면 잘 지낼 수 있을 거예요.
+L2_0269	SID_C1J1C1	봉주르. 내 이름은 마틸다야. 히스테리아 씨 밑에서 같이 일하게 된 것 같네.
+L2_0270	SID_C1J1C2	나한테는 좋은 일이고, 너한테는 나쁜 일이지.
+L2_0271	SID_C1J2E1	우리 택시 회사에 온 걸 환영해.
+L2_0272	SID_C1J2E2	회사에 새 피가 들어오다니 좋군. 시기도 정말 잘 골랐어!
+L2_0273	SID_C1J2E3	디터 클라인만이 파리에 오니까...
+L2_0274	SID_C1J2E4	...우리는 엄청 바빠질 거야!
+L2_0275	SID_C1J2C1	또 만났네! 새 직장을 구했다고 들었어. 나 없이는 재미없을 줄 알았다니까!
+L2_0276	SID_C1J2C2	그러니까, 우리 다시 파트너네!
+L2_0277	SID_C1J3E1	어서 와요, 젊은 기사님. 파리에서 가장 품격 있는 리무진 회사 중 하나에 오신 걸 환영합니다.
+L2_0278	SID_C1J3E2	우리는 품질과 고객 서비스를 최우선으로 합니다.
+L2_0279	SID_C1J3E3	그래서 디터 클라인만이 파리에 오면 우리가 모시게 된 겁니다.
+L2_0280	SID_C1J3C1	하! 나를 떼어 낼 수 있을 줄 알았어? 난 보통 리무진은 안 몰지만, 너를 위해서만 예외로 해 주지.
+L2_0281	SID_C1J3C2	네가 맨날 나를 이기는 거, 이제 지겨워!
+L2_0282	SID_C1J4E1	아주 중요한 일에 오신 걸 환영합니다.
+L2_0283	SID_C1J4E2	스칸디나비아 납치범 스벤을 이송하게 될 겁니다. 그리고 또...
+L2_0284	SID_C1J4E3	...디터 클라인만의 평생 공로상도요.
+L2_0285	SID_C1J4E4	그러니 정신 바짝 차리세요!
+L2_0286	SID_C1J4C1	네가 배달 기사로도, 택시 기사로도, 운전기사로도 나보다 낫다니. 더는 못 참아!
+L2_0287	SID_C1J4C2	이제 네 차를 박살 내서 가루로 만들어 주겠어!
+L2_0288	SID_C1J5E1	어서 오세요, 기사님. 이 일은 이전 일들에 비해 책임이 아주 큽니다.
+L2_0289	SID_C1J5E2	이제 사람들과, 그들의 목숨을 다루게 됩니다.
+L2_0290	SID_C1J5E3	클라인만이 납치된 뒤로 모두가 매우 예민합니다...
+L2_0291	SID_C1J5E4	...그러니 무슨 일이든 대비하세요.
+L2_0292	SID_C1J5C1	그래, 네가 이겼어. 포기할게.
+L2_0293	SID_C1J5C2	이제부터 그 바보 같은 차들은 너 혼자 다 가져.
+L2_0294	SID_C1J6E1	와 줘서 반갑습니다.
+L2_0295	SID_C1J6E2	클라인만 납치 사건으로 파리가 발칵 뒤집혔습니다.
+L2_0296	SID_C1J6E3	낭비할 시간이 없습니다.
+L2_0297	SID_C1J7E1	더 무슨 말이 필요하겠습니까? 그 스칸디나비아 놈들을 잡아 오세요!
+L2_0298	SID_C1J7E2	나를 위해, 파리를 위해...
+L2_0299	SID_C1J7E3	...그리고 발가락 양말을 위해서!
+L2_0300	SID_C1J1R1F1	놀랍지도 않군. 너는 놀랍니?
+L2_0301	SID_C1J1R1F2	겁쟁이 사장이 떠나는 순간 너도 끝이야!
+L2_0302	SID_C1J1R1F3	너무 쉬웠어!
+L2_0303	SID_C1J1R1S1	그래, 그래. 그래서 네가 나보다 잘했다고? 별일 아니네.
+L2_0304	SID_C1J1R3F1	어머, 소포를 망가뜨렸어? 어머, 어쩌나!
+L2_0305	SID_C1J1R3F2	하하! 소포를 박살 냈나 보지?
+L2_0306	SID_C1J1R3F3	그 소포는 안됐네.
+L2_0307	SID_P_CR_02_CO_SUCCESS_0	뭐, 괜찮아. 다른 부술 걸 찾으면 되지.
+L2_0308	SID_C1J1R4F1	하! 너무 쉬워서 자전거로도 했겠어!
+L2_0309	SID_C1J1R4F2	사장님 말씀을 들어. 자기가 무슨 말을 하는지 아는 분이야.
+L2_0310	SID_C1J1R4F3	원한다면 기꺼이 또 망신을 줄 수 있어.
+L2_0311	SID_C1J1R4S1	아, 그냥 운이 좋았던 거야. 그래도 축하는 해 줄게.
+L2_0312	SID_C1J2R4F1	이제 나한테 까불면 안 된다는 걸 알았겠지.
+L2_0313	SID_C1J2R4F2	앞으로 내 구역엔 얼씬도 하지 마, 꼬마야.
+L2_0314	SID_C1J2R4F3	오늘 뭔가 배웠나?
+L2_0315	SID_C1J2R4S1	이 일은 잊지 않겠어!
+L2_0316	SID_C1J3R2F1	뭘 기대했니, 꼬마야?
+L2_0317	SID_C1J3R2F2	패스트푸드는 이렇게 빠르다고!
+L2_0318	SID_C1J3R2F3	운전 학원으로 돌아가, 꼬마야!
+L2_0319	SID_C1J3R2S1	우와! 정말 멋진 주행이었어! 그 리무진들을 제대로 박살 냈지, 안 그래?
+L2_0320	SID_C1J4R1F1	오 라 라, 별로네. 별로야. 내가 네 주변을 빙글빙글 돌았잖아, 안 그래?
+L2_0321	SID_C1J4R1F2	하하하! 걱정하지 마! 다음엔 더 잘할 거야!
+L2_0322	SID_C1J4R1F3	하하! 그럴 수도 있지. 내가 너보다 훨씬 잘하는 건 네 잘못이 아니야.
+L2_0323	SID_C1J4R1S1	아, 또야! 하지만 다음엔 내가 이길 거야!
+L2_0324	SID_C2J1E1	벤베누토. 여기는 리얼 도우 피자 회사입니다...
+L2_0325	SID_C2J1E2	...워싱턴 최고의 피자 가게죠!
+L2_0326	SID_C2J1E3	토르텔리니 형제가 마을에 왔으니 장사가 잘될 겁니다. 그러니 열심히 일해야 합니다.
+L2_0327	SID_C2J1E4	제 피자는 예술 작품이니, 그렇게 다뤄 주길 바랍니다. 알아들었죠?
+L2_0328	SID_C2J1C1	저기. 나는 안젤리나야. 여기 오래 있을 생각은 없어...
+L2_0329	SID_C2J1C2	...그러니 내 앞길 막지 마.
+L2_0330	SID_C2J2E1	안녕하세요, 자기. 렌터카 파라다이스에 오신 걸 환영해요.
+L2_0331	SID_C2J2E2	여기서는 높은 분이든 낮은 분이든, 부자든 가난한 사람이든 모두에게 차를 빌려 드려요.
+L2_0332	SID_C2J2E3	근무 시간은 따지지 않아요. 결과만 중요하니까, 할당량 채우는 데 집중해 봐요, 알겠죠?
+L2_0333	SID_C2J2E4	좋아요! 당신이 호흡을 맞춰 줄 줄 알았어요!
+L2_0334	SID_C2J2C1	헐! 아무래도 널 못 떼어 내겠네.
+L2_0335	SID_C2J2C2	너무 익숙해지진 마. 이번엔 내가 이길 테니까.
+L2_0336	SID_C2J3E1	워싱턴 최고의 리무진 회사에 오신 걸 환영합니다.
+L2_0337	SID_C2J3E2	우리 고객은 대통령과 외교관들이고...
+L2_0338	SID_C2J3E3	...최근에는 제작자와 영화배우들도 있습니다. 그런 고객들은 각별히 신경 써서 모시길 권합니다.
+L2_0339	SID_C2J3E4	그분들은 우리 회사에 큰돈을 가져다줍니다.
+L2_0340	SID_C2J3C1	여기서 널 보게 될 줄이야.
+L2_0341	SID_C2J3C2	요즘은 누구나 리무진 기사가 될 수 있다는 걸 증명하는군.
+L2_0342	SID_C2J4E1	어이, 꼬마! 렌터카 파라다이스에 있는 내 여동생이 널 강력 추천했어!
+L2_0343	SID_C2J4E2	네가 최고라고 하더라!
+L2_0344	SID_C2J4E3	카 세일즈 헤븐에 오신 걸 환영합니다...
+L2_0345	SID_C2J4E4	...여기서는 할당량이 곧 삶이고 커피 휴식은 과대평가된 것이죠!
+L2_0346	SID_C2J4C1	날 따라다니는 거지, 맞지? 이 일에서 정말 네가 나보다 낫다고 생각해?
+L2_0347	SID_C2J4C2	네가 얼마나 틀렸는지 보여 줄게!
+L2_0348	SID_C2J5E1	〈퀵 앤 슬리퍼리〉 촬영장에 오신 걸 환영합니다.
+L2_0349	SID_C2J5E2	내가 마이클 토르텔리니요. 모를 리 없겠지만...
+L2_0350	SID_C2J5E3	...당신과 안젤리나가 나의 주력 스턴트 드라이버가 될 겁니다.
+L2_0351	SID_C2J5E4	잘하면 간식 테이블에서 최고급 치즈를 맛볼 수 있을 겁니다.
+L2_0352	SID_C2J5C1	좋아. 네가 자꾸 귀찮게 구니까, 이 분야는 내 것이라는 걸 보여 주지.
+L2_0353	SID_C2J5C2	안전벨트 매고 박살 날 준비나 해.
+L2_0354	SID_C2J6E1	안녕하세요, 경관님. 워싱턴에서 가장 험한 관할 구역 중 한 곳에 오신 걸 환영합니다.
+L2_0355	SID_C2J6E2	여러분은 시민을 보호하고 봉사하기 위해 여기 있는 겁니다.
+L2_0356	SID_C2J6E3	저는 최고를 기대합니다. 당신이 최고 중 한 명이니까요.
+L2_0357	SID_C2J6E4	알겠습니까?
+L2_0358	SID_C2J6C1	아! 포기야! 너한테 질렸어, 다른 나라로 이사 갈 거야...
+L2_0359	SID_C2J6C2	...프랑스쯤으로. 그러니 감히 더는 따라오지 마.
+L2_0360	SID_C2J7E1	이제 퍼즐을 맞춰서 진짜 무슨 일이 벌어지고 있는지 알아낼 때입니다.
+L2_0361	SID_C2J7E2	필름을 감듯이 이 음모를 폭로하세요.
+L2_0362	SID_C2J7E3	무엇이 현상되는지 지켜봅시다.
+L2_0363	SID_C2J1R1F1	네가 하루를 버티면 놀랄 거야.
+L2_0364	SID_C2J1R1F2	그가 널 다음 비밀 재료로 쓰지 않으면 다행인 줄 알아.
+L2_0365	SID_C2J1R1F3	다음엔 널 반으로 썰어 버릴 거야.
+L2_0366	SID_C2J1R1S1	일부러 져 줬어. 네가 졌을 때 그들이 너한테 어떤 짓을 할지 생각하면 차마 견딜 수 없어서.
+L2_0367	SID_C2J1R2F1	다시는 나한테 까불지 마, 꼬마야.
+L2_0368	SID_C2J1R2F2	꼴좋다, 애송이.
+L2_0369	SID_C2J1R2F3	나를 속이려 들면 이렇게 되는 거야.
+L2_0370	SID_C2J1R2S1	또 날 바보로 만들면 파스타 집 놈들에게 팔아 버릴 거야.
+L2_0371	SID_C2J2R1F1	음, 그 보너스 참 맛있네.
+L2_0372	SID_C2J2R1F2	렌터카 사업도 감당하지 못하는 것 같네.
+L2_0373	SID_C2J2R1F3	그만두는 게 좋겠어. 이 일을 하기엔 너무 어려.
+L2_0374	SID_C2J2R1S1	별것 아니네. 보너스는 가져, 꼬마야, 내가 쏠게. 네 기준은 내 기준에 근처도 못 가니까.
+L2_0375	SID_C2J3R2F1	다 네 잘못이야. 네가 느린 걸 난들 어쩌겠어.
+L2_0376	SID_C2J3R2F2	서두르면 웨딩 케이크를 한입 먹을 수 있을지도 몰라.
+L2_0377	SID_C2J3R2F3	뭐, 내가 널 기다렸어야 했다고 따질 수도 있겠지. 기다렸을 텐데, 근데... 알잖아...
+L2_0378	SID_C2J3R2S1	뭐, 적어도 결혼식은 구했네. 뭐든 건지는 게 있겠지.
+L2_0379	SID_C2J4R1F1	다시 한번, 내가 우월하군.
+L2_0380	SID_C2J4R1F2	너무 애쓰는구나, 꼬마야. 렌터카로 돌아가서 연습이나 더 해.
+L2_0381	SID_C2J4R1F3	이건 네 수준을 넘어선 일이야. 지금 그만둬도 아무도 탓하지 않을 거야.
+L2_0382	SID_C2J4R1S1	흥! 그 보너스가 뭐 대수라고?
+L2_0383	SID_C2J4R2F1	그 일은 나한테 줬어야 했어.
+L2_0384	SID_C2J4R2F2	나한테 탓 돌리지 마. 전부 네 잘못이야.
+L2_0385	SID_C2J4R2F3	잘난 척하지 마. 어차피 영화에 네 자리는 없을 테니까.
+L2_0386	SID_C2J4R2S1	그래, 뭐... 제작자 한 명 기쁘게 했다고 스타가 된 줄 알지는 마.
+L2_0387	SID_C2J5R1F1	내가 아까 뭐라고 했지? 내가 뭐라고 했냐고?
+L2_0388	SID_C2J5R1F2	이게 끝날 때쯤엔 나도 스타가 될 거야.
+L2_0389	SID_C2J5R1F3	화내지 마, 꼬마야. 내가 이번엔 널 이길 거라는 거 알았잖아.
+L2_0390	SID_C2J5R1S1	저 사람이 계속 저렇게 말하면 스턴트 드라이버답게 그 ****를 짓밟아 주겠어.
+L2_0391	SID_C2J5R2F1	이번엔 내가 꽤 크게 이겼지, 그렇지?
+L2_0392	SID_C2J5R2F2	뭐, 나는 프로니까.
+L2_0393	SID_C2J5R2F3	그분 말씀을 들어. 자기가 무슨 말을 하는지 아시는 분이야.
+L2_0394	SID_C2J5R2S1	확실하진 않지만 평생 이렇게 큰 *****는 처음 만나 봐. 그리고 이번엔 너 얘기가 아니야.
+L2_0395	SID_C2J5R3F1	멍도 거의 안 들었어.
+L2_0396	SID_C2J5R3F2	넌 약해. 다음엔 네 차를 박살 낼 거야. 그땐 카메라도 안 돌고 있을 거고.
+L2_0397	SID_C2J5R3F3	경쟁 상대가 약하면 잘하기도 쉬운 법이지.
+L2_0398	SID_C2J5R3S1	아버지의 클래식카 컬렉션을 걸고 맹세하는데, 저 *****가 계속 나를 이렇게 깔보면 그 필름을 백만 조각으로 찢어 버릴 거야.
+L2_0399	SID_STARTTOMENU	START를 누르세요
+L2_0400	SID_PAINTJOBFOUND	페인트 발견!
+L2_0401	SID_SECRETCARFOUND	비밀 차량 발견!
+L2_0402	SID_JOBCOMPLETED	임무 완료!
+L2_0403	SID_JOBFAILED	임무 실패!
+L2_0404	SID_C1J1R1INSTRUCTIONS	마틸다보다 먼저 상자를 배달하세요!
+L2_0405	SID_C1J1R1FAILED	마틸다가 마지막 상자를 배달했습니다!
+L2_0406	SID_C1J1R1COMPLETED	마지막 상자 배달 완료!
+L2_0407	SID_C1J1R101	상자를 실었습니다!
+L2_0408	SID_C1J1R102	상자를 배달했습니다!
+L2_0409	SID_C1J1R2INSTRUCTIONS	상자를 먼저 모두 배달하세요!
+L2_0410	SID_C1J1R2FAILED	먼저 끝내지 못했습니다!
+L2_0411	SID_C1J1R2COMPLETED	먼저 끝냈습니다!
+L2_0412	SID_C1J1R3INSTRUCTIONS	스벤의 소포를 가져오세요!
+L2_0413	SID_C1J1R302	소포를 배달하세요! 조심하세요, 깨지기 쉬운 화물입니다!
+L2_0414	SID_C1J1R303	어이쿠! 마틸다를 피하세요!
+L2_0415	SID_C1J1R304	빨간 구역에서 멈추세요! 젠장.
+L2_0416	SID_C1J1R3FAILED	스벤에게 소포를 전달하지 못했습니다!
+L2_0417	SID_C1J1R3COMPLETED	스벤이 소포를 받았습니다!
+L2_0418	SID_C1J1R4INSTRUCTIONS	마틸다보다 먼저 신문을 배달하세요!
+L2_0419	SID_C1J1R4FAILED	마틸다가 마지막 신문을 배달했습니다!
+L2_0420	SID_C1J1R4COMPLETED	마지막 신문 배달 완료!
+L2_0421	SID_C1J1R401	신문 배달 완료!
+L2_0422	SID_C1J2R1INSTRUCTIONS	승객을 태우세요!
+L2_0423	SID_C1J2R102	승객을 내려 주세요!
+L2_0424	SID_C1J2R1FAILED	근무를 마치지 못했습니다!
+L2_0425	SID_C1J2R1COMPLETED	근무 완료!
+L2_0426	SID_C1J2R2INSTRUCTIONS	모든 체크포인트를 가장 먼저 통과하세요!
+L2_0427	SID_C1J2R2FAILED	먼저 끝내지 못했습니다!
+L2_0428	SID_C1J2R2COMPLETED	먼저 끝냈습니다!
+L2_0429	SID_C1J2R3INSTRUCTIONS	올레를 태우세요!
+L2_0430	SID_C1J2R302	올레의 친구를 태우세요!
+L2_0431	SID_C1J2R303	미트볼을 스벤의 호텔로 가져가세요!
+L2_0432	SID_C1J2R3FAILED	스칸디나비아 사람들이 호텔에 도착하지 못했습니다!
+L2_0433	SID_C1J2R3COMPLETED	스칸디나비아 사람들을 배달했습니다!
+L2_0434	SID_C1J2R4INSTRUCTIONS	승객을 가로채세요!
+L2_0435	SID_C1J2R402	승객을 내려 주세요!
+L2_0436	SID_C1J2R403	우와! 마틸다가 쫓아오고 있어요!
+L2_0437	SID_C1J2R4FAILED	모두 가로채지 못했습니다!
+L2_0438	SID_C1J2R4COMPLETED	잘했어요! 모두 가로챘습니다!
+L2_0439	SID_C1J3R1INSTRUCTIONS	스벤을 버스 정류장까지 태워 가세요!
+L2_0440	SID_C1J3R102	이런! 경찰이다! 서두르세요!
+L2_0441	SID_C1J3R1FAILED	스벤이 체포되었습니다!
+L2_0442	SID_C1J3R1COMPLETED	스벤이 버스 정류장에 도착했습니다!
+L2_0443	SID_C1J3R2INSTRUCTIONS	마틸다보다 먼저 식당에 도착하세요!
+L2_0444	SID_C1J3R2FAILED	마틸다가 이겼습니다!
+L2_0445	SID_C1J3R2COMPLETED	마틸다가 졌습니다!
+L2_0446	SID_C1J3R3INSTRUCTIONS	버스 정류장에서 클라인만을 태우세요!
+L2_0447	SID_C1J3R302	클라인만을 호텔로 데려가세요!
+L2_0448	SID_C1J3R3FAILED	클라인만이 호텔에 도착하지 못했습니다!
+L2_0449	SID_C1J3R3FAILED2	어차피 클라인만은 우스운 이름이에요!
+L2_0450	SID_C1J3R3COMPLETED	클라인만이 호텔에 도착했습니다!
+L2_0451	SID_C1J3R4INSTRUCTIONS	베리웰시 부인을 미용실에 모셔다 드리세요!
+L2_0452	SID_C1J3R401	다음은 카페로!
+L2_0453	SID_C1J3R402	다음은 쇼핑몰로!
+L2_0454	SID_C1J3R403	스파로 가세요!
+L2_0455	SID_C1J3R404	다정한 할머니를 집에 모셔다 드리세요!
+L2_0456	SID_C1J3R4FAILED	당신은 끝장입니다.
+L2_0457	SID_C1J3R4COMPLETED	베리웰시 부인이 만족했습니다.
+L2_0458	SID_C1J4R1INSTRUCTIONS	마틸다보다 먼저 금을 금고에 가져가세요!
+L2_0459	SID_C1J4R1FAILED	마틸다가 금고에 먼저 도착했습니다!
+L2_0460	SID_C1J4R1COMPLETED	금고에 금을 배달했습니다!
+L2_0461	SID_C1J4R101	금을 확보했습니다!
+L2_0462	SID_C1J4R102	이제 금고로 돌아가세요!
+L2_0463	SID_C1J4R2INSTRUCTIONS	경찰서에서 스벤을 태우세요!
+L2_0464	SID_C1J4R202	스벤을 버스 정류장까지 데려가세요!
+L2_0465	SID_C1J4R203	조심하세요! 스벤의 친구들이 쫓아오고 있어요!
+L2_0466	SID_C1J4R2FAILED	스벤을 정류장까지 데려가지 못했습니다!
+L2_0467	SID_C1J4R2COMPLETED	스벤을 정류장까지 데려갔습니다!
+L2_0468	SID_C1J4R3INSTRUCTIONS	상을 금고로 옮기세요!
+L2_0469	SID_C1J4R302	으악! 스칸디나비아 사람들이 온다. 또!
+L2_0470	SID_C1J4R3COMPLETED	상을 안전하게 옮겼습니다!
+L2_0471	SID_C1J4R3FAILED	상을 안전하게 옮기지 못했습니다!
+L2_0472	SID_C1J4R4INSTRUCTIONS	베리웰시 부인의 보석을 가져오지 않으면 끝장입니다!
+L2_0473	SID_C1J4R4FAILED	당신은 완전히 끝장입니다.
+L2_0474	SID_C1J4R4COMPLETED	끝장나지 않았습니다.
+L2_0475	SID_C1J4R404	보석을 베리웰시 부인의 집으로 돌려주세요!
+L2_0476	SID_C1J4R401	보석을 확보했습니다!
+L2_0477	SID_C1J5R1INSTRUCTIONS	환자를 태우세요!
+L2_0478	SID_C1J5R101	환자를 병원으로 데려가세요!
+L2_0479	SID_C1J5R1FAILED	근무를 마치지 못했습니다!
+L2_0480	SID_C1J5R1COMPLETED	근무를 마쳤습니다!
+L2_0481	SID_C1J5R2INSTRUCTIONS	클라인만의 경호원을 태우세요!
+L2_0482	SID_C1J5R201	클라인만의 경호원을 병원으로 데려가세요!
+L2_0483	SID_C1J5R2FAILED	클라인만의 경호원을 병원에 데려가지 못했습니다!
+L2_0484	SID_C1J5R2COMPLETED	클라인만의 경호원을 병원에 데려갔습니다!
+L2_0485	SID_C1J5R3INSTRUCTIONS	충돌 현장으로! 서두르세요!
+L2_0486	SID_C1J5R301	병원으로 돌아가세요!
+L2_0487	SID_C1J5R3FAILED	충돌 현장에 도착하지 못했습니다!
+L2_0488	SID_C1J5R3FAILED2	병원에 도착하지 못했습니다!
+L2_0489	SID_C1J5R3COMPLETED	병원에 도착했습니다!
+L2_0490	SID_C1J5R4INSTRUCTIONS	베리웰시 부인과 부인의 손가락을 병원으로 데려가세요!
+L2_0491	SID_C1J5R4FAILED	베리웰시 부인의 손가락은 아직 부러진 상태입니다!
+L2_0492	SID_C1J5R4COMPLETED	베리웰시 부인의 손가락을 구했습니다!
+L2_0493	SID_C1J6R1INSTRUCTIONS	범인을 태우세요!
+L2_0494	SID_C1J6R101	범인을 경찰서로 데려가세요!
+L2_0495	SID_C1J6R1FAILED	범인을 전부 감옥에 넣지 못했습니다!
+L2_0496	SID_C1J6R1COMPLETED	범인을 전부 철창에 넣었습니다!
+L2_0497	SID_C1J6R2INSTRUCTIONS	잉가를 쫓으세요!
+L2_0498	SID_C1J6R201	잉가가 가까이 있습니다! 차를 들이받으세요!
+L2_0499	SID_C1J6R2FAILED	잉가는 당신에겐 벅찬 상대입니다!
+L2_0500	SID_C1J6R2COMPLETED	잉가를 체포해 철창에 넣었습니다!
+L2_0501	SID_C1J6R3INSTRUCTIONS	첫 번째 검문소로 가세요!
+L2_0502	SID_C1J6R301	다음 검문소로!
+L2_0503	SID_C1J6R3FAILED	검문소를 전부 돌지 못했습니다!
+L2_0504	SID_C1J6R3COMPLETED	모든 검문소에 인원을 배치했습니다!
+L2_0505	SID_C1J7R1INSTRUCTIONS	올레를 미행하세요! 너무 붙지도, 놓치지도 마세요!
+L2_0506	SID_C1J7R101	미트볼 녀석이 뭔가 꾸미고 있습니다!
+L2_0507	SID_C1J7R1FAILED	너무 가까이 갔습니다! 올레에게 들켰습니다!
+L2_0508	SID_C1J7R1FAILED2	올레가 도망갔습니다! 발가락 양말은 없습니다!
+L2_0509	SID_C1J7R1COMPLETED	스칸디나비아인들은 끝장입니다!
+L2_0510	SID_C1J7R2INSTRUCTIONS	스칸디나비아인들을 태우세요!
+L2_0511	SID_C1J7R201	다음 사람을 태우러 가세요!
+L2_0512	SID_C1J7R202	다음 장소로 서두르세요!
+L2_0513	SID_C1J7R203	감옥에선 미트볼 안 줍니다!
+L2_0514	SID_C1J7R204	TT 한 대에 스칸디나비아인이 몇 명이나 탈까요?
+L2_0515	SID_C1J7R205	스칸디나비아인들을 경찰서로 데려가세요!
+L2_0516	SID_C1J7R2FAILED	스칸디나비아인들이 겁먹고 발을 뺐습니다!
+L2_0517	SID_C1J7R2COMPLETED	스칸디나비아인들이 증언하기로 했습니다!
+L2_0518	SID_C1J7R3INSTRUCTIONS	올레를 쫓으세요! 트렁크에 클라인만이 있습니다!
+L2_0519	SID_C1J7R3FAILED	슈니첼! 클라인만을 놓쳤습니다!
+L2_0520	SID_C1J7R3COMPLETED	만세! 클라인만을 구출했습니다!
+L2_0521	SID_C2J1R1INSTRUCTIONS	안젤리나보다 먼저 피자를 배달하세요!
+L2_0522	SID_C2J1R1FAILED	안젤리나가 마지막 피자를 배달했습니다!
+L2_0523	SID_C2J1R1COMPLETED	마지막 피자 배달 완료!
+L2_0524	SID_C2J1R101	피자 배달 완료!
+L2_0525	SID_C2J1R2INSTRUCTIONS	토르텔리니 형제에게 피자를 배달하세요!
+L2_0526	SID_C2J1R2FAILED	형제가 피자를 받지 못했습니다!
+L2_0527	SID_C2J1R2COMPLETED	토르텔리니 형제가 피자를 받았습니다!
+L2_0528	SID_C2J1R201	피자가 망가지지 않게 조심하세요!
+L2_0529	SID_C2J1R202	조심하세요! 안젤리나가 바짝 뒤쫓고 있습니다!
+L2_0530	SID_C2J1R4INSTRUCTIONS	피자를 먼저 배달하세요!
+L2_0531	SID_C2J1R4FAILED	피자를 먼저 다 배달하지 못했습니다!
+L2_0532	SID_C2J1R4COMPLETED	피자를 전부 먼저 배달했습니다!
+L2_0533	SID_C2J1R3INSTRUCTIONS	치즈 추가 피자를 손님에게 배달하세요!
+L2_0534	SID_C2J1R3FAILED	배달에 실패했습니다!
+L2_0535	SID_C2J1R3COMPLETED	마이클 토르텔리니에게 피자를 배달했습니다. 하지만 아무에게도 말하지 마세요.
+L2_0536	SID_C2J2R1INSTRUCTIONS	안젤리나보다 먼저 차를 배달하세요!
+L2_0537	SID_C2J2R1FAILED	안젤리나가 먼저 차를 다 배달했습니다!
+L2_0538	SID_C2J2R1COMPLETED	차를 먼저 다 배달했습니다!
+L2_0539	SID_C2J2R101	차량 교환 완료!
+L2_0540	SID_C2J2R2INSTRUCTIONS	피키 씨를 충돌 현장으로 데려다주세요!
+L2_0541	SID_C2J2R2FAILED	현장에 도착하지 못했습니다!
+L2_0542	SID_C2J2R2FAILED2	차를 되찾아 오지 못했습니다!
+L2_0543	SID_C2J2R2COMPLETED	차를 멀쩡하게 되찾아 왔습니다!
+L2_0544	SID_C2J2R201	차를 렌터카 매장으로 가져가세요!
+L2_0545	SID_C2J2R4INSTRUCTIONS	렌터카 매장에 먼저 차를 가져가세요!
+L2_0546	SID_C2J2R4FAILED	렌터카 매장에 먼저 도착하지 못했습니다!
+L2_0547	SID_C2J2R4COMPLETED	렌터카 매장에 먼저 도착했습니다!
+L2_0548	SID_C2J2R3INSTRUCTIONS	안젤리나보다 먼저 마이클에게 차를 가져가세요!
+L2_0549	SID_C2J2R3FAILED	안젤리나가 마이클에게 먼저 도착했습니다!
+L2_0550	SID_C2J2R3COMPLETED	안젤리나보다 먼저 마이클에게 도착했습니다!
+L2_0551	SID_C2J3R4INSTRUCTIONS	피키 씨를 도그쇼에 데려다주세요!
+L2_0552	SID_C2J3R4FAILED	도그쇼를 전부 돌지 못했습니다!
+L2_0553	SID_C2J3R4FAILED2	플러피의 복수는 끔찍할 겁니다.
+L2_0554	SID_C2J3R4COMPLETED	모든 도그쇼에 참가했습니다!
+L2_0555	SID_C2J3R4COMPLETED2	플러피가 살려 주겠답니다.
+L2_0556	SID_C2J3R401	다음 도그쇼로!
+L2_0557	SID_C2J3R402	피키 씨를 집에 데려다주세요!
+L2_0558	SID_C2J3R2INSTRUCTIONS	신랑 들러리를 결혼식에 데려다주세요!
+L2_0559	SID_C2J3R2FAILED	신랑 들러리를 제시간에 결혼식에 데려가지 못했습니다!
+L2_0560	SID_C2J3R2COMPLETED	신랑 들러리를 제시간에 결혼식에 데려갔습니다!
+L2_0561	SID_C2J3R201	서두르세요! 신랑 신부를 태운 안젤리나가 앞서 있습니다!
+L2_0562	SID_C2J3R3INSTRUCTIONS	마이클을 미행하세요! 너무 붙지도, 놓치지도 마세요!
+L2_0563	SID_C2J3R3FAILED	마이클에게 너무 가까이 갔습니다!
+L2_0564	SID_C2J3R3COMPLETED	마이클을 듀폰 서클까지 추적했습니다.
+L2_0565	SID_C2J3R3FAILED2	마이클을 시야에서 놓쳤습니다!
+L2_0566	SID_C2J3R301	마이클을 계속 따라가세요!
+L2_0567	SID_C2J3R1INSTRUCTIONS	마이클의 친구를 태우세요!
+L2_0568	SID_C2J3R1FAILED	마이클의 친구를 태우지 못했습니다!
+L2_0569	SID_C2J3R1FAILED2	기차를 놓쳤습니다!
+L2_0570	SID_C2J3R1FAILED3	게다가 당신한테선 묵은 치즈 냄새가 납니다!
+L2_0571	SID_C2J3R1COMPLETED	마이클과 잘나가는 제작자를 제시간에 기차역에 데려갔습니다!
+L2_0572	SID_C2J3R101	출발하세요! 기차는 기다려 주지 않습니다!
+L2_0573	SID_C2J3R102	이런! 마이클이 시간을 착각했습니다! 서두르세요!
+L2_0574	SID_C2J4R1INSTRUCTIONS	손님을 태우고 동네 한 바퀴 도세요!
+L2_0575	SID_C2J4R1FAILED	할당량을 채우지 못했습니다!
+L2_0576	SID_C2J4R1COMPLETED	할당량을 채웠습니다!
+L2_0577	SID_C2J4R101	자동차 매장으로 돌아가세요!
+L2_0578	SID_C2J4R2INSTRUCTIONS	마이클을 위해 전속력으로 달리세요!
+L2_0579	SID_C2J4R2FAILED	마이클이 언짢아합니다! 이 차는 안 살 겁니다.
+L2_0580	SID_C2J4R2COMPLETED	마이클이 만족했습니다. 이 차를 살 겁니다.
+L2_0581	SID_C2J4R201	속도를 줄이지 마세요!
+L2_0582	SID_C2J4R202	이것저것 들이받으세요!
+L2_0583	SID_C2J4R203	점프할 곳을 찾으세요!
+L2_0584	SID_C2J4R204	피자를 사세요! 치즈 듬뿍으로!
+L2_0585	SID_C2J4R205	안젤리나와 자동차 매장까지 경주하세요!
+L2_0586	SID_C2J4R3INSTRUCTIONS	영화배우를 태우고 달리세요!
+L2_0587	SID_C2J4R3FAILED	영화배우가 고소할 겁니다.
+L2_0588	SID_C2J4R3COMPLETED	영화배우가 고소하지 않을 겁니다.
+L2_0589	SID_C2J4R301	밟으세요! 더 빨리!
+L2_0590	SID_C2J4R302	이런! 경찰이다! 피하세요!
+L2_0591	SID_C2J4R303	자동차 매장으로 돌아가세요!
+L2_0592	SID_C2J4R4INSTRUCTIONS	피키 씨의 차로 동네 한 바퀴 돌고 오세요!
+L2_0593	SID_C2J4R4FAILED	한 바퀴를 다 돌지 못했습니다. 플러피가 대가를 치르게 할 겁니다.
+L2_0594	SID_C2J4R4COMPLETED	한 바퀴를 다 돌았습니다. 플러피가 살려 주겠답니다.
+L2_0595	SID_C2J4R401	조심하세요! 낡은 차입니다!
+L2_0596	SID_C2J4R402	자동차 매장으로 돌아가세요!
+L2_0597	SID_C2J5R1INSTRUCTIONS	마이클의 스턴트 코스를 통과하세요!
+L2_0598	SID_C2J5R1FAILED	마이클의 코스를 완주하지 못했습니다!
+L2_0599	SID_C2J5R1COMPLETED	마이클의 코스를 완주했습니다!
+L2_0600	SID_C2J5R101	안젤리나와 결승선까지 경주하세요!
+L2_0601	SID_C2J5R2INSTRUCTIONS	안젤리나보다 먼저 결승선에 들어오세요!
+L2_0602	SID_C2J5R2FAILED	안젤리나에게 졌습니다!
+L2_0603	SID_C2J5R2COMPLETED	안젤리나를 이겼습니다!
+L2_0604	SID_C2J5R3INSTRUCTIONS	안젤리나를 들이받아 멈춰 세우세요!
+L2_0605	SID_C2J5R3FAILED	안젤리나는 당신에겐 벅찬 상대입니다!
+L2_0606	SID_C2J5R3COMPLETED	안젤리나를 박살 냈습니다!
+L2_0607	SID_C2J5R4INSTRUCTIONS	다른 스턴트 드라이버들과 결승선까지 경주하세요!
+L2_0608	SID_C2J5R4FAILED	1등을 못 했습니다! 마이클이 당신을 자를 겁니다!
+L2_0609	SID_C2J5R4COMPLETED	1등으로 들어왔습니다! 모두에게 치즈를!
+L2_0610	SID_C2J6R1INSTRUCTIONS	범인을 태우세요!
+L2_0611	SID_C2J6R1FAILED	범인을 전부 감옥에 넣지 못했습니다!
+L2_0612	SID_C2J6R1COMPLETED	범인을 전부 철창에 넣었습니다!
+L2_0613	SID_C2J6R101	범인을 경찰서로 데려가세요!
+L2_0614	SID_C2J6R2INSTRUCTIONS	스테파노가 마이클을 산산조각 내기 전에 찾으세요!
+L2_0615	SID_C2J6R2FAILED	스테파노에게서 마이클을 구하지 못했습니다!
+L2_0616	SID_C2J6R2COMPLETED	마이클은 무사합니다. 치즈도 배불리 먹었고요.
+L2_0617	SID_C2J6R201	마이클이 박살 나기 전에 스테파노를 멈춰 세우세요!
+L2_0618	SID_C2J6R3INSTRUCTIONS	무선 신호를 따라가세요!
+L2_0619	SID_C2J6R3FAILED	신호를 놓쳤습니다!
+L2_0620	SID_C2J6R3COMPLETED	신호의 발신지를 추적해 냈습니다!
+L2_0621	SID_C2J6R301	신호를 계속 따라가세요!
+L2_0622	SID_C2J6R4INSTRUCTIONS	영화배우들을 멈춰 세우세요!
+L2_0623	SID_C2J6R4FAILED	영화배우들이 아직 활개 치고 있습니다!
+L2_0624	SID_C2J6R4COMPLETED	스타들을 전원 검거했습니다.
+L2_0625	SID_C2J6R401	검거!
+L2_0626	SID_C2J6R402	거-거-거-검거!
+L2_0627	SID_C2J6R403	테드의 버스!
+L2_0628	SID_C2J7R1INSTRUCTIONS	마이클과 잘나가는 제작자의 접선 장소를 찾으세요!
+L2_0629	SID_C2J7R1FAILED	회의에 늦었습니다!
+L2_0630	SID_C2J7R1COMPLETED	제시간에 회의에 도착했습니다.
+L2_0631	SID_C2J7R2INSTRUCTIONS	스테파노를 약속 장소로 데려다주세요!
+L2_0632	SID_C2J7R2FAILED	스테파노가 약속을 놓쳤습니다! 당신에게 치즈는 없습니다!
+L2_0633	SID_C2J7R2COMPLETED	스테파노가 약속 장소에 도착했습니다!
+L2_0634	SID_C2J7R3INSTRUCTIONS	잘나가는 제작자를 혼내 주세요!
+L2_0635	SID_C2J7R3FAILED	잘나가는 제작자가 도망갔습니다!
+L2_0636	SID_C2J7R3COMPLETED	잡았습니다! 뛰어난 활약입니다!
+L2_0637	SID_CAR_UI_1	워싱턴의 첫 블리츠 레이스 3개를 완료하면 이 차가 잠금 해제됩니다.
+L2_0638	SID_CAR_UI_2	이 차와 덤으로 딸려 오는 발가락 양말을 갖고 싶다면 파리 특수 요원 임무를 완료하세요.
+L2_0639	SID_CAR_UI_3	파리의 첫 블리츠 레이스 6개를 완료하면 이 차가 잠금 해제됩니다.
+L2_0642	SID_CAR_UI_6	워싱턴의 첫 블리츠 레이스 6개를 완료하면 이 차가 잠금 해제됩니다.
+L2_0643	SID_CAR_UI_7	세상에! 워싱턴 자동차 판매원 임무를 완료해야 이 차가 풀린다고, 알아들었지?
+L2_0644	SID_CAR_UI_8	사나이답게 워싱턴 스턴트 드라이버 임무를 완료하고 이 녀석을 풀어 봐.
+L2_0646	SID_CAR_UI_10	워싱턴 렌터카 운전사 임무를 완료하면 이 차가 잠금 해제됩니다.
+L2_0647	SID_CAR_UI_11	이봐, 꼬마. 워싱턴 사립 탐정 임무를 완료하면 이 화끈한 녀석이 풀려.
+L2_0648	SID_CAR_UI_12	이보게 친구, 신사답게 파리의 첫 블리츠 레이스 3개를 완료하고 이 차를 풀어 보게나.
+L2_0650	SID_CAR_UI_14	워싱턴 피자 배달원 임무를 완료하면 이 추억의 클래식 카가 풀립니다.
+L2_0651	SID_CAR_UI_15	'전부' 완료하면 스웨덴에서 온 이 괴물이 풀립니다!
+L2_0652	SID_CAR_UI_16	워싱턴의 열 번째 블리츠 레이스에서 우승하면 이 차가 잠금 해제됩니다.
+L2_0654	SID_CAR_UI_18	파리의 열 번째 블리츠 레이스에서 우승하면 이 차가 잠금 해제됩니다.
+L2_0655	SID_CAR_UI_19	워싱턴 리무진 기사 임무를 완료하면 이 차가 잠금 해제됩니다.
+L2_0660	SID_CAR_UI_24	파리의 열 번째 체크포인트 레이스에서 우승하면 이 차가 잠금 해제됩니다.
+L2_0661	SID_CAR_UI_25	워싱턴의 열 번째 체크포인트 레이스에서 우승하면 이 차가 잠금 해제됩니다.
+L2_0662	SID_CAR_UI_50	파리 배달원 임무를 완료하면 이 깜찍한 녀석이 풀립니다.
+L2_0663	SID_CAR_UI_101	파리의 첫 체크포인트 레이스 6개에서 우승하면 이 차가 잠금 해제됩니다.
+L2_0664	SID_CAR_UI_102	파리 경비원 임무를 완료하면 이 차가 잠금 해제됩니다.
+L2_0666	SID_CAR_UI_104	파리 전속 운전사 임무를 완료하면 이 차가 잠금 해제됩니다.
+L2_0667	SID_CAR_UI_105	워싱턴의 첫 체크포인트 레이스 6개에서 우승하면 이 차가 잠금 해제됩니다.
+L2_0668	SID_CAR_UI_106	파리의 첫 체크포인트 레이스 3개에서 우승하면 이 신나는 차량이 풀립니다.
+L2_0669	SID_CAR_UI_107	잘 듣게, 경관. 파리 경찰 임무를 완료하면 이 차량이 풀리네.
+L2_0670	SID_CAR_UI_108	파리 택시 기사 임무를 완료하면 이 차가 잠금 해제됩니다.
+L2_0671	SID_CAR_UI_109	잘 듣게. 워싱턴 경찰 임무를 완료하면 이 차량이 풀리네.
+L2_0673	SID_CAR_UI_111	파리 구급대원 임무를 완료하면 이 차가 잠금 해제됩니다.
+L2_0677	SID_CAR_UI_115	워싱턴의 첫 체크포인트 레이스 3개를 완료하면 이 차가 잠금 해제됩니다.
+L2_0678	SID_CAR_UI_HUNTERLOCKED	이 차는 헌터 게임에서 사용할 수 없습니다.
+L2_0679	SID_P_CR_00_CO_BEATING_0	마틸다: 잡았다!
+L2_0680	SID_P_CR_00_CO_BEATING_1	마틸다: 넌 너무 느려어!
+L2_0681	SID_P_CR_00_CO_BEATING_2	마틸다: 그건 내가 채 갔지!
+L2_0682	SID_P_CR_00_CO_BEATING_3	마틸다: 또 하나 배달 완료!
+L2_0683	SID_P_CR_00_CO_BEATING_4	마틸다: 상자 하나 또 창밖으로!
+L2_0684	SID_P_CR_00_CO_BEATING_5	마틸다: 배달 정통으로 명중!
+L2_0685	SID_P_CR_00_CO_BEINGBEAT_0	마틸다: 네가 똑똑한 줄 알지, 응?
+L2_0686	SID_P_CR_00_CO_BEINGBEAT_1	마틸다: 바로 뒤에 있어!
+L2_0687	SID_P_CR_00_CO_BEINGBEAT_2	마틸다: 금방 따라잡을 거야!
+L2_0688	SID_P_CR_00_CO_BEINGBEAT_3	마틸다: 야! 네 속셈 다 알아!
+L2_0689	SID_P_CR_00_CO_BEINGBEAT_4	마틸다: 아직 내가 이길 수 있어!
+L2_0690	SID_P_CR_00_CO_BEINGBEAT_5	마틸다: 아직 이긴 거 아니야!
+L2_0691	SID_P_CR_00_CO_CRASHCOMP_0	마틸다: 그만해!
+L2_0692	SID_P_CR_00_CO_CRASHCOMP_1	마틸다: 그러기만 해!
+L2_0693	SID_P_CR_00_CO_CRASHCOMP_2	마틸다: 아! 그 대가는 치르게 해 주지!
+L2_0694	SID_P_CR_00_CO_CRASHCOMP_3	마틸다: 야! 뭐 하는 거야?
+L2_0695	SID_P_CR_00_CO_CRASHCOMP_4	마틸다: 흑흑! 아프잖아!
+L2_0696	SID_P_CR_00_CO_CRASHCOMP_5	마틸다: 야! 아팠어!
+L2_0697	SID_P_CR_00_CO_END_0	마틸다: 그게 마지막이야! 내가 최고!
+L2_0698	SID_P_CR_00_CO_HIT_0	마틸다: 나 아니야!
+L2_0699	SID_P_CR_00_CO_HIT_1	마틸다: 네 속셈 다 알아!
+L2_0700	SID_P_CR_00_CO_HIT_2	마틸다: 이거나 받아!
+L2_0701	SID_P_CR_00_CO_HIT_3	마틸다: 집에 가, 꼬마야!
+L2_0702	SID_P_CR_00_CO_HIT_4	마틸다: 쾅! 아팠어?
+L2_0703	SID_P_CR_00_CO_HIT_5	마틸다: 예! 하하!
+L2_0704	SID_P_CR_00_CO_INSTRUCTIONS_0	마틸다: 네가 페달 밟기도 전에 이 상자들을 다 돌려 주지!
+L2_0705	SID_P_CR_00_EM_FAILURE1_0	사장: 아아, 마틸다는 돌아왔는데 넌 소포를 절반도 못 돌렸어! 몽 디외!
+L2_0706	SID_P_CR_00_EM_FAILURE1_1	사장: 마틸다가 한참 앞섰어! 넌 소포를 절반도 못 돌렸잖아!
+L2_0707	SID_P_CR_00_EM_FAILURE1_2	사장: 아이, 배달을 잔뜩 놓쳤잖아! 다음엔 마틸다만 보내야겠어!
+L2_0708	SID_P_CR_00_EM_FAILURE2_0	사장: 마틸다는 돌아왔지만 너도 거의 다 돌렸어. 다시 해 봐, 응?
+L2_0709	SID_P_CR_00_EM_FAILURE2_1	사장: 마틸다가 끝냈어. 다음엔 더 잘할 거야, 응?
+L2_0710	SID_P_CR_00_EM_FAILURE2_2	사장: 뭐. 마틸다가 최고지만 더 나쁠 수도 있었어. 배달을 거의 다 했잖아.
+L2_0711	SID_P_CR_00_EM_SUCCESS_0	사장: 오 라 라! 브라보! 소포 전부 배달 완료! 무엇보다 마틸다를 이겼어!
+L2_0712	SID_P_CR_01_CO_FAILURE1_0	마틸다: 하! 너 진짜 못한다! 3등도 못 하다니.
+L2_0713	SID_P_CR_01_CO_FAILURE1_1	마틸다: 믿을 수가 없어! 3등도 못 하는 건 순전히 무능한 거야!
+L2_0714	SID_P_CR_01_CO_FAILURE1_2	마틸다: 창피한 줄 알아. 3등도 못 하다니.
+L2_0715	SID_P_CR_01_CO_FAILURE2_0	마틸다: 아깝네... 하지만 부족했어. 챔피언은 나야.
+L2_0716	SID_P_CR_01_CO_FAILURE2_1	마틸다: 상위권이긴 하지만 그래도 내가 한 수 위야!
+L2_0717	SID_P_CR_01_CO_FAILURE2_2	마틸다: 그래... 상위권에 들었네. 그래도 최고는 나야.
+L2_0718	SID_P_CR_01_CO_INSTRUCTIONS_0	마틸다: 자, 신사 숙녀 여러분. 상자 좀 부수면서 결승선까지 달려 보자고!
+L2_0719	SID_P_CR_01_CO_SUCCESS_0	마틸다: 운전 아주 좋았어. 감동했는걸. 그렇다고 우쭐대진 마.
+L2_0720	SID_P_CR_02_B6_CUSTOM_0	스벤: 할로 할로, 난 스벤이야. 좋아, 내 소포를 가져왔군. 고마워. 클라인만한테 안부 전해 줘!
+L2_0721	SID_P_CR_02_CO_CRASHCOMP_0	마틸다: 아! 네 손해만 커질걸!
+L2_0722	SID_P_CR_02_CO_CRASHCOMP_1	마틸다: 조심해! 깨지기 쉬운 짐이야!
+L2_0723	SID_P_CR_02_CO_CRASHCOMP_2	마틸다: 그래 봤자 소용없어!
+L2_0724	SID_P_CR_02_CO_CRASHCOMP_3	마틸다: 물러서!
+L2_0725	SID_P_CR_02_CO_CRASHCOMP_4	마틸다: 야! 네 짐이나 조심해!
+L2_0726	SID_P_CR_02_CO_CRASHCOMP_5	마틸다: 왜 이래?
+L2_0727	SID_P_CR_02_CO_CUSTOM_0	마틸다: 오늘이야말로 네 소포를 박살 낼 날이다! 내가 간다!
+L2_0728	SID_P_CR_02_CO_HIT_0	마틸다: 하하하!
+L2_0729	SID_P_CR_02_CO_HIT_1	마틸다: 어머! 내가 그거 깼어?
+L2_0730	SID_P_CR_02_CO_HIT_2	마틸다: 걱정 마! 보험 처리 될 거야!
+L2_0731	SID_P_CR_02_CO_HIT_3	마틸다: 잡았다!
+L2_0732	SID_P_CR_02_CO_HIT_4	마틸다: 뭐 깨지는 소리 났지?
+L2_0733	SID_P_CR_02_CO_HIT_5	마틸다: 어머! 뭔가 부순 것 같아!
+L2_0734	SID_P_CR_02_EM_FAILURE1_0	사장: 시간이 다 됐는데 소포 있는 데까지 가지도 못했어! 몽 디외!
+L2_0735	SID_P_CR_02_EM_FAILURE1_1	사장: 남은 시간이 없는데 넌 소포 근처에도 못 간 게 뻔해!
+L2_0736	SID_P_CR_02_EM_FAILURE1_2	사장: 드라이브하면서 시간 때우는 거야? 할 일은 소포를 가져오는 거였어!
+L2_0737	SID_P_CR_02_EM_FAILURE2_0	사장: 시간이 다 됐는데 소포를 호텔에 배달하지 않았잖아!
+L2_0738	SID_P_CR_02_EM_FAILURE2_1	사장: 배달을 놓쳤고 시간도 끝났어. 차라리 마틸다를 보낼 걸!
+L2_0739	SID_P_CR_02_EM_FAILURE2_2	사장: 소포를 챙기는 걸로는 부족해! 제시간에 배달도 해야지!
+L2_0740	SID_P_CR_02_EM_FAILURE3_0	사장: 아, 몽 디외! 소포가 깨졌어! 스벤이 날 죽일 거야!
+L2_0741	SID_P_CR_02_EM_FAILURE3_1	사장: 오, 안 돼! 소포가 망가졌어! 스벤이 노발대발할 거야!
+L2_0742	SID_P_CR_02_EM_FAILURE3_2	사장: 소포가 깨졌어! 켈 데자스트르!
+L2_0743	SID_P_CR_02_EM_INSTRUCTIONS_0	사장: 시간이 없으니 서둘러 버스 터미널로 가. 그리고 마틸다를 조심해!
+L2_0744	SID_P_CR_03_CO_BEATING_0	마틸다: 내가 한참 앞서 있어!
+L2_0745	SID_P_CR_03_CO_BEATING_1	마틸다: 그것도 잉크가 마르기도 전에!
+L2_0746	SID_P_CR_03_CO_BEATING_2	마틸다: 우린 석간신문 돌리는 게 아니라고!
+L2_0747	SID_P_CR_03_CO_BEATING_3	마틸다: 하! 그건 내가 먼저야!
+L2_0748	SID_P_CR_03_CO_BEATING_4	마틸다: 네 잉크 다 마르겠다, 꼬마야!
+L2_0749	SID_P_CR_03_CO_BEATING_5	마틸다: 계속 그러다간 넌 지난 뉴스가 될걸!
+L2_0750	SID_P_CR_03_CO_BEINGBEAT_0	마틸다: 따라잡고 있어!
+L2_0751	SID_P_CR_03_CO_BEINGBEAT_1	마틸다: 까불지 마!
+L2_0752	SID_P_CR_03_CO_BEINGBEAT_2	마틸다: 선두 오래 못 갈걸!
+L2_0753	SID_P_CR_03_CO_BEINGBEAT_3	마틸다: 바로 뒤에 있다, 꼬마야!
+L2_0754	SID_P_CR_03_CO_BEINGBEAT_4	마틸다: 네 속셈 다 알아!
+L2_0755	SID_P_CR_03_CO_BEINGBEAT_5	마틸다: 네 뒤를 밟고 있어!
+L2_0756	SID_P_CR_03_CO_CRASHCOMP_0	마틸다: 이건 꼭 갚아 주겠어!
+L2_0757	SID_P_CR_03_CO_CRASHCOMP_1	마틸다: 저리 가!
+L2_0758	SID_P_CR_03_CO_CRASHCOMP_2	마틸다: 아아!
+L2_0759	SID_P_CR_03_CO_CRASHCOMP_3	마틸다: 아!
+L2_0760	SID_P_CR_03_CO_CRASHCOMP_4	마틸다: 반칙이야!
+L2_0761	SID_P_CR_03_CO_CRASHCOMP_5	마틸다: 야! 타임!
+L2_0762	SID_P_CR_03_CO_END_0	마틸다: 결승선을 통과합니다!
+L2_0763	SID_P_CR_03_CO_HIT_0	마틸다: 히히히!
+L2_0764	SID_P_CR_03_CO_HIT_1	마틸다: 정통으로 명중!
+L2_0765	SID_P_CR_03_CO_HIT_2	마틸다: 이거나 받아!
+L2_0766	SID_P_CR_03_CO_HIT_3	마틸다: 하!
+L2_0767	SID_P_CR_03_CO_HIT_4	마틸다: 이제 정신 좀 들겠지!
+L2_0768	SID_P_CR_03_CO_HIT_5	마틸다: 나 아니야!
+L2_0769	SID_P_CR_03_CO_INSTRUCTIONS_0	마틸다: 잉크가 마르기도 전에 내가 끝내 버릴 거야!
+L2_0770	SID_P_CR_03_EM_FAILURE1_0	사장: 아아, 엉망이군. 마틸다는 돌아왔는데 넌 신문을 절반도 못 돌렸어!
+L2_0771	SID_P_CR_03_EM_FAILURE1_1	사장: 신문을 전부 어디로 가져간 거야? 마틸다는 돌아왔는데 넌 길을 잃었군!
+L2_0772	SID_P_CR_03_EM_FAILURE1_2	사장: 이번엔 마틸다한테 제대로 졌어. 넌 신문을 절반도 못 돌렸잖아!
+L2_0773	SID_P_CR_03_EM_FAILURE2_0	사장: 그리 나쁘지 않아. 절반 넘게 배달했어. 하지만 마틸다가 여전히 한 수 위야!
+L2_0774	SID_P_CR_03_EM_FAILURE2_1	사장: 더 나쁠 수도 있었지. 절반 넘게 돌렸으니까. 하지만 더 잘할 수도 있었어.
+L2_0775	SID_P_CR_03_EM_FAILURE2_2	사장: 흠. 다시 해 봐, 응? 마틸다한테 지는 한 넌 2인자야.
+L2_0776	SID_P_CR_03_EM_SUCCESS_0	사장: 훌륭해! 신문 전부 배달 완료! 이제 모두가 디터 클라인만 기사를 읽을 수 있어!
+L2_0777	SID_P_CR_04_B1_CRASHOTHER_0	여자: 아! 조심해요, 네?
+L2_0778	SID_P_CR_04_B1_CRASHOTHER_1	여자: 오! 아팠어!
+L2_0779	SID_P_CR_04_B1_CRASHOTHER_2	여자: 아! 돈 내고 이 꼴이라니!
+L2_0780	SID_P_CR_04_B1_CRASHOTHER_3	여자: 우!
+L2_0781	SID_P_CR_04_B1_CRASHOTHER_4	여자: 아이아이아이!
+L2_0782	SID_P_CR_04_B1_CRASHOTHER_5	여자: 아! 내 다리!
+L2_0783	SID_P_CR_04_B1_CUSTOM_0	여자: 이 바보! 이제 늦겠잖아!
+L2_0784	SID_P_CR_04_B1_ENTER_0	여자: 봉주르. 개선문까지 태워 주시겠어요?
+L2_0785	SID_P_CR_04_B1_EXIT_0	여자: 메르시. 아마도요.
+L2_0786	SID_P_CR_04_B1_JUMP_0	여자: 차는 땅에 붙어서, 알았죠?
+L2_0787	SID_P_CR_04_B1_JUMP_1	여자: 진정 좀 해 줄래요?
+L2_0788	SID_P_CR_04_B1_JUMP_2	여자: 아아!
+L2_0789	SID_P_CR_04_B1_JUMP_3	여자: 우아아!
+L2_0790	SID_P_CR_04_B1_JUMP_4	여자: 내려가요, 기사님! 내려가!
+L2_0791	SID_P_CR_04_B1_JUMP_5	여자: 너무 높아!
+L2_0792	SID_P_CR_04_B1_SPEED_0	여자: 아! 너무 빨라요!
+L2_0793	SID_P_CR_04_B1_SPEED_1	여자: 속도 줄여요!
+L2_0794	SID_P_CR_04_B1_SPEED_2	여자: 더 천천히! 더 처어언천히!
+L2_0795	SID_P_CR_04_B1_SPEED_3	여자: 어디 불이라도 났어요?
+L2_0796	SID_P_CR_04_B1_SPEED_4	여자: 천천히 가요, 몽 아미!
+L2_0797	SID_P_CR_04_B1_SPEED_5	여자: 너무 빨라!
+L2_0798	SID_P_CR_04_B2_CRASHOTHER_0	남자: 아! 늦겠어!
+L2_0799	SID_P_CR_04_B2_CRASHOTHER_1	남자: 어! 뭐 하는 겁니까?
+L2_0800	SID_P_CR_04_B2_CRASHOTHER_2	남자: 아! 날 죽일 셈이야!
+L2_0801	SID_P_CR_04_B2_CRASHOTHER_3	남자: 아아!
+L2_0802	SID_P_CR_04_B2_CRASHOTHER_4	남자: 아! 내 서류 가방 부서질 뻔했잖아!
+L2_0803	SID_P_CR_04_B2_CRASHOTHER_5	남자: 이봐! 내 양복 조심해, 응?
+L2_0804	SID_P_CR_04_B2_CUSTOM_0	남자: 차라리 호주 택시를 탈 걸 그랬어.
+L2_0805	SID_P_CR_04_B2_ENTER_0	남자: 봉주르, 기사 양반. 빨리 에펠탑으로 가 주시오. 급해요.
+L2_0806	SID_P_CR_04_B2_EXIT_0	남자: 아. 도착했군. 아주 좋아.
+L2_0807	SID_P_CR_04_B2_JUMP_0	남자: 난 비행기가 아니라 택시가 필요하다고!
+L2_0808	SID_P_CR_04_B2_JUMP_1	남자: 몽 디외에에!
+L2_0809	SID_P_CR_04_B2_JUMP_2	남자: 우아아!
+L2_0810	SID_P_CR_04_B2_JUMP_3	남자: 우오아!
+L2_0811	SID_P_CR_04_B2_JUMP_4	남자: 아! 간지러워!
+L2_0812	SID_P_CR_04_B2_JUMP_5	남자: 이럴 시간 없어어어!
+L2_0813	SID_P_CR_04_B2_SPEED_0	남자: 비앵, 비앵! 더 빨리!
+L2_0814	SID_P_CR_04_B2_SPEED_1	남자: 좋아. 시간 낭비하지 맙시다.
+L2_0815	SID_P_CR_04_B2_SPEED_2	남자: 위! 밟아요!
+L2_0816	SID_P_CR_04_B2_SPEED_3	남자: 트레 비앵.
+L2_0817	SID_P_CR_04_B2_SPEED_4	남자: 그래, 아주 좋아.
+L2_0818	SID_P_CR_04_B2_SPEED_5	남자: 훌륭해. 훌륭해.
+L2_0819	SID_P_CR_04_B3_CRASHOTHER_0	할머니: 오오! 한 번 더 해 줄래?
+L2_0820	SID_P_CR_04_B3_CRASHOTHER_1	할머니: 오오! 히 히 히 히이!
+L2_0821	SID_P_CR_04_B3_CRASHOTHER_2	할머니: 오오! 끝내주는 드라이브야!
+L2_0822	SID_P_CR_04_B3_CRASHOTHER_3	할머니: 오오! 하나도 안 아팠어!
+L2_0823	SID_P_CR_04_B3_CRASHOTHER_4	할머니: 들이받는 거 재밌네!
+L2_0824	SID_P_CR_04_B3_CRASHOTHER_5	할머니: 사악한 성우 감독이 녹음실에서 나더러 이런 소리를 내라고 시켰어.
+L2_0825	SID_P_CR_04_B3_CUSTOM_0	할머니: 아아, 이제 늦었네!
+L2_0826	SID_P_CR_04_B3_ENTER_0	할머니: 안녕하신가. 우리 사랑하는 손자가 앵발리드 바로 동쪽에서 날 기다리고 있어.
+L2_0827	SID_P_CR_04_B3_EXIT_0	할머니: 재밌었어. 메르시, 몽 아미!
+L2_0828	SID_P_CR_04_B3_JUMP_0	할머니: 우이이!
+L2_0829	SID_P_CR_04_B3_JUMP_1	할머니: 간지러워!
+L2_0830	SID_P_CR_04_B3_JUMP_2	할머니: 더 높이! 더 높이이이!
+L2_0831	SID_P_CR_04_B3_JUMP_3	할머니: 앙코르! 앙코르!
+L2_0832	SID_P_CR_04_B3_JUMP_4	할머니: 너무 좋아!
+L2_0833	SID_P_CR_04_B3_JUMP_5	할머니: 오오오!
+L2_0834	SID_P_CR_04_B3_SPEED_0	할머니: 워! 정말 재밌어!
+L2_0835	SID_P_CR_04_B3_SPEED_1	할머니: 오 라 라! 더 빨리! 더 빨리!
+L2_0836	SID_P_CR_04_B3_SPEED_2	할머니: 내가 몰게 해 줘!
+L2_0837	SID_P_CR_04_B3_SPEED_3	할머니: 위, 위, 위!
+L2_0838	SID_P_CR_04_B3_SPEED_4	할머니: 어서! 더 빨리!
+L2_0839	SID_P_CR_04_B3_SPEED_5	할머니: 머리카락에 바람이 느껴지는 것 같아.
+L2_0840	SID_P_CR_04_B4_CRASHOTHER_0	미국인: 아! 내가 대신 몰아 줘요?
+L2_0841	SID_P_CR_04_B4_CRASHOTHER_1	미국인: 아! 뭐 하는 거야?
+L2_0842	SID_P_CR_04_B4_CRASHOTHER_2	미국인: 아아! 조심해!
+L2_0843	SID_P_CR_04_B4_CRASHOTHER_3	미국인: 살살 좀 해, 응?
+L2_0844	SID_P_CR_04_B4_CRASHOTHER_4	미국인: 아아! 미쳤어?
+L2_0845	SID_P_CR_04_B4_CRASHOTHER_5	미국인: 진정해, 안 그러면 고소할 거야!
+L2_0846	SID_P_CR_04_B4_CUSTOM_0	미국인: 당신 운전 못 하는 게 확실하군.
+L2_0847	SID_P_CR_04_B4_ENTER_0	미국인: 이봐, 팡테옹으로 가 줘, 알았지?
+L2_0848	SID_P_CR_04_B4_EXIT_0	미국인: 이봐, 고마워! 또 봐!
+L2_0849	SID_P_CR_04_B4_JUMP_0	미국인: 우후! 나쁘지 않은데!
+L2_0850	SID_P_CR_04_B4_JUMP_1	미국인: 예헤헤!
+L2_0851	SID_P_CR_04_B4_JUMP_2	미국인: 이제야 좀 그럴듯하네, 베이비!
+L2_0852	SID_P_CR_04_B4_JUMP_3	미국인: 내 말이 바로 그거야!
+L2_0853	SID_P_CR_04_B4_JUMP_4	미국인: 내가 바로 그 사악한 성우 감독이다.
+L2_0854	SID_P_CR_04_B4_JUMP_5	미국인: 바로 그거지!
+L2_0855	SID_P_CR_04_B4_SPEED_0	미국인: 내 차가 이것보다 빨라.
+L2_0856	SID_P_CR_04_B4_SPEED_1	미국인: 이게 최선이야?
+L2_0857	SID_P_CR_04_B4_SPEED_2	미국인: 잘난 척하지 마!
+L2_0858	SID_P_CR_04_B4_SPEED_3	미국인: 감동 없거든!
+L2_0859	SID_P_CR_04_B4_SPEED_4	미국인: 이게 빠르다고 생각하나 보지?
+L2_0860	SID_P_CR_04_B4_SPEED_5	미국인: 그러시겠지, 속도광 나리.
+L2_0861	SID_P_CR_04_B5_CRASHOTHER_0	레이싱광: 우, 호 호 호 호 호 호오!
+L2_0862	SID_P_CR_04_B5_CRASHOTHER_1	레이싱광: 그래! 본때를 보여 줘!
+L2_0863	SID_P_CR_04_B5_CRASHOTHER_2	레이싱광: 가서 잡아!
+L2_0864	SID_P_CR_04_B5_CRASHOTHER_3	레이싱광: 멋져! 한 번 더!
+L2_0865	SID_P_CR_04_B5_CRASHOTHER_4	레이싱광: 정통이야, 친구!
+L2_0866	SID_P_CR_04_B5_CRASHOTHER_5	레이싱광: 한가운데 꽝!
+L2_0867	SID_P_CR_04_B5_CUSTOM_0	레이싱광: 우우! 시간이 언제 이렇게 갔지?
+L2_0868	SID_P_CR_04_B5_ENTER_0	레이싱광: 이봐요, 강 위를 쌩 달려 보고 싶어! 클라인만보다 빨리 갈 수 있어요?
+L2_0869	SID_P_CR_04_B5_EXIT_0	레이싱광: 끝내주는 드라이브였어, 친구. 이제 디터 클라인만 보러 간다!
+L2_0870	SID_P_CR_04_B5_JUMP_0	레이싱광: 예술 점수우우!
+L2_0871	SID_P_CR_04_B5_JUMP_1	레이싱광: 점프으으!
+L2_0872	SID_P_CR_04_B5_JUMP_2	레이싱광: 한 번 더! 한 번 더!
+L2_0873	SID_P_CR_04_B5_SPEED_0	레이싱광: 예! 더 빨리, 친구, 더 빨리!
+L2_0874	SID_P_CR_04_B5_SPEED_1	레이싱광: 이이야아오오!
+L2_0875	SID_P_CR_04_B5_SPEED_2	레이싱광: 예! 이 녀석을 끝까지 밟아!
+L2_0876	SID_P_CR_04_B5_SPEED_3	레이싱광: 더 빨리! 더 빨리! 더 빨리! 워!
+L2_0877	SID_P_CR_04_B5_SPEED_4	레이싱광: 거의 진짜 레이싱만큼 빨라!
+L2_0878	SID_P_CR_04_B5_SPEED_5	레이싱광: 이야호!
+L2_0879	SID_P_CR_04_EM_FAILURE1_0	사장: 몽 디외! 근무 끝났어! 대체 무슨 택시 기사가 이래? 손님을 셋도 못 태웠잖아!
+L2_0880	SID_P_CR_04_EM_FAILURE1_1	사장: 근무 끝! 그게 뭐가 어려워? 손님한테 가서, 손님을 태우고, 손님이 원하는 데로 데려다주면 되잖아!
+L2_0881	SID_P_CR_04_EM_FAILURE1_2	사장: 실망이야! 손님을 절반도 못 태웠어!
+L2_0882	SID_P_CR_04_EM_FAILURE2_1	사장: 근무 끝났어. 다섯 명 전부는 아니지만 그리 나쁘지 않아.
+L2_0883	SID_P_CR_04_EM_FAILURE2_2	사장: 근무가 끝났어. 다시 해 봐, 응?
+L2_0884	SID_P_CR_04_EM_FAILURE2_3	사장: 오늘 근무는 끝이야. 다음엔 다섯 명 전부 태워다 줄 수 있겠지, 응?
+L2_0885	SID_P_CR_04_EM_INSTRUCTIONS_0	사장: 좋아, 꼬마. 첫 손님이야. 샹젤리제 근처 공원에서 널 기다리고 있어.
+L2_0886	SID_P_CR_04_EM_INSTRUCTIONS_1	사장: 잘했어. 이제 다른 공원에서 사업가가 기다리고 있어. 이번엔 샤요 궁 근처야.
+L2_0887	SID_P_CR_04_EM_INSTRUCTIONS_2	사장: 비앵. 이제 남쪽으로 가. 할머니 손님이야. 손자한테 가신대.
+L2_0888	SID_P_CR_04_EM_INSTRUCTIONS_3	사장: 포르미다블! 이제 뤽상부르 궁으로 가. 거기서 젊은 남자가 기다리고 있어.
+L2_0889	SID_P_CR_04_EM_INSTRUCTIONS_4	사장: 대단해. 마지막 손님은 레이싱 팬이야. 아랍 세계 연구소에서 태워.
+L2_0890	SID_P_CR_04_EM_SUCCESS_0	사장: 메 위, 몽 아미, 메 위! 택시 운전 훌륭해! 나라도 그보단 잘 못 했을 거야!
+L2_0891	SID_P_CR_05_CO_FAILURE1_0	마틸다: 어머. 너 운전 못하는구나. 3등 안에도 못 들다니. 괜히 데려왔나 봐.
+L2_0892	SID_P_CR_05_CO_FAILURE1_1	마틸다: 정말 형편없었어, 친구. 너랑 같이 일하는 게 창피할 지경이야.
+L2_0893	SID_P_CR_05_CO_FAILURE1_2	마틸다: 오, 몽 디외! 끔찍한 운전이야! 널 여기 데려온 것조차 후회돼!
+L2_0894	SID_P_CR_05_CO_FAILURE2_0	마틸다: 오! 꽤 좋았어! 날 거의 이길 뻔했어! 하지만 거의였지!
+L2_0895	SID_P_CR_05_CO_FAILURE2_1	마틸다: 아슬아슬했어. 누가 알아? 다음엔 네가 이길지도.
+L2_0896	SID_P_CR_05_CO_FAILURE2_2	마틸다: 우승이 코앞이었네! 하지만 당연히 내가 이겼지!
+L2_0897	SID_P_CR_05_CO_INSTRUCTIONS_0	마틸다: 자, 신사 숙녀 여러분. 누가 이 동네 최고의 택시 기사인지 보자고!
+L2_0898	SID_P_CR_05_CO_SUCCESS_0	마틸다: 오, 몽 아미, 운전 아주 좋았어! 우리 모두를 이겼네! 클라인만 정도나 더 잘할 거야.
+L2_0899	SID_P_CR_06_B7_CRASHOTHER_0	잉가: 험난하네!
+L2_0900	SID_P_CR_06_B7_CRASHOTHER_1	잉가: 액션 운전 같아!
+L2_0901	SID_P_CR_06_B7_CRASHOTHER_2	잉가: 조심해!
+L2_0902	SID_P_CR_06_B7_ENTER_0	잉가: 안녕, 올레! 반가워! 우리 어디 가?
+L2_0903	SID_P_CR_06_B7_EXIT_0	잉가: 타크. 그러니까, 고마워. 아주 재밌는 드라이브였어!
+L2_0904	SID_P_CR_06_B7_FAILURE3_0	잉가: 이래선 안 되겠어, 기사. 가자 올레. 걸어가자. 이 기사는 너무 느려.
+L2_0905	SID_P_CR_06_B7_FAILURE3_1	잉가: 이봐 기사! 파리에서 길도 못 찾네! 우린 걸어갈래!
+L2_0906	SID_P_CR_06_B7_FAILURE3_2	잉가: 기사! 여기서부턴 걸어갈게! 어차피 헤매는 것 같으니까!
+L2_0907	SID_P_CR_06_B7_JUMP_0	잉가: 아아!
+L2_0908	SID_P_CR_06_B7_JUMP_1	잉가: 만세에!
+L2_0909	SID_P_CR_06_B7_JUMP_2	잉가: 스웨에덴!
+L2_0910	SID_P_CR_06_B8_CUSTOM_0	올레: 안녕, 잉가. 우린 친구 스벤의 호텔로 갈 거야. 서둘러 줘, 기사!
+L2_0911	SID_P_CR_06_B8_ENTER_0	올레: 안녕. 내 이름은 올레야. 에콜 밀리테르 근처 공원에 가 줘. 거기서 내 친구를 태울 거야.
+L2_0912	SID_P_CR_06_B8_EXIT_0	올레: 고마워! 또 봐!
+L2_0913	SID_P_CR_06_B8_FAILURE2_0	올레: 너무 느려! 여기서부턴 잉가한테 걸어갈게, 고마워.
+L2_0914	SID_P_CR_06_B8_FAILURE2_1	올레: 너무 오래 걸려! 여기서부턴 걸어갈래.
+L2_0915	SID_P_CR_06_B8_FAILURE2_2	올레: 늦으면 잉가가 화낼 테니 여기서부턴 걸어갈게.
+L2_0916	SID_P_CR_06_B8_SPEED_0	올레: 야, 야! 더 빨리, 더 빨리!
+L2_0917	SID_P_CR_06_B8_SPEED_1	올레: 야, 아주 좋아!
+L2_0918	SID_P_CR_06_B8_SPEED_2	올레: 이거 아주 재밌어!
+L2_0919	SID_P_CR_06_EM_FAILURE1_0	사장: 오, 라, 라! 뭐 하는 거야? 올레는 가 버렸고 넌 길을 잃었어!
+L2_0920	SID_P_CR_06_EM_FAILURE1_1	사장: 몽 디외! 어떻게 이렇게 간단한 일을 망칠 수가 있어? 올레는 다른 택시를 탔어!
+L2_0921	SID_P_CR_06_EM_FAILURE1_2	사장: 아아... 운전이 끔찍하군. 올레를 태우지도 않았는데 이젠 기다리다 지쳤대!
+L2_0922	SID_P_CR_06_EM_INSTRUCTIONS_0	사장: 좋아. 올레부터 태워. 멘 대로에서 널 기다리고 있어.
+L2_0923	SID_P_CR_07_B9_CRASHOTHER_0	여자: 아! 조심해요!
+L2_0924	SID_P_CR_07_B9_CRASHOTHER_1	여자: 오, 몽 디외!
+L2_0925	SID_P_CR_07_B9_CRASHOTHER_2	여자: 아! 아팠어!
+L2_0926	SID_P_CR_07_B9_CRASHOTHER_3	여자: 아이!
+L2_0927	SID_P_CR_07_B9_CRASHOTHER_4	여자: 속이 울렁거려!
+L2_0928	SID_P_CR_07_B9_CRASHOTHER_5	여자: 우! 내 배!
+L2_0929	SID_P_CR_07_B9_ENTER_0	여자: 봉주르. 제일 가까운 카페로 가 주세요.
+L2_0930	SID_P_CR_07_B9_EXIT_0	여자: 다신 당신 안 부를 거예요.
+L2_0931	SID_P_CR_07_B9_FAILURE_0	여자: 오, 라, 라! 늦었잖아, 이 멍청아!
+L2_0932	SID_P_CR_07_B9_JUMP_0	여자: 못 참아! 이제 토할 것 같아!
+L2_0933	SID_P_CR_07_B9_JUMP_1	여자: 어지러워...
+L2_0934	SID_P_CR_07_B9_JUMP_2	여자: 우우! 이건 재미없어!
+L2_0935	SID_P_CR_07_B9_SPEED_0	여자: 우! 좀 빠르네요, 그렇죠?
+L2_0936	SID_P_CR_07_B9_SPEED_1	여자: 제발 속도 줄여요!
+L2_0937	SID_P_CR_07_B9_SPEED_2	여자: 어머. 빠르네!
+L2_0938	SID_P_CR_07_B9_SPEED_3	여자: 너무 빨라!
+L2_0939	SID_P_CR_07_B9_SPEED_4	여자: 난 빠른 속도가 무서워!
+L2_0940	SID_P_CR_07_B9_SPEED_5	여자: 아아, 아직 멀었어요?
+L2_0941	SID_P_CR_07_B10_CRASHOTHER_0	남자: 아! 뭐 하는 겁니까?
+L2_0942	SID_P_CR_07_B10_CRASHOTHER_1	남자: 아야! 조심 좀 해 주겠소?
+L2_0943	SID_P_CR_07_B10_CRASHOTHER_2	남자: 맙소사! 제정신이오?
+L2_0944	SID_P_CR_07_B10_CRASHOTHER_3	남자: 이런!
+L2_0945	SID_P_CR_07_B10_CRASHOTHER_4	남자: 정말이지! 진정하시오!
+L2_0946	SID_P_CR_07_B10_CRASHOTHER_5	남자: 오, 신이여 여왕 폐하를 지켜 주소서. 저도요.
+L2_0947	SID_P_CR_07_B10_FAILURE_0	남자: 더는 못 참겠소. 저녁이 식어 가는군.
+L2_0948	SID_P_CR_07_B10_ENTER_0	남자: 실례, 내가 당신을 불렀던가? 아무튼, 여기서 바로 남쪽 광장에 있는 작은 식당으로 가 주시오.
+L2_0949	SID_P_CR_07_B10_EXIT_0	남자: 고맙소만 이젠 확실해졌소. 난 당신을 부르지 않았소.
+L2_0950	SID_P_CR_07_B10_JUMP_0	남자: 우아아아아!
+L2_0951	SID_P_CR_07_B10_JUMP_1	남자: 오오, 어머니, 어머니!
+L2_0952	SID_P_CR_07_B10_JUMP_2	남자: 차가 이럴 수는 없는 거요!
+L2_0953	SID_P_CR_07_B10_SPEED_0	남자: 어디 불이라도 났소?
+L2_0954	SID_P_CR_07_B10_SPEED_1	남자: 난 안 급하오!
+L2_0955	SID_P_CR_07_B10_SPEED_2	남자: 더 천천히, 부탁이오!
+L2_0956	SID_P_CR_07_B10_SPEED_3	남자: 이보시오, 속도 줄이시오, 기사 양반!
+L2_0957	SID_P_CR_07_B10_SPEED_4	남자: 반대 차선으로 달리는 거 아니오?
+L2_0958	SID_P_CR_07_B10_SPEED_5	남자: 속도 줄이시오, 실부플레.
+L2_0959	SID_P_CR_07_B11_CRASHOTHER_0	젊은 여자: 야! 조심해, 응?
+L2_0960	SID_P_CR_07_B11_CRASHOTHER_1	젊은 여자: 화장 다 망가지잖아!
+L2_0961	SID_P_CR_07_B11_CRASHOTHER_2	젊은 여자: 아! 내 머리!
+L2_0962	SID_P_CR_07_B11_CRASHOTHER_3	젊은 여자: 아! 내 손톱!
+L2_0963	SID_P_CR_07_B11_CRASHOTHER_4	젊은 여자: 야! 새로 산 신발인데!
+L2_0964	SID_P_CR_07_B11_CRASHOTHER_5	젊은 여자: 아! 립스틱 번지잖아!
+L2_0965	SID_P_CR_07_B11_FAILURE_0	젊은 여자: 그냥 버스를 탈 걸 그랬어!
+L2_0966	SID_P_CR_07_B11_ENTER_0	젊은 여자: 그럼... 레 알로 가 줘, 응?
+L2_0967	SID_P_CR_07_B11_EXIT_0	젊은 여자: 드디어. 이제야 왔네.
+L2_0968	SID_P_CR_07_B11_JUMP_0	젊은 여자: 잘난 척 좀 그만해!
+L2_0969	SID_P_CR_07_B11_JUMP_1	젊은 여자: 지루우우해!
+L2_0970	SID_P_CR_07_B11_JUMP_2	젊은 여자: 네가 멋있는 줄 알아?
+L2_0971	SID_P_CR_07_B11_SPEED_0	젊은 여자: 나한테 잘 보이려는 거야?
+L2_0972	SID_P_CR_07_B11_SPEED_1	젊은 여자: (하품) 심심해.
+L2_0973	SID_P_CR_07_B11_SPEED_2	젊은 여자: 내 남친은 이것보다 빨리 몰아.
+L2_0974	SID_P_CR_07_B11_SPEED_3	젊은 여자: 좀, 더 빨리 갈 수 있잖아!
+L2_0975	SID_P_CR_07_B11_SPEED_4	젊은 여자: 너무 느려!
+L2_0976	SID_P_CR_07_B11_SPEED_5	젊은 여자: 야! 방금 달팽이가 우릴 추월한 것 같아!
+L2_0977	SID_P_CR_07_B12_CRASHOTHER_0	할아버지: 아! 틀니 빠졌어!
+L2_0978	SID_P_CR_07_B12_CRASHOTHER_1	할아버지: 오! 어디 부러진 것 같아!
+L2_0979	SID_P_CR_07_B12_CRASHOTHER_2	할아버지: 내 안경! 내 안경!
+L2_0980	SID_P_CR_07_B12_CRASHOTHER_3	할아버지: 이봐! 난 늙었어! 조심해!
+L2_0981	SID_P_CR_07_B12_CRASHOTHER_4	할아버지: 계속 이러면 지팡이로 때려 줄 거야!
+L2_0982	SID_P_CR_07_B12_CRASHOTHER_5	할아버지: 오오... 내 심장... 오 몽 디외...
+L2_0983	SID_P_CR_07_B12_FAILURE_0	할아버지: 이 멍청이! 이제 오페라를 놓치겠잖아!
+L2_0984	SID_P_CR_07_B12_ENTER_0	할아버지: 오페라 극장으로 가 주게. 천천히, 알겠지?
+L2_0985	SID_P_CR_07_B12_EXIT_0	할아버지: 요즘 애들은 다 똑같아! 죄다 운전이 엉망이야!
+L2_0986	SID_P_CR_07_B12_JUMP_0	할아버지: 잘난 척하는 애송이!
+L2_0987	SID_P_CR_07_B12_JUMP_1	할아버지: 난폭 운전이야!
+L2_0988	SID_P_CR_07_B12_JUMP_2	할아버지: 점프는 안 돼, 알았어?
+L2_0989	SID_P_CR_07_B12_SPEED_0	할아버지: 속도 줄여, 꼬마. 어른 공경 좀 해.
+L2_0990	SID_P_CR_07_B12_SPEED_1	할아버지: 브레이크 좀 밟아!
+L2_0991	SID_P_CR_07_B12_SPEED_2	할아버지: 우리 때는 이렇게 빨리 몰면 잡혀갔어!
+L2_0992	SID_P_CR_07_B12_SPEED_3	할아버지: 이봐! 늙은이 생각해서 천천히 가!
+L2_0993	SID_P_CR_07_B12_SPEED_4	할아버지: 방금 내 평생이 주마등처럼 스쳐 갔어.
+L2_0994	SID_P_CR_07_B12_SPEED_5	할아버지: 천천히 가라고 했잖아아!
+L2_0995	SID_P_CR_07_CO_CRASHCOMP_0	마틸다: 워! 왜 이래?
+L2_0996	SID_P_CR_07_CO_CRASHCOMP_1	마틸다: 야! 너 미쳤어!
+L2_0997	SID_P_CR_07_CO_CRASHCOMP_2	마틸다: 이건 꼭 갚아 주겠어!
+L2_0998	SID_P_CR_07_CO_CRASHCOMP_3	마틸다: 우우!
+L2_0999	SID_P_CR_07_CO_CRASHCOMP_4	마틸다: 사장님한테 이를 거야!
+L2_1000	SID_P_CR_07_CO_CRASHCOMP_5	마틸다: 왜 날 들이받는 거야?
+L2_1001	SID_P_CR_07_CO_CUSTOM_0	마틸다: 야, 꼬마! 내 손님 가로채려는 거야? 쫓아간다!
+L2_1002	SID_P_CR_07_CO_HIT_0	마틸다: 저리 가!
+L2_1003	SID_P_CR_07_CO_HIT_1	마틸다: 네 손님들 아니거든!
+L2_1004	SID_P_CR_07_CO_HIT_2	마틸다: 집에 가, 꼬마야!
+L2_1005	SID_P_CR_07_CO_HIT_3	마틸다: 이 근무 타임은 건드리지 마, 응?
+L2_1006	SID_P_CR_07_CO_HIT_4	마틸다: 내 손님 그만 가로채!
+L2_1007	SID_P_CR_07_CO_HIT_5	마틸다: 지금은 네 근무 시간이 아니잖아!
+L2_1008	SID_P_CR_07_EM2_CRASHOTHER_0	호주인 사장: 너 미쳤어? 넌 내 직원이야!
+L2_1009	SID_P_CR_07_EM2_CRASHOTHER_1	호주인 사장: 아! 너 일자리 위태롭다, 친구!
+L2_1010	SID_P_CR_07_EM2_CRASHOTHER_2	호주인 사장: 아! 돌아가면 이 일로 수다 좀 떨어야겠어!
+L2_1011	SID_P_CR_07_EM2_CRASHOTHER_3	호주인 사장: 아악!
+L2_1012	SID_P_CR_07_EM2_CRASHOTHER_4	호주인 사장: 우! 시드니에 간 눈먼 오지 촌놈처럼 운전하네!
+L2_1013	SID_P_CR_07_EM2_CRASHOTHER_5	호주인 사장: 우! 진짜 아팠어!
+L2_1014	SID_P_CR_07_EM2_FAILURE_0	호주인 사장: 여기서부턴 그냥 걸어갈게. 내일 널 자르라고 나한테 꼭 알려 줘.
+L2_1015	SID_P_CR_07_EM2_ENTER_0	호주인 사장: 그냥 집에나 데려다줘, 친구.
+L2_1016	SID_P_CR_07_EM2_EXIT_0	호주인 사장: 내일 사무실에서 보... 어, 잠깐! 이런 젠장, 너 '누구'야?
+L2_1017	SID_P_CR_07_EM2_INSTRUCTIONS_0	호주인 사장: 좋아, 신사 숙녀 여러분, 오늘은 경쟁사를 박살 내자고! 첫 손님은 그 커다란 교회 뭐시기 근처 작은 공원에 있는 아가씨야.
+L2_1018	SID_P_CR_07_EM2_INSTRUCTIONS_1	호주인 사장: 거기서 졸고 있어? 다른 택시가 그 아가씨를 채 갔잖아! 사크레쾨르에서 기다리는 다음 손님이나 태우러 가!
+L2_1019	SID_P_CR_07_EM2_INSTRUCTIONS_2	호주인 사장: 무슨 일이야? 누가 우리 손님을 가로채고 있어! 다음은 레퓌블리크 광장에서 기다리는 아가씨야.
+L2_1020	SID_P_CR_07_EM2_INSTRUCTIONS_3	호주인 사장: 네 차에 갈색 독사 두어 마리 풀어 줄까? '또' 당했잖아! 빨리, 팔레 루아얄에 노인 손님! '당장'!
+L2_1021	SID_P_CR_07_EM2_INSTRUCTIONS_4	호주인 사장: 됐어. 난 집에 갈래. 누가 '나' 좀 태우러 와. 오페라 극장 바로 동쪽이야. 서둘러!
+L2_1022	SID_P_CR_07_EM2_JUMP_0	호주인 사장: 땅에 붙어어 있으라고, 친구!
+L2_1023	SID_P_CR_07_EM2_JUMP_1	호주인 사장: 이게 뭐야? 와아!
+L2_1024	SID_P_CR_07_EM2_JUMP_2	호주인 사장: 지금 아웃백에 있는 줄 알아?
+L2_1025	SID_P_CR_07_EM2_SPEED_0	호주인 사장: 속도 줄여, 친구!
+L2_1026	SID_P_CR_07_EM2_SPEED_1	호주인 사장: 캥거루 쫓는 게 아니야, 친구! 속도 줄여!
+L2_1027	SID_P_CR_07_EM2_SPEED_2	호주인 사장: 속도 좀 줄여!
+L2_1028	SID_P_CR_07_EM2_SPEED_3	호주인 사장: 너무 빨라, 친구!
+L2_1029	SID_P_CR_07_EM2_SPEED_4	호주인 사장: 아이고, 친구! 살살 해!
+L2_1030	SID_P_CR_07_EM2_SPEED_5	호주인 사장: 친구! 시드니까지 경주하는 게 아니야! 속도 줄여!
+L2_1031	SID_P_CR_07_EM_FAILURE1_0	사장: 재앙이야! 그쪽 손님을 절반도 못 뺏었잖아! 나가서 다시 해 봐!
+L2_1032	SID_P_CR_07_EM_FAILURE1_1	사장: '몇 명'이 아니라 '다섯 명'이라고 했잖아!
+L2_1033	SID_P_CR_07_EM_FAILURE1_2	사장: 끝장이야! 회사를 파는 게 낫겠어! 재앙이야!
+L2_1034	SID_P_CR_07_EM_FAILURE2_0	사장: 음, 마틸다가 있었어도 최소 셋은 넘겼군. 다시 가 보자!
+L2_1035	SID_P_CR_07_EM_FAILURE2_1	사장: 나쁘지 않아! 손님을 셋 넘게 태웠어! 하지만 마틸다가 방해됐지! 다시 해 보자, 응?
+L2_1036	SID_P_CR_07_EM_FAILURE2_2	사장: 아주 아까웠어, 하지만 더 잘할 수 있어. 마틸다는 신경 쓰지 마. 다시 해 봐!
+L2_1037	SID_P_CR_07_EM_INSTRUCTIONS_0	사장: 좋아, 꼬마. 첫 손님이야. 샹젤리제 근처 공원에서 널 기다리고 있어.
+L2_1038	SID_P_CR_07_EM_INSTRUCTIONS_1	사장: 잘했어. 이제 다른 공원에서 사업가가 기다리고 있어. 이번엔 샤요 궁 근처야.
+L2_1039	SID_P_CR_07_EM_INSTRUCTIONS_2	사장: 비앵. 이제 남쪽으로 가. 할머니 손님이야. 손자한테 가신대.
+L2_1040	SID_P_CR_07_EM_INSTRUCTIONS_3	사장: 포르미다블! 이제 뤽상부르 궁으로 가. 거기서 젊은 남자가 기다리고 있어.
+L2_1041	SID_P_CR_07_EM_INSTRUCTIONS_4	사장: 대단해. 마지막 손님은 레이싱 팬이야. 아랍 세계 연구소에서 태워.
+L2_1042	SID_P_CR_07_EM_SUCCESS_0	사장: 우, 라, 라! 튀 에 마니피크! 네 덕분에 경쟁사는 망해 가! 마틸다 덕은 아니지!
+L2_1043	SID_P_CR_08_B6_CRASHOTHER_0	스벤: 오이! 네이!
+L2_1044	SID_P_CR_08_B6_CRASHOTHER_1	스벤: 아이! 그만해, 늦어지잖아!
+L2_1045	SID_P_CR_08_B6_CRASHOTHER_2	스벤: 이 말도 안 되는 짓 좀 그만해, 제발!
+L2_1046	SID_P_CR_08_B6_CRASHOTHER_3	스벤: 아이! 오이! 아아이!
+L2_1047	SID_P_CR_08_B6_CRASHOTHER_4	스벤: 윽! 아야! 조심해 줘!
+L2_1048	SID_P_CR_08_B6_CRASHOTHER_5	스벤: 오, 안 돼! 경찰에 잡히겠어!
+L2_1049	SID_P_CR_08_B6_CUSTOM_0	스벤: 더 빨리 가 줘! 경찰에 잡히긴 싫어!
+L2_1050	SID_P_CR_08_B6_ENTER_0	스벤: 엄청 급하니까 최대한 빨리 역으로 데려다줘!
+L2_1051	SID_P_CR_08_B6_EXIT_0	스벤: 야, 아주 좋아! 디터 클라인만을 보면 전해 줘... 이런, 가야겠다, 경찰이 와!
+L2_1052	SID_P_CR_08_B6_FAILURE1_0	스벤: 안 돼, 너무 늦었어. 버스가 떠났어!
+L2_1053	SID_P_CR_08_B6_FAILURE1_1	스벤: 버스는 가는데 난 안 탔잖아!
+L2_1054	SID_P_CR_08_B6_FAILURE1_2	스벤: 으악! 버스를 놓쳤어, 다 네 탓이야!
+L2_1055	SID_P_CR_08_B6_FAILURE2_0	스벤: 오, 안 돼! 이젠 꼼짝없이 경찰에 잡히겠어!
+L2_1056	SID_P_CR_08_B6_FAILURE2_1	스벤: 사고가 났어! 게다가 경찰이 오고 있어! 재앙이야!
+L2_1057	SID_P_CR_08_B6_FAILURE2_2	스벤: 오이 오이 오이! 이제 못 도망가!
+L2_1058	SID_P_CR_08_B6_JUMP_0	스벤: 우우, 꼭 이래야 해?
+L2_1059	SID_P_CR_08_B6_JUMP_1	스벤: 우우, 네이! 땅에 붙어서 가 줘!
+L2_1060	SID_P_CR_08_B6_JUMP_2	스벤: 이거 싫어!
+L2_1061	SID_P_CR_08_B6_JUMP_3	스벤: 오이 오이 오이, 이제 못 도망가!
+L2_1062	SID_P_CR_08_B6_JUMP_4	스벤: 우우, 꼭 이래야 해?
+L2_1063	SID_P_CR_08_B6_JUMP_5	스벤: 우우, 네이! 땅에 붙어서 가 줘!
+L2_1064	SID_P_CR_08_B6_SPEED_0	스벤: 야 야! 더 빨리!
+L2_1065	SID_P_CR_08_B6_SPEED_1	스벤: 더 빨리, 더 빨리!
+L2_1066	SID_P_CR_08_B6_SPEED_2	스벤: 야, 좋아! 빨리 가!
+L2_1067	SID_P_CR_08_B6_SPEED_3	스벤: 좋아! 여기서 벗어나자!
+L2_1068	SID_P_CR_08_B6_SPEED_4	스벤: 아주 좋아!
+L2_1069	SID_P_CR_08_B6_SPEED_5	스벤: 아무리 빨라도 모자라, 운전사!
+L2_1070	SID_P_CR_08_PO_CUSTOM_0	경찰: 차 세워! 명령이다!
+L2_1071	SID_P_CR_08_PO_CUSTOM_1	경찰: 얘기 좀 하지!
+L2_1072	SID_P_CR_08_PO_CUSTOM_2	경찰: 차 세우라고 했다!
+L2_1073	SID_P_CR_08_PO_CUSTOM_3	경찰: 당신을 체포한다!
+L2_1074	SID_P_CR_08_PO_CUSTOM_4	경찰: 차 대!
+L2_1075	SID_P_CR_08_PO_CUSTOM_5	경찰: 차 세워! 명령이다!
+L2_1076	SID_P_CR_08_PO_CUSTOM_6	경찰: 얘기 좀 하지!
+L2_1077	SID_P_CR_08_PO_CUSTOM_7	경찰: 차 세우라고 했다!
+L2_1078	SID_P_CR_08_PO_CUSTOM_8	경찰: 차 대!
+L2_1079	SID_P_CR_08_PO_CUSTOM_9	경찰: 차 대!
+L2_1080	SID_P_CR_08_PO_CUSTOM_10	경찰: 차 세워! 명령이다!
+L2_1081	SID_P_CR_08_PO_CUSTOM_11	경찰: 얘기 좀 하지!
+L2_1082	SID_P_CR_08_PO_CUSTOM_12	경찰: 차 세우라고 했다!
+L2_1083	SID_P_CR_08_PO_CUSTOM_13	경찰: 당신을 체포한다! 차 세워!
+L2_1084	SID_P_CR_08_PO_INSTRUCTIONS_0	경찰: 파리 경찰이다! 당신 차에 수배 중인 도주범이 타고 있다! 즉시 멈춰!
+L2_1085	SID_P_CR_09_B13_CRASHOTHER_0	학생: 아! 쩐다!
+L2_1086	SID_P_CR_09_B13_CRASHOTHER_1	학생: 우우! 조심해요!
+L2_1087	SID_P_CR_09_B13_CRASHOTHER_2	학생: 오 라 라 라 라 라!
+L2_1088	SID_P_CR_09_B13_CRASHOTHER_3	학생: 아! 이건 도움이 안 되잖아!
+L2_1089	SID_P_CR_09_B13_CRASHOTHER_4	학생: 워! 이래선 절대 못 이겨!
+L2_1090	SID_P_CR_09_B13_CRASHOTHER_5	학생: 아우! 아파!
+L2_1091	SID_P_CR_09_B13_CUSTOM_0	학생들: 몽 디외! 저 리무진에 탄 건 프레데리크랑 쥘리에트가 분명해! 기사님! 저 리무진 따라가요!
+L2_1092	SID_P_CR_09_B13_ENTER_0	학생들: 봉 수아, 기사님. 식당에 가고 싶어요, 실 부 플레. 그것도 빨리요!
+L2_1093	SID_P_CR_09_B13_FAILURE1_0	학생들: 오, 안 돼! 쟤들한테 졌어. 나쁜 기사! 나쁜 기사!
+L2_1094	SID_P_CR_09_B13_FAILURE1_1	학생들: 오, 라, 라! 이제 프레데리크랑 쥘리에트가 우릴 비웃을 거야! 다 기사 탓이야!
+L2_1095	SID_P_CR_09_B13_FAILURE1_2	학생들: 안 돼! 이게 다 기사님 덕분이네!
+L2_1096	SID_P_CR_09_B13_JUMP_0	학생: 예에에!
+L2_1097	SID_P_CR_09_B13_JUMP_1	학생: 트레 비앵! 트레 비앵! 우우!
+L2_1098	SID_P_CR_09_B13_JUMP_2	학생: 최고오오!
+L2_1099	SID_P_CR_09_B13_SUCCESS_0	학생들: 좋았어! 우리가 이겼다! 만세! 기사님도 만세!
+L2_1100	SID_P_CR_09_B14_JUMP_0	학생: 날고 있어!
+L2_1101	SID_P_CR_09_B14_JUMP_1	학생: 더 높이이이!
+L2_1102	SID_P_CR_09_B14_JUMP_2	학생: 우 라 라!
+L2_1103	SID_P_CR_09_B14_SPEED_0	학생: 더 빨리요, 기사님!
+L2_1104	SID_P_CR_09_B14_SPEED_1	학생: 그거야! 쟤들을 이겨!
+L2_1105	SID_P_CR_09_B14_SPEED_2	학생: 더 빨리! 더 빨리, 더 빨리!
+L2_1106	SID_P_CR_09_B14_SPEED_3	학생: 어서! 밟아요!
+L2_1107	SID_P_CR_09_B14_SPEED_4	학생: 쟤들한테 질 순 없어!
+L2_1108	SID_P_CR_09_B14_SPEED_5	학생: 몽 디외! 이 리무진 빠르다!
+L2_1109	SID_P_CR_09_CO_CRASHCOMP_0	마틸다: 야! 조심해!
+L2_1110	SID_P_CR_09_CO_CRASHCOMP_1	마틸다: 그러지 마!
+L2_1111	SID_P_CR_09_CO_CRASHCOMP_2	마틸다: 네 손님이나 신경 써!
+L2_1112	SID_P_CR_09_CO_CRASHCOMP_3	마틸다: 야! 그만해, 응?
+L2_1113	SID_P_CR_09_CO_CRASHCOMP_4	마틸다: 그래도 내가 이기고 있어!
+L2_1114	SID_P_CR_09_CO_CRASHCOMP_5	마틸다: 유치하게 굴지 마!
+L2_1115	SID_P_CR_09_CO_CUSTOM_0	마틸다: 하하! 학생들 태우고 식당까지 경주하자!
+L2_1116	SID_P_CR_09_CO_END_0	마틸다: 난 도착! 너보다 한참 빨랐지!
+L2_1117	SID_P_CR_09_CO_HIT_0	마틸다: 하!
+L2_1118	SID_P_CR_09_CO_HIT_1	마틸다: 이거나 받아!
+L2_1119	SID_P_CR_09_CO_HIT_2	마틸다: 소리 질러, 학생들! 질러!
+L2_1120	SID_P_CR_09_CO_HIT_3	마틸다: 음화하하하!
+L2_1121	SID_P_CR_09_CO_HIT_4	마틸다: 아프겠는걸!
+L2_1122	SID_P_CR_09_CO_HIT_5	마틸다: 잡았다!
+L2_1123	SID_P_CR_10_B17_CRASHOTHER_0	클라인만: 오! 아프잖아!
+L2_1124	SID_P_CR_10_B17_CRASHOTHER_1	클라인만: 조심해 줘요, 비테!
+L2_1125	SID_P_CR_10_B17_CRASHOTHER_2	클라인만: 이런 건 레이싱 트랙에서 겪는 걸로 충분해!
+L2_1126	SID_P_CR_10_B17_CRASHOTHER_3	클라인만: 아흐! 오, 비스트 두 미쳤어?
+L2_1127	SID_P_CR_10_B17_CRASHOTHER_4	클라인만: 아! 레이싱 스타의 머리가!
+L2_1128	SID_P_CR_10_B17_CRASHOTHER_5	클라인만: 나인, 나인, 다스 이스트 니히트 구트!
+L2_1129	SID_P_CR_10_B17_ENTER_0	클라인만: 구텐 탁, 마인 프로인트. 난 디터 클라인만이오. 팔레 루아얄까지 태워 주겠소, 비테?
+L2_1130	SID_P_CR_10_B17_EXIT_0	클라인만: 이히 하베 자우어크라우트가 내 레더호젠에 들어갔어.
+L2_1131	SID_P_CR_10_B17_FAILURE1_0	클라인만: 여기서부턴 걸어가겠소, 고맙소. 어차피 너무 오래 걸리는군.
+L2_1132	SID_P_CR_10_B17_FAILURE1_1	클라인만: 늦어지고 있어. 여기서부턴 걸어가겠소.
+L2_1133	SID_P_CR_10_B17_FAILURE1_2	클라인만: 이제 지긋지긋해. 걸어가야지, 안 그러면 토하겠어.
+L2_1134	SID_P_CR_10_B17_JUMP_0	클라인만: 리무진으로 점프는 안 돼!
+L2_1135	SID_P_CR_10_B17_JUMP_1	클라인만: 비테 쇤, 다신 이러지 말아요!
+L2_1136	SID_P_CR_10_B17_JUMP_2	클라인만: 부딪치겠어!
+L2_1137	SID_P_CR_10_B17_JUMP_3	클라인만: 리무진으로 점프는 안 돼!
+L2_1138	SID_P_CR_10_B17_JUMP_4	클라인만: 비테 쇤, 다신 이러지 말아요!
+L2_1139	SID_P_CR_10_B17_JUMP_5	클라인만: 부딪치겠어!
+L2_1140	SID_P_CR_10_B17_SPEED_0	클라인만: 어... 경주할 기분이 아니야, 비테.
+L2_1141	SID_P_CR_10_B17_SPEED_1	클라인만: 비테, 속도 줄여요. 이건 내 경주차가 아니잖소.
+L2_1142	SID_P_CR_10_B17_SPEED_2	클라인만: 천천히, 비테. 리무진으로 경주하는 건 싫어.
+L2_1143	SID_P_CR_10_B17_SPEED_3	클라인만: 마인 고트, 너무 빨라!
+L2_1144	SID_P_CR_10_B17_SPEED_4	클라인만: 나인, 나인, 너무 빨라!
+L2_1145	SID_P_CR_10_B17_SPEED_5	클라인만: 아흐, 고트 임 힘멜! 기사 양반, 천천히 가요!
+L2_1146	SID_P_CR_10_EM_FAILURE1_0	사장: 클라인만 씨가 아직 태우러 오길 기다리는 것 같은데. 어디 갔었어?
+L2_1147	SID_P_CR_10_EM_FAILURE1_1	사장: 클라인만 씨가 아직 기다리고 있어. 그분도 나처럼 네가 어디 갔었는지 알고 싶어 해.
+L2_1148	SID_P_CR_10_EM_FAILURE1_2	사장: 클라인만 씨는 우리의 가장 중요한 고객 중 하나인데, 넌 태우지도 않았어.
+L2_1149	SID_P_CR_10_EM_INSTRUCTIONS_0	사장: 당장 가서 클라인만 씨를 태워. 기다리게 하지 말고!
+L2_1150	SID_P_CR_11_B16_CRASHOTHER_0	베리웰시 부인: 으악! 난폭하기 짝이 없어!
+L2_1151	SID_P_CR_11_B16_CRASHOTHER_1	베리웰시 부인: 당신 미쳤어?
+L2_1152	SID_P_CR_11_B16_CRASHOTHER_2	베리웰시 부인: 날 죽일 셈이지! 틀림없어!
+L2_1153	SID_P_CR_11_B16_CRASHOTHER_3	베리웰시 부인: 이거 신고할 거야!
+L2_1154	SID_P_CR_11_B16_CRASHOTHER_4	베리웰시 부인: 아아! 조심해!
+L2_1155	SID_P_CR_11_B16_CRASHOTHER_5	베리웰시 부인: 어디 부러진 것 같아!
+L2_1156	SID_P_CR_11_B16_CUSTOM_0	베리웰시 부인: 기다려. 금방 올 테니.
+L2_1157	SID_P_CR_11_B16_CUSTOM_1	베리웰시 부인: 장 피에르가 나더러 염색 좀 해야겠다더군. 아주 무례해. 서둘러! 르 프티 카페로!
+L2_1158	SID_P_CR_11_B16_CUSTOM_2	베리웰시 부인: 당신은 여기 있어. 난 부인들과 차를 마실 테니.
+L2_1159	SID_P_CR_11_B16_CUSTOM_3	베리웰시 부인: 끔찍한 곳이야. 웨이터가 아주 서툴고 무례했어. 이제 쇼핑몰로 데려가!
+L2_1160	SID_P_CR_11_B16_CUSTOM_4	베리웰시 부인: 얼빠진 겁쟁이도 운전은 할 줄 아나 보네.
+L2_1161	SID_P_CR_11_B16_CUSTOM_5	베리웰시 부인: 계산대 남자가 나더러 억지를 부린다더군. 스파로 데려가! 빨리!
+L2_1162	SID_P_CR_11_B16_CUSTOM_6	베리웰시 부인: 드디어. 당신은 달팽이보다 느려.
+L2_1163	SID_P_CR_11_B16_CUSTOM_7	베리웰시 부인: 그 스파, 형편없는 곳이야. 내 평생 가장 난폭한 마사지였어. 집에 갈 시간이야.
+L2_1164	SID_P_CR_11_B16_ENTER_0	베리웰시 부인: 안녕. 우선 미용실에 가야겠어, 알겠지? 그리고 정신 바짝 차려. 온종일 시간 있는 거 아니야!
+L2_1165	SID_P_CR_11_B16_FAILURE1_0	베리웰시 부인: 벌써 집에 갈 시간인데 파리를 절반도 못 돌았어. 이거 신고할 거야.
+L2_1166	SID_P_CR_11_B16_FAILURE1_1	베리웰시 부인: 안 돼! 지금쯤 돌아갔어야 하는데 겨우 반밖에 못 했잖아! 대가를 치르게 될 거야!
+L2_1167	SID_P_CR_11_B16_FAILURE1_2	베리웰시 부인: 내가 제일 좋아하는 TV 프로그램 할 시간인데 아직 집에도 못 갔어! 내일 아침 제일 먼저 사장한테 전화해서 당신을 자르게 할 거야!
+L2_1168	SID_P_CR_11_B16_FAILURE2_0	베리웰시 부인: 흥. 이제 시간이 없군. 그래도 차 한잔은 했으니.
+L2_1169	SID_P_CR_11_B16_FAILURE2_1	베리웰시 부인: 시간이 다 갔네. 아직 집에도 못 갔고. 그래도 볼일 몇 가지는 봤어.
+L2_1170	SID_P_CR_11_B16_FAILURE2_2	베리웰시 부인: 운전이 형편없어. 하지만 더 나쁠 수도 있었지.
+L2_1171	SID_P_CR_11_B16_JUMP_0	베리웰시 부인: 이게 재밌는 줄 알지?
+L2_1172	SID_P_CR_11_B16_JUMP_1	베리웰시 부인: 한 번만 더 이러면 일자리를 잃게 될 거야!
+L2_1173	SID_P_CR_11_B16_JUMP_2	베리웰시 부인: 맹세코, 이건 신고할 거야!
+L2_1174	SID_P_CR_11_B16_SPEED_0	베리웰시 부인: 속도 줄여, 안 그러면 신고하겠어!
+L2_1175	SID_P_CR_11_B16_SPEED_1	베리웰시 부인: 속도 줄여, 안 그러면 사장한테 운전이 형편없다고 말할 거야!
+L2_1176	SID_P_CR_11_B16_SPEED_2	베리웰시 부인: 명령이야, 속도 줄여!
+L2_1177	SID_P_CR_11_B16_SPEED_3	베리웰시 부인: 속도 줄여, 안 그러면 잘리게 할 거야!
+L2_1178	SID_P_CR_11_B16_SPEED_4	베리웰시 부인: 더 빨리 가면 돈 못 받을 줄 알아!
+L2_1179	SID_P_CR_11_B16_SPEED_5	베리웰시 부인: 나한텐 너무 빨라!
+L2_1180	SID_P_CR_11_B16_SUCCESS_0	베리웰시 부인: 아, 집에 왔군. 생각만큼 나쁘진 않았어. 물론 아주 좋지도 않았고. 뭐, 아무튼, 그럼 안녕!
+L2_1181	SID_P_CR_12_CO_BEATING_0	마틸다: 하! 넌 내 뒤야!
+L2_1182	SID_P_CR_12_CO_BEATING_1	마틸다: 우, 넌 너무 느려!
+L2_1183	SID_P_CR_12_CO_BEATING_2	마틸다: 내가 앞서어어 있어!
+L2_1184	SID_P_CR_12_CO_BEINGBEAT_0	마틸다: 바짝 따라붙고 있어!
+L2_1185	SID_P_CR_12_CO_BEINGBEAT_1	마틸다: 그래도 내가 이길 거야!
+L2_1186	SID_P_CR_12_CO_BEINGBEAT_2	마틸다: 이번 판은 네가 못 이겨!
+L2_1187	SID_P_CR_12_CO_CRASHCOMP_0	마틸다: 당장 그만둬!
+L2_1188	SID_P_CR_12_CO_CRASHCOMP_1	마틸다: 야! 뭐 하는 거야?
+L2_1189	SID_P_CR_12_CO_CRASHCOMP_2	마틸다: 정말 프로답지 못하네!
+L2_1190	SID_P_CR_12_CO_CRASHCOMP_3	마틸다: 내 돈에 손대지 마!
+L2_1191	SID_P_CR_12_CO_CRASHCOMP_4	마틸다: 그만해, 안 그러면 경찰 부른다!
+L2_1192	SID_P_CR_12_CO_CRASHCOMP_5	마틸다: 오!
+L2_1193	SID_P_CR_12_CO_END_6	마틸다: 난 여유롭게 골인이야!
+L2_1194	SID_P_CR_12_CO_HIT_0	마틸다: 너 내 길 막고 있어!
+L2_1195	SID_P_CR_12_CO_HIT_1	마틸다: 야! 좀 비켜!
+L2_1196	SID_P_CR_12_CO_HIT_2	마틸다: 길 비켜!
+L2_1197	SID_P_CR_12_CO_HIT_3	마틸다: 돈은 내 거야!
+L2_1198	SID_P_CR_12_CO_HIT_4	마틸다: 비켜, 몽 아미!
+L2_1199	SID_P_CR_12_CO_HIT_5	마틸다: 하하! 아팠어?
+L2_1200	SID_P_CR_12_CO_INSTRUCTIONS_0	마틸다: 조심하는 게 좋을걸! 나 이제 큰 차 몰아, 써먹는 거 겁 안 나!
+L2_1201	SID_P_CR_12_EM_FAILURE1_0	사장: 이건 아니야! 마틸다는 돌아왔는데 넌 어디 있어? 돈 자루를 세 개 넘게 놓쳤잖아!
+L2_1202	SID_P_CR_12_EM_FAILURE1_1	사장: 아, 몽 디외! 거기서 뭐 하는 거야? 현금이 잔뜩 남았는데 마틸다는 벌써 돌아왔어!
+L2_1203	SID_P_CR_12_EM_FAILURE1_2	사장: 마틸다는 벌써 돌아왔어! 어디 있어? 돈을 전부 길바닥에 두고 온 거야?
+L2_1204	SID_P_CR_12_EM_FAILURE2_0	사장: 그리 나쁘지 않아. 현금을 많이 챙겼지만 금고에는 마틸다가 먼저 도착했어!
+L2_1205	SID_P_CR_12_EM_FAILURE2_1	사장: 이보다 못한 것도 봤지만, 현금을 전부 금고까지 가져오는 것도 잊지 마!
+L2_1206	SID_P_CR_12_EM_FAILURE2_2	사장: 운전은 나쁘지 않았어. 하지만 현금을 전부 챙겨서 마틸다보다 먼저 금고에 도착해야 해!
+L2_1207	SID_P_CR_12_EM_INSTRUCTIONS_0	사장: 마틸다보다 먼저 돈 자루를 챙겨!
+L2_1208	SID_P_CR_12_EM_SUCCESS_0	사장: 아, 트레 비앵, 몽 아미, 트레 비앵! 훌륭한 운전이야! 너라면 이 일을 믿고 맡길 수 있겠어!
+L2_1209	SID_P_CR_13_B6_CRASHOTHER_0	스벤: 야! 하 하 하 하 하!
+L2_1210	SID_P_CR_13_B6_CRASHOTHER_1	스벤: 야, 야. 좋아, 좋아!
+L2_1211	SID_P_CR_13_B6_CRASHOTHER_2	스벤: 더 세게! 더 세게!
+L2_1212	SID_P_CR_13_B6_CRASHOTHER_3	스벤: 그거야! 차를 부숴!
+L2_1213	SID_P_CR_13_B6_CRASHOTHER_4	스벤: 좋아 좋아! 차를 박살 내!
+L2_1214	SID_P_CR_13_B6_CRASHOTHER_5	스벤: 하! 이 차 오래 못 버티겠는데!
+L2_1215	SID_P_CR_13_B6_CUSTOM_0	스벤: 저 검은 밴들 보이지? 널 잡으러 오는 내 친구들이야!
+L2_1216	SID_P_CR_13_B6_ENTER_0	스벤: 아, 또 만났군. 넌 목적지에 못 가. 운전하면서 확실히 알게 될 거다!
+L2_1217	SID_P_CR_13_B6_FAILURE1_0	스벤: 하하하! 이번 호송은 끝장이야!
+L2_1218	SID_P_CR_13_B6_FAILURE1_1	스벤: 하! 잘했어, 친구들! 잘 들이받았어!
+L2_1219	SID_P_CR_13_B6_FAILURE1_2	스벤: 그래, 그래! 스웨덴 승리! 라 프랑스 패배!
+L2_1220	SID_P_CR_13_B6_JUMP_0	스벤: 오아, 하 하 하아!
+L2_1221	SID_P_CR_13_B6_JUMP_1	스벤: 자유를 향해!
+L2_1222	SID_P_CR_13_B6_JUMP_2	스벤: 이거 진짜 재밌네, 야!
+L2_1223	SID_P_CR_13_B6_SPEED_0	스벤: 미트볼처럼 굴러 봐라, 소용없을걸!
+L2_1224	SID_P_CR_13_B6_SPEED_1	스벤: 속도를 올려? 그래도 넌 끝장이야!
+L2_1225	SID_P_CR_13_B6_SPEED_2	스벤: 빨리 가 봤자 소용없어!
+L2_1226	SID_P_CR_13_B6_SPEED_3	스벤: 내 친구들은 못 따돌려!
+L2_1227	SID_P_CR_13_B6_SPEED_4	스벤: 그래 봤자 소용없어!
+L2_1228	SID_P_CR_13_B6_SPEED_5	스벤: 더 빨리 가시겠다! 아무 소용 없어!
+L2_1229	SID_P_CR_13_B6_SUCCESS_0	스벤: 아, 결국 해냈군. 하지만 우릴 다시 보게 될 거다.
+L2_1230	SID_P_CR_13_B8_CUSTOM_0	올레: 스벤을 구하러 왔다. 박살 날 준비 해!
+L2_1231	SID_P_CR_13_EM_INSTRUCTIONS_0	사장: 버스 터미널에서 기다리는 당국자들에게 스벤을 호송하게.
+L2_1232	SID_P_CR_14_B8_CUSTOM_0	올레와 잉가: 네 귀중한 화물을 가지러 왔다, 운전사! 상을 내놔, 안 그러면 대가를 치를 거다!
+L2_1233	SID_P_CR_14_B8_FAILURE_0	올레: 음하하! 승리는 우리 것! 상을 우리 걸로 바꿔치기해, 잉가! 빨리!
+L2_1234	SID_P_CR_14_B8_FAILURE_1	올레: 야! 바꿔치기하자, 잉가! 지금, 경찰 오기 전에!
+L2_1235	SID_P_CR_14_B8_FAILURE_2	올레: 바로 그거야! 상을 바꿔치기해, 잉가! 빨리!
+L2_1236	SID_P_CR_14_EM_INSTRUCTIONS_0	사장: 평생 공로상 서둘러 가져오게! 왠지 예감이 안 좋아!
+L2_1237	SID_P_CR_14_EM_SUCCESS_0	사장: 그 스칸디나비아 사기꾼들이 클라인만의 진짜 상을 가짜랑 바꿔치기하려 했어! 자네가 막아서 다행이야!
+L2_1238	SID_P_CR_15_B16_SUCCESS_0	베리웰시 부인: 아, 거기 있었군. 잘됐네. 경찰에 신고하려던 참이었어. 당신 같은 부류는 내가 잘 알지. 자기 것이 아니면 뭐든 훔치잖아. 뭐, 고마워요. 그럼 안녕!
+L2_1239	SID_P_CR_15_EM_FAILURE1_0	사장: 오, 안 돼! 너무 늦었어! 베리웰시 부인이 우릴 죽일 거야!
+L2_1240	SID_P_CR_15_EM_FAILURE1_1	사장: 시간이 다 됐는데 베리웰시 부인은 아직 보석을 못 받았어! 우린 큰일 났다.
+L2_1241	SID_P_CR_15_EM_FAILURE1_2	사장: 오, 몽 디외! 시간 끝이야! 베리웰시 부인이 보석을 못 받았어! 우린 망했어!
+L2_1242	SID_P_CR_15_EM_FAILURE2_0	사장: 거의 해냈지만 소용없어! 망한 건 마찬가지야!
+L2_1243	SID_P_CR_15_EM_FAILURE2_1	사장: 아슬아슬했는데! 하지만 상관없어! 베리웰시 부인이 우릴 산 채로 요리할 거야!
+L2_1244	SID_P_CR_15_EM_FAILURE2_2	사장: 제발! 베리웰시 부인은 아주 중요한 고객이야! 나한테 왜 이러는 건가?
+L2_1245	SID_P_CR_15_EM_INSTRUCTIONS_0	사장: 이번엔 실망시키지 마! 제-에-에-발!
+L2_1246	SID_P_CR_16_B17_ENTER_0	아이: 아, 조심해요, 내 다리!
+L2_1247	SID_P_CR_16_B17_EXIT_0	아이: 고마워요. 아마도.
+L2_1248	SID_P_CR_16_B18_ENTER_0	남자: 아... 가슴이... 아파!
+L2_1249	SID_P_CR_16_B18_EXIT_0	남자: 오. 이제 다 왔나?
+L2_1250	SID_P_CR_16_B19_ENTER_0	남자: 오... 머리가 너무 아파.
+L2_1251	SID_P_CR_16_B19_EXIT_0	남자: 오 르부아. 이제 머리가 더 아프네.
+L2_1252	SID_P_CR_16_B20_ENTER_0	여자: 어... 거긴 다시는 안 갈 거야. 가엾은 내 배.
+L2_1253	SID_P_CR_16_B20_EXIT_0	여자: 이제 뱃속에 남은 게 아무것도 없어.
+L2_1254	SID_P_CR_16_B32_ENTER_0	남자: 제발 서둘러요. 아파 죽겠어.
+L2_1255	SID_P_CR_16_B32_EXIT_0	남자: 딱 맞춰 왔네.
+L2_1256	SID_P_CR_16_EM_FAILURE1_0	팀장: 일이 너무 느려. 자넨 근무에서 빼겠네.
+L2_1257	SID_P_CR_16_EM_FAILURE1_1	팀장: 자네가 너무 느려서 구급차를 더 보낼 수밖에 없어. 퇴근해서 좀 쉬게.
+L2_1258	SID_P_CR_16_EM_FAILURE1_2	팀장: 뒤처지고 있어. 일찍 집에 보내 주지.
+L2_1259	SID_P_CR_16_EM_FAILURE2_0	팀장: 잘하고는 있지만, 이제 그만하고 새 운전사들을 보내야겠어. 환자들을 기다리게 할 순 없네.
+L2_1260	SID_P_CR_16_EM_FAILURE2_1	팀장: 나쁘지 않지만 충분히 빠르진 않아. 근무 교대야. 새 사람을 보내겠네.
+L2_1261	SID_P_CR_16_EM_FAILURE2_2	팀장: 거의 됐지만 부족해. 위험을 감수할 순 없어. 다른 사람을 보내겠네.
+L2_1262	SID_P_CR_16_EM_INSTRUCTIONS_0	팀장: 첫 환자는 남자아이야. 스케이트보드에서 떨어져 다리가 부러진 것 같아. 당장 가서 태워 와.
+L2_1263	SID_P_CR_16_EM_INSTRUCTIONS_1	팀장: 잘했어. 다음은 급성 흉통이 있는 노인이야. 자네를 기다리고 있네. 지체하지 말게!
+L2_1264	SID_P_CR_16_EM_INSTRUCTIONS_2	팀장: 시내에서 한 남자가 자전거에 치여 급히 처치가 필요한 모양이야. 지금 바로 태워 오게.
+L2_1265	SID_P_CR_16_EM_INSTRUCTIONS_3	팀장: 다음은 위급해! 식당에서 젊은 여성이 식중독을 일으켰어! 밟아!
+L2_1266	SID_P_CR_16_EM_INSTRUCTIONS_4	팀장: 좋아! 마지막 환자는 맹장 파열이야! 서둘러!
+L2_1267	SID_P_CR_16_EM_SUCCESS_0	팀장: 그래! 좋아! 훌륭해! 오늘은 병원을 행복한 환자들로 채웠군! 잘했어!
+L2_1268	SID_P_CR_17_B21_ENTER_0	경호원: 드디어! 오셨군요! 클라인만 씨가 사라졌어요! 커다란 검은 밴이 우릴 들이받았어요! 올레와 잉가라는 두 사람이었어요! 클라인만을 납치했습니다!
+L2_1269	SID_P_CR_17_B21_SUCCESS_0	경호원: 비테! 클라인만 씨를 찾아 주실 거죠? 납치범들이 데리고 있게 놔두지 않을 거죠, 네?
+L2_1270	SID_P_CR_17_EM_FAILURE1_0	팀장: 그만두게! 다른 사람을 보내겠어!
+L2_1271	SID_P_CR_17_EM_FAILURE1_1	팀장: 자넨 집에 가는 게 낫겠어. 이미 다른 사람을 보냈네.
+L2_1272	SID_P_CR_17_EM_FAILURE1_2	팀장: 충돌 현장의 경호원을 태워 오지 못했잖나. 아직 거기 있어! 어떻게 좀 해 보게!
+L2_1273	SID_P_CR_17_EM_FAILURE2_0	팀장: 어디 있나? 클라인만의 경호원을 기다리고 있네!
+L2_1274	SID_P_CR_17_EM_FAILURE2_1	팀장: 시간이 다 됐는데 클라인만의 경호원을 여기 데려오지 않았잖나!
+L2_1275	SID_P_CR_17_EM_FAILURE2_2	팀장: 길 잃었나? 클라인만의 경호원이 자네만 믿고 있는 거 알아?
+L2_1276	SID_P_CR_17_EM_INSTRUCTIONS_0	팀장: 충돌 현장으로 서둘러 가는 게 좋을 거야! 경찰이 벌써 와 있어!
+L2_1277	SID_P_CR_18_EM_FAILURE1_0	팀장: 시간이 없다고 했잖나! 당장 다른 사람을 투입하겠어!
+L2_1278	SID_P_CR_18_EM_FAILURE1_1	팀장: 됐네! 다른 사람을 보내겠어! 자넨 너무 느려!
+L2_1279	SID_P_CR_18_EM_FAILURE1_2	팀장: 이래선 안 되겠어. 자넨 이 일에서 빼고 다른 사람을 보내지.
+L2_1280	SID_P_CR_18_EM_FAILURE2_0	팀장: 그 가엾은 환자를 어디로 데려가는 건가? 너무 느려, 운전사!
+L2_1281	SID_P_CR_18_EM_FAILURE2_1	팀장: 내 환자를 데리고 어딜 가는 거야? 병원에서 기다리고 있다고!
+L2_1282	SID_P_CR_18_EM_FAILURE2_2	팀장: 환자를 병원으로 데려와야지! 드라이브는 그만하고 일을 해!
+L2_1283	SID_P_CR_18_EM_INSTRUCTIONS_0	팀장: 충돌 현장으로 서둘러! 지체할 시간이 없어!
+L2_1284	SID_P_CR_18_EM_SUCCESS_0	팀장: 그렇게 위급한 상황에서 운전이 훌륭했어! 자넨 훈장감이야!
+L2_1285	SID_P_CR_19_B16_CRASHOTHER_0	베리웰시 부인: 아! 맹세코, 당신 날 죽일 셈이지!
+L2_1286	SID_P_CR_19_B16_CRASHOTHER_1	베리웰시 부인: 오! 내가 죽길 바라는 거지, 안 그래?
+L2_1287	SID_P_CR_19_B16_CRASHOTHER_2	베리웰시 부인: 난폭 운전자아아!
+L2_1288	SID_P_CR_19_B16_CRASHOTHER_3	베리웰시 부인: 내 몸을 죄다 부러뜨릴 셈이야?
+L2_1289	SID_P_CR_19_B16_CRASHOTHER_4	베리웰시 부인: 아! 뼈 하나 나갔어!
+L2_1290	SID_P_CR_19_B16_CRASHOTHER_5	베리웰시 부인: 오오, 내 머리!
+L2_1291	SID_P_CR_19_B16_ENTER_0	베리웰시 부인: 경고하는데, 조심해서 몰지 않으면 당신 가죽으로 코트를 만들고 머리는 벽난로 위에 전리품으로 걸어 둘 거야!
+L2_1292	SID_P_CR_19_B16_FAILURE1_0	베리웰시 부인: 가엾은 내 손가락이 부러졌는데 이럴 시간 없어! 하긴, 당신 같은 천것한테 뭘 더 바라겠어?
+L2_1293	SID_P_CR_19_B16_FAILURE1_1	베리웰시 부인: 더는 못 참아! 이 부상으로 죽고 말 거야! 그런데 당신은 유람이나 하고 있고! 흑흑흑!
+L2_1294	SID_P_CR_19_B16_FAILURE1_2	베리웰시 부인: 아파 죽겠어! 너무 오래 걸리잖아. 이건 고소할 거야, 꼭 할 거라고!
+L2_1295	SID_P_CR_19_B16_JUMP_0	베리웰시 부인: 구급차로 이런 짓을 해도 돼?
+L2_1296	SID_P_CR_19_B16_JUMP_1	베리웰시 부인: 아아... 토할 것 같아!
+L2_1297	SID_P_CR_19_B16_JUMP_2	베리웰시 부인: 당신 신고할 거야!
+L2_1298	SID_P_CR_19_B16_SPEED_0	베리웰시 부인: 뭐 하는 거야?
+L2_1299	SID_P_CR_19_B16_SPEED_1	베리웰시 부인: 속도 줄여, 무책임한 젊은이 같으니!
+L2_1300	SID_P_CR_19_B16_SPEED_2	베리웰시 부인: 너무 빨라, 안 그러면 잘리게 할 거야!
+L2_1301	SID_P_CR_19_B16_SPEED_3	베리웰시 부인: 으악! 속도 줄여!
+L2_1302	SID_P_CR_19_B16_SPEED_4	베리웰시 부인: 명령이야, 속도 줄여!
+L2_1303	SID_P_CR_19_B16_SPEED_5	베리웰시 부인: 분부한다, 그렇게 빨리 몰지 마!
+L2_1304	SID_P_CR_19_B16_SUCCESS_0	베리웰시 부인: 뭐... 당신 신분치고는 나쁘지 않네. 그래도 운전 교습은 한두 번 받아야겠어.
+L2_1305	SID_P_CR_20_B22_CRASHOTHER_1	아이: 살려 줘! 엄마!
+L2_1306	SID_P_CR_20_B22_CRASHOTHER_2	아이: 알았어요 알았어, 다시는 자전거 안 훔칠게요!
+L2_1307	SID_P_CR_20_B22_CRASHOTHER_4	아이: 살려 줘! 살려 줘!
+L2_1308	SID_P_CR_20_B22_CRASHOTHER_5	아이: 우우! 집에 데려다줘!
+L2_1309	SID_P_CR_20_B22_ENTER_0	아이: 하나도 안 무섭거든, 짭새! 아저씬 멍청하고 냄새나!
+L2_1310	SID_P_CR_20_B22_EXIT_0	아이: 형편없는 경찰이야, 진짜 싫어!
+L2_1311	SID_P_CR_20_B22_JUMP_0	아이: 진짜 안 멋져!
+L2_1312	SID_P_CR_20_B22_JUMP_1	아이: 지루해!
+L2_1313	SID_P_CR_20_B22_JUMP_2	아이: 내 자전거 묘기가 더 낫겠다!
+L2_1314	SID_P_CR_20_B22_SPEED_0	아이: 우와... 정말 대단하시네!
+L2_1315	SID_P_CR_20_B22_SPEED_1	아이: 내 자전거가 이것보다 빨라!
+L2_1317	SID_P_CR_20_B22_SPEED_3	아이: 안 무섭거든, 짭새!
+L2_1318	SID_P_CR_20_B22_SPEED_4	아이: 야! 난 안 급해!
+L2_1319	SID_P_CR_20_B22_SPEED_5	아이: 야! 나 때문에 빨리 갈 필요 없거든!
+L2_1320	SID_P_CR_20_B23_CRASHOTHER_0	소녀: 아! 비열한 압제자!
+L2_1321	SID_P_CR_20_B23_CRASHOTHER_1	소녀: 아아! 이 파시스트!
+L2_1322	SID_P_CR_20_B23_CRASHOTHER_2	소녀: 아! 기업의 노예!
+L2_1323	SID_P_CR_20_B23_CRASHOTHER_3	소녀: 아아! 자본가!
+L2_1324	SID_P_CR_20_B23_CRASHOTHER_4	소녀: 아아! 날 억압하지 마!
+L2_1325	SID_P_CR_20_B23_CRASHOTHER_5	소녀: 아! 내 입은 못 막아!
+L2_1326	SID_P_CR_20_B23_ENTER_0	소녀: 진흙이나 먹어라, 자본주의의 노예!
+L2_1327	SID_P_CR_20_B23_EXIT_0	소녀: 넌 체제를 위해 일하는 생각 없는 좀비야, 영원히 불쌍히 여겨 주지. 꼴좋다!
+L2_1328	SID_P_CR_20_B23_JUMP_0	소녀: 그래 그래...
+L2_1329	SID_P_CR_20_B23_JUMP_1	소녀: 별거 아니네.
+L2_1330	SID_P_CR_20_B23_JUMP_2	소녀: 넌 끝장이야!
+L2_1331	SID_P_CR_20_B23_SPEED_0	소녀: 그래 봤자 소용없어!
+L2_1332	SID_P_CR_20_B23_SPEED_1	소녀: 달릴 순 있어도 숨을 순 없어!
+L2_1333	SID_P_CR_20_B23_SPEED_2	소녀: 속도 낸다고 못 도망쳐!
+L2_1334	SID_P_CR_20_B23_SPEED_3	소녀: 더 빨리 가 봐! 소용없어!
+L2_1335	SID_P_CR_20_B23_SPEED_4	소녀: 도망쳐 도망쳐 도망쳐!
+L2_1336	SID_P_CR_20_B23_SPEED_5	소녀: 이러고 무사할 줄 알아, 짭새!
+L2_1337	SID_P_CR_20_B24_CRASHOTHER_0	도둑: 아아! 그 여자한테 들켰어!
+L2_1338	SID_P_CR_20_B24_CRASHOTHER_1	도둑: 으으! 그 여자가 날 잡으러 와!
+L2_1340	SID_P_CR_20_B24_CRASHOTHER_3	도둑: 아니! 내가 안 그랬어!
+L2_1341	SID_P_CR_20_B24_CRASHOTHER_4	도둑: 우우! 저리 가! 저리 가!
+L2_1342	SID_P_CR_20_B24_CRASHOTHER_5	도둑: 안 돼! 멈추지 마! 그 여자가 쫓아와!
+L2_1343	SID_P_CR_20_B24_ENTER_0	도둑: 빨리 감옥에 데려가 줘! 저 끔찍한 여자한테서 날 떼어 놔!
+L2_1344	SID_P_CR_20_B24_EXIT_0	도둑: 날 여기 가둬 둘 거죠? 그 여자 다시 안 봐도 되죠?
+L2_1348	SID_P_CR_20_B24_SPEED_0	도둑: 서둘러! 그 여자 무서워!
+L2_1349	SID_P_CR_20_B24_SPEED_1	도둑: 그래! 더 빨리!
+L2_1350	SID_P_CR_20_B24_SPEED_2	도둑: 아직 멀었어?
+L2_1351	SID_P_CR_20_B24_SPEED_3	도둑: 그 여자가 따라와!
+L2_1352	SID_P_CR_20_B24_SPEED_4	도둑: 으으! 바로 뒤에 있어!
+L2_1353	SID_P_CR_20_B24_SPEED_5	도둑: 오, 안 돼! 안 돼! 그 여자가 온다!
+L2_1354	SID_P_CR_20_B25_CRASHOTHER_0	좀도둑: 아아! 미치광이!
+L2_1355	SID_P_CR_20_B25_CRASHOTHER_1	좀도둑: 미친놈! 미친놈!
+L2_1356	SID_P_CR_20_B25_CRASHOTHER_2	좀도둑: 몽 디외! 뭐 하는 거야?
+L2_1357	SID_P_CR_20_B25_CRASHOTHER_3	좀도둑: 에이! 자백시키려는 거야?
+L2_1358	SID_P_CR_20_B25_CRASHOTHER_4	좀도둑: 이런 식으론 자백 못 받아!
+L2_1359	SID_P_CR_20_B25_CRASHOTHER_5	좀도둑: 경찰 폭력이다!
+L2_1360	SID_P_CR_20_B25_ENTER_0	좀도둑: 경관님, 맹세코 안 했어요! 과일이 거기 있었고, 과일을 집었고, 돈 내려고 했다고요!
+L2_1361	SID_P_CR_20_B25_EXIT_0	좀도둑: 내가 안 그랬어! 안 그랬다고! 사과값 내려던 참이었어!
+L2_1362	SID_P_CR_20_B25_JUMP_0	좀도둑: 으으! 내 사과!
+L2_1363	SID_P_CR_20_B25_JUMP_1	좀도둑: 으으! 아아! 속이 안 좋아!
+L2_1364	SID_P_CR_20_B25_JUMP_2	좀도둑: 아아! 몽 디외!
+L2_1365	SID_P_CR_20_B25_SPEED_0	좀도둑: 난 안 급해!
+L2_1366	SID_P_CR_20_B25_SPEED_1	좀도둑: 나 때문에 서두르지 마!
+L2_1367	SID_P_CR_20_B25_SPEED_2	좀도둑: 이봐! 속도 줄여!
+L2_1368	SID_P_CR_20_B25_SPEED_3	좀도둑: 마음대로 해! 속도 따윈 안 무서워!
+L2_1369	SID_P_CR_20_B25_SPEED_4	좀도둑: 뭐가 그리 급해? 난 죄 없어!
+L2_1370	SID_P_CR_20_B25_SPEED_5	좀도둑: 속도 줄여! 도망 안 가!
+L2_1371	SID_P_CR_20_B26_CRASHOTHER_0	신사: 오! 이런!
+L2_1372	SID_P_CR_20_B26_CRASHOTHER_1	신사: 우-호-호-호! 진정하시오!
+L2_1373	SID_P_CR_20_B26_CRASHOTHER_2	신사: 아! 이 난폭한 사람!
+L2_1374	SID_P_CR_20_B26_CRASHOTHER_3	신사: 아! 품격 좀 갖춰 주시겠소!
+L2_1375	SID_P_CR_20_B26_CRASHOTHER_4	신사: 워! 이보시오 경관, 살살 하시오!
+L2_1376	SID_P_CR_20_B26_CRASHOTHER_5	신사: 오! 자 자. 점잖게 합시다!
+L2_1377	SID_P_CR_20_B26_ENTER_0	신사: 결국 날 잡았군요. 축하하오! 당신은 과연 훌륭한 적수요.
+L2_1378	SID_P_CR_20_B26_EXIT_0	신사: 장담하건대, 친애하는 친구여, 난 이 더러운 창살 안에서 밤을 보내지 않을 거요. 또 만납시다.
+L2_1379	SID_P_CR_20_B26_JUMP_0	신사: 용납할 수 없소!
+L2_1380	SID_P_CR_20_B26_JUMP_1	신사: 언어도단이오!
+L2_1381	SID_P_CR_20_B26_JUMP_2	신사: 망측하군!
+L2_1382	SID_P_CR_20_B26_SPEED_0	신사: 나 때문에 서두를 것 없소!
+L2_1383	SID_P_CR_20_B26_SPEED_1	신사: 시간 제한이라도 있소?
+L2_1384	SID_P_CR_20_B26_SPEED_2	신사: 속도 좀 줄여 주겠소?
+L2_1385	SID_P_CR_20_B26_SPEED_3	신사: 아, 하하! 가속 페달 끝까지 밟기, 그 낡은 수법이군!
+L2_1386	SID_P_CR_20_B26_SPEED_4	신사: 빠른 속도로 내게 깊은 인상을 주려는 거군. 알겠소.
+L2_1387	SID_P_CR_20_B26_SPEED_5	신사: 참으로 애스턴 마틴답군.
+L2_1388	SID_P_CR_20_EM_FAILURE1_0	반장: 운전이 엉망이야, 경관. 오늘 철창에 넣은 게 세 명도 안 되잖나. 근무는 끝났어! 다시 해 보게.
+L2_1389	SID_P_CR_20_EM_FAILURE1_1	반장: 아, 몽 디외! 오늘 감방 세 칸도 못 채웠어! 더 잘해야지!
+L2_1390	SID_P_CR_20_EM_FAILURE1_2	반장: 하! 자넨 우리 할머니보다 운전을 못해! 난 할머니도 안 계신데! 그만두게! 내가 직접 하지.
+L2_1391	SID_P_CR_20_EM_FAILURE2_0	반장: 오늘 범인 몇 놈은 잡았지만 효율이 부족했어. 낭비할 시간이 없네.
+L2_1392	SID_P_CR_20_EM_FAILURE2_1	반장: 아이 아이 아이. 범인 몇은 잡았지만 전부는 아니야. 이런 헛짓할 시간이 없다는 걸 모르겠나?
+L2_1393	SID_P_CR_20_EM_FAILURE2_2	반장: 운전은 그리 나쁘지 않았어. 하지만 이렇게 느려도 될 시간은 없네. 퇴근하게, 경관! 여기부턴 내가 맡지.
+L2_1394	SID_P_CR_20_EM_INSTRUCTIONS_0	반장: 오늘의 첫 검거 대상은 자전거 도둑이야! 이미 붙잡혔으니 가서 데려오게!
+L2_1395	SID_P_CR_20_EM_INSTRUCTIONS_1	반장: 웬 정신 나간 소녀가 사람들에게 진흙을 던지고 다녔어! 붙잡아 놓고 자네가 데려가길 기다리고 있네.
+L2_1396	SID_P_CR_20_EM_INSTRUCTIONS_2	반장: 도둑이 베리웰시 부인 댁에 침입해 보석을 훔치려 했어. 하지만 우리가 잡았지! 부인이 그 녀석에게 꽤 강한 인상을 남겼더군.
+L2_1397	SID_P_CR_20_EM_INSTRUCTIONS_3	반장: 비앵! 다음은 시장에서 사과를 훔친 과일 도둑이야. 도망치려다 붙잡혔네.
+L2_1398	SID_P_CR_20_EM_INSTRUCTIONS_4	반장: 훌륭해! 마지막은 이른바 신사 도둑이야. 다들 자네를 기다리고 있으니 밟게!
+L2_1399	SID_P_CR_20_EM_SUCCESS_0	반장: 부알라! 트레 비앵! 범인 전원 철창행! 파리에 좋은 날이야! 적어도 오늘은 거리를 안심하고 걸을 수 있겠군.
+L2_1400	SID_P_CR_21_B7_CRASHCOMP_0	잉가: 야! 그만해!
+L2_1402	SID_P_CR_21_B7_CRASHCOMP_2	잉가: 아! 아프잖아!
+L2_1403	SID_P_CR_21_B7_CRASHCOMP_3	잉가: 날 산 채로는 못 잡아!
+L2_1404	SID_P_CR_21_B7_CRASHCOMP_4	잉가: 저리 가!
+L2_1405	SID_P_CR_21_B7_CRASHCOMP_5	잉가: 그러지 마!
+L2_1406	SID_P_CR_21_B7_CUSTOM_0	잉가: 그래, 날 쫓아오시겠다? 흥, 날 산 채로는 못 잡을걸!
+L2_1407	SID_P_CR_21_B7_FAILURE_0	잉가: 하하하! 스칸디나비아인이랑은 술래잡기하는 게 아니야!
+L2_1408	SID_P_CR_21_B7_HIT_0	잉가: 이거나 받아!
+L2_1409	SID_P_CR_21_B7_HIT_1	잉가: 이건 스벤 몫이야!
+L2_1411	SID_P_CR_21_B7_HIT_3	잉가: 스벤과 스칸디나비아인들을 위하여!
+L2_1412	SID_P_CR_21_B7_HIT_4	잉가: 클라인만은 절대 못 찾아!
+L2_1414	SID_P_CR_21_B7_SUCCESS_0	잉가: 아아! 하지만 내 입은 절대 못 열걸!
+L2_1415	SID_P_CR_21_EM_FAILURE1_0	반장: 자네... 자네... 그렇게 느려서 잉가를 놓치다니!
+L2_1416	SID_P_CR_21_EM_FAILURE1_1	반장: 파리를 사랑하는 마음으로, 지금 다른 사람을 보내겠네! 자넨 너무 느려!
+L2_1417	SID_P_CR_21_EM_FAILURE1_2	반장: 왜 이렇게 오래 걸리나? 아직도 잉가를 못 찾았잖아! 사크레 블뢰! 대신 장 폴을 보내겠어!
+L2_1418	SID_P_CR_21_EM_FAILURE2_0	반장: 아, 내가 말했잖나! 그녀를 멈춰 세워! 아, 몽 디외! 더 분발해야 해!
+L2_1419	SID_P_CR_21_EM_FAILURE2_1	반장: 잉가가 자네 주위를 뱅뱅 돌고 있어! 자넨 이 임무를 감당 못 해, 뻔하군!
+L2_1420	SID_P_CR_21_EM_FAILURE2_2	반장: 몽 디외! 잉가가 자넬 갖고 놀잖아! 자넨 그녀를 잡을 능력이 없어, 그건 확실해!
+L2_1421	SID_P_CR_21_EM_INSTRUCTIONS_0	반장: 가서 잡게, 경관!
+L2_1422	SID_P_CR_21_EM_SUCCESS_0	반장: 메 위, 트레 비앵! 부알라! 운전 아주 좋았어! 잉가를 잡았네!
+L2_1423	SID_P_CR_22_B26_INSTRUCTIONS_0	경관: 메르시. 어서 다음으로 가죠.
+L2_1424	SID_P_CR_22_B26_INSTRUCTIONS_1	경관: 운전 좋았어요, 경관. 지체하지 마세요. 납치범들이 도망가면 안 됩니다.
+L2_1425	SID_P_CR_22_B26_INSTRUCTIONS_2	경관: 여기서 멈추지 마세요. 다음으로 갑시다.
+L2_1426	SID_P_CR_22_B26_INSTRUCTIONS_3	경관: 운전 훌륭해요. 이제 마지막으로 가요! 빨리!
+L2_1427	SID_P_CR_22_B26_INSTRUCTIONS_4	경관: 좋아요! 해냈군요! 훌륭해요!
+L2_1428	SID_P_CR_22_EM_FAILURE1_0	반장: 자넨 저 경관들을 소풍에 데려가는 게 아니야. 자네를 임무에서 해제하겠네.
+L2_1429	SID_P_CR_22_EM_FAILURE1_1	반장: 어딜 가는 건가? 자네처럼 느린 사람은 처음 보네!
+L2_1430	SID_P_CR_22_EM_FAILURE1_2	반장: 바! 영 안 풀리는군! 그만하게! 다른 사람에게 맡기겠어!
+L2_1431	SID_P_CR_22_EM_FAILURE2_0	반장: 애는 쓰는데 충분하진 않군. 미안하지만 마무리는 다른 사람이 해야겠어.
+L2_1432	SID_P_CR_22_EM_FAILURE2_1	반장: 아니, 미안하네. 이래선 안 돼. 자넨 너무 느려.
+L2_1433	SID_P_CR_22_EM_FAILURE2_2	반장: 검문소를 몇 군데 돌긴 했지만 다 돌려면 멀었어. 퇴근하게, 경관. 여기부턴 우리가 맡겠네.
+L2_1434	SID_P_CR_22_EM_INSTRUCTIONS_0	반장: 시간 낭비하지 말게. 납치범들을 놓칠 순 없어.
+L2_1435	SID_P_CR_22_EM_SUCCESS_0	반장: 훌륭해. 이제 납치범들이 어디 도시를 빠져나갈 수 있나 보자고. 오늘 안에 클라인만을 구할 수 있을 거야, 확신하네.
+L2_1436	SID_P_CR_23_EM_FAILURE1_0	반장: 거참... 우리가 3등 안에도 못 드는 실력이란 걸 확실히 보여 줬군!
+L2_1437	SID_P_CR_23_EM_FAILURE1_1	반장: 창피하군! 적어도 3등이나 2등은 할 수 없었나?
+L2_1438	SID_P_CR_23_EM_FAILURE1_2	반장: 이제 다들 우릴 비웃고 있어. 다 자네 탓이야!
+L2_1439	SID_P_CR_23_EM_FAILURE2_0	반장: 이번엔 우승을 못 했군. 그래도 3등 안에는 들었어.
+L2_1440	SID_P_CR_23_EM_FAILURE2_1	반장: 2등이나 3등도 의미는 있겠지.
+L2_1441	SID_P_CR_23_EM_FAILURE2_2	반장: 나쁘지 않아. 하지만 더 잘할 수 있었어. 2등, 3등으론 안 돼. 이번엔 우승해야 해.
+L2_1442	SID_P_CR_23_EM_INSTRUCTIONS_0	반장: 가게, 경관! 저 리옹 녀석들을 도로 밖으로 밀어내!
+L2_1443	SID_P_CR_23_EM_SUCCESS_0	반장: 훌륭해! 리옹 녀석들도 파리 경찰의 운전 실력이 한 수 위라는 걸 알게 됐겠지!
+L2_1444	SID_P_CR_24_B8_CUSTOM_0	올레: 여보세요, 올레야. 아니, 미행 없어. 가는 중이야. 끊어.
+L2_1445	SID_P_CR_24_B8_CUSTOM_1	올레: 그래, 또 올레야. 클라인만은 어때? 좋아. 아니, 미행 없어. 끊어.
+L2_1446	SID_P_CR_24_B8_CUSTOM_2	올레: 야, 또 나야. 도착하면 링곤베리 잼 곁들인 미트볼이랑 감자 먹고 싶어. 알았지? 끊어.
+L2_1447	SID_P_CR_24_B8_CUSTOM_3	올레: 또 올레야. 있잖아, 미행당하는 것 같아. 확인해 볼 겸 뭐 좀 해 볼게.
+L2_1448	SID_P_CR_24_B8_CUSTOM_4	올레: 올레다. 미행하는 놈들은 지금 차에 막혀 있어. 그쪽으로 가는 중이야.
+L2_1449	SID_P_CR_24_B8_CUSTOM_5	올레: 어... 강 근처였지? 좋아.
+L2_1450	SID_P_CR_24_B8_CUSTOM_6	올레: 얘들아. 누가 날 따라와. 이건 접어야겠어.
+L2_1451	SID_P_CR_24_EM_FAILURE1_0	반장: 세 테리블! 이제 클라인만을 어떻게 찾나?
+L2_1452	SID_P_CR_24_EM_FAILURE1_1	반장: 오, 몽 디외! 들키지 말라고 했잖나!
+L2_1453	SID_P_CR_24_EM_FAILURE1_2	반장: 자네가 너무 바짝 붙는 바람에 클라인만을 영영 잃었을지도 몰라!
+L2_1454	SID_P_CR_24_EM_FAILURE2_0	반장: 오, 안 돼! 놓쳤어! 이제 클라인만을 어떻게 찾지?
+L2_1455	SID_P_CR_24_EM_FAILURE2_1	반장: 몽 디외! 믿을 수가 없군! 올레를 시야에서 놓치다니!
+L2_1456	SID_P_CR_24_EM_FAILURE2_2	반장: 이런 아마추어! 사건 해결이 코앞인데 올레를 놓쳐!
+L2_1457	SID_P_CR_24_EM_INSTRUCTIONS_0	반장: 놈은 저기 신호등 옆에 있어. 너무 붙지도 말고, 놓치지도 말게.
+L2_1458	SID_P_CR_24_EM_SUCCESS_0	위! 트레 비앵! 이제 그 스칸디나비아인들이 어디 숨어 있는지 알았어! 디터 클라인만도 분명 거기 있을 거야! 훌륭해, 형사!
+L2_1459	SID_P_CR_25_B27_CUSTOM_0	여자 납치범: 알았어 알았어, 진정해, 벌써 항복했잖아!
+L2_1460	SID_P_CR_25_B28_CUSTOM_0	남자 납치범: 이봐, 진정해, 나간다고!
+L2_1461	SID_P_CR_25_B29_CUSTOM_0	남자 납치범: 알았어, 간다. 감옥에서도 미트볼 주나?
+L2_1462	SID_P_CR_25_B30_CUSTOM_0	남자 납치범: 알았어, 갈게.
+L2_1463	SID_P_CR_25_B31_CUSTOM_0	남자 납치범: 알았어 알았어, 살살해, 간다고.
+L2_1464	SID_P_CR_25_EM_CUSTOM_0	반장: 그게 마지막이야! 당장 이리 데려오게, 형사!
+L2_1465	SID_P_CR_25_EM_FAILURE1_0	반장: 아! 스칸디나비아인들이 겁먹고 떠났어! 자넨 밖에서 뭘 하는 건가?
+L2_1466	SID_P_CR_25_EM_FAILURE1_1	반장: 오, 안 돼! 시간이 다 됐어! 게다가 스칸디나비아인들은 가 버렸고! 증언은 날아갔군!
+L2_1467	SID_P_CR_25_EM_FAILURE1_2	반장: 스칸디나비아 증인들이 가 버렸어! 자네가 그렇게 느리니 불안해하는 것도 당연하지!
+L2_1468	SID_P_CR_25_EM_FAILURE2_0	반장: 몇 명은 확보했어. 하지만 자네가 너무 느려서 나머지는 떠나 버렸네!
+L2_1469	SID_P_CR_25_EM_FAILURE2_1	반장: 몇 명이 아니라 전원의 증언이 필요해. 자네의 느린 운전에 불안해하다가 가 버렸잖나!
+L2_1470	SID_P_CR_25_EM_FAILURE2_2	반장: 이제 놓쳤어! 마음 바뀌기 전에 서두르라고 했잖나!
+L2_1471	SID_P_CR_25_EM_INSTRUCTIONS_0	반장: 이번엔 실망시키지 말게. 그들의 증언이 필요해!
+L2_1472	SID_P_CR_25_EM_SUCCESS_0	반장: 잘했네, 형사! 전원 확보했어! 데려가서 증언을 듣자고.
+L2_1473	SID_P_CR_26_B8_CRASHCOMP_0	올레: 그만해! 내 트렁크에 스타가 있다고!
+L2_1474	SID_P_CR_26_B8_CRASHCOMP_1	올레: 그러지 않는 게 좋을걸, 안 그러면 클라인만이 다친다!
+L2_1475	SID_P_CR_26_B8_CRASHCOMP_2	올레: 클라인만이 다치잖아, 멍청아!
+L2_1476	SID_P_CR_26_B8_CRASHCOMP_3	올레: 그러면 나보다 클라인만이 더 아파!
+L2_1477	SID_P_CR_26_B8_CRASHCOMP_4	올레: 당장 그만둬!
+L2_1478	SID_P_CR_26_B8_CRASHCOMP_5	올레: 날 내버려 둬!
+L2_1479	SID_P_CR_26_B8_CUSTOM_0	올레: 날 산 채로는 못 잡는다, 애송이!
+L2_1480	SID_P_CR_26_B8_HIT_0	올레: 나한테서 떨어져!
+L2_1481	SID_P_CR_26_B8_HIT_1	올레: 떨어져, 안 그러면 클라인만이 고생한다!
+L2_1482	SID_P_CR_26_B8_HIT_2	올레: 놔줘!
+L2_1483	SID_P_CR_26_B8_HIT_3	올레: 이거나 받아!
+L2_1484	SID_P_CR_26_B8_HIT_4	올레: 물러서!
+L2_1485	SID_P_CR_26_B8_HIT_5	올레: 저리 가!
+L2_1486	SID_P_CR_26_B8_HIT_6	올레: 여기서 꺼져!
+L2_1487	SID_P_CR_26_B8_HIT_7	올레: 포기해! 당장!
+L2_1488	SID_P_CR_26_B17_CRASHCOMP_0	클라인만: 아, 조심해! 트렁크에 레이싱 스타가 있다고!
+L2_1489	SID_P_CR_26_B17_CRASHCOMP_1	클라인만: 아! 날 죽이려는 거야, 구하려는 거야?
+L2_1490	SID_P_CR_26_B17_CRASHCOMP_2	클라인만: 살살해, 응? 나 트렁크 안에 있어!
+L2_1491	SID_P_CR_26_B17_CRASHCOMP_3	클라인만: 아! 내 머리!
+L2_1492	SID_P_CR_26_B17_CRASHCOMP_4	클라인만: 조심해! 헬멧이 없단 말이야!
+L2_1493	SID_P_CR_26_B17_CRASHCOMP_5	클라인만: 밖에서 뭐 하는 거야?
+L2_1494	SID_P_CR_26_B17_CRASHCOMP_6	클라인만: 아! 나 트렁크 안이야! 깜깜하다고!
+L2_1495	SID_P_CR_26_B17_CUSTOM_0	클라인만: 제발 여기서 꺼내 줘!
+L2_1496	SID_P_CR_26_B17_CUSTOM_1	클라인만: 누가 좀 도와줘, 비테!
+L2_1497	SID_P_CR_26_B17_CUSTOM_2	클라인만: 여기선 숨을 못 쉬겠어!
+L2_1498	SID_P_CR_26_B17_CUSTOM_3	클라인만: 이봐! 내보내 줘! 내보내 줘어!
+L2_1499	SID_P_CR_26_B17_CUSTOM_4	클라인만: 고트 임 힘멜, 여긴 에스 이스트 더워!
+L2_1500	SID_P_CR_26_B17_CUSTOM_5	클라인만: 살려 줘! 여기 냄새 지독해!
+L2_1501	SID_P_CR_26_B17_CUSTOM_6	클라인만: 트렁크! 트렁크!
+L2_1502	SID_P_CR_26_EM_FAILURE1_0	반장: 아! 올레를 찾지도 못했군! 몽 디외... 레이싱계에 암흑의 날이야.
+L2_1503	SID_P_CR_26_EM_FAILURE1_1	반장: 자네에게 줄 발가락 양말은 없어! 올레는 사라졌고, 놓쳤고, 다 자네 탓이야!
+L2_1504	SID_P_CR_26_EM_FAILURE1_2	반장: 올레가 지금 파리를 떠나는데, 자넨 어디 있나?
+L2_1505	SID_P_CR_26_EM_FAILURE2_0	반장: 오, 안 돼... 더는 못 봐 주겠군. 올레가 자넬 갖고 놀고 있어!
+L2_1506	SID_P_CR_26_EM_FAILURE2_1	반장: 파리의 모든 발가락 양말을 걸고! 이래서는 절대 못 잡아!
+L2_1507	SID_P_CR_26_EM_FAILURE2_2	반장: 오, 몽 디외... 좋지 않아! 자넨 절대 저놈을 못 세울 거야!
+L2_1508	SID_P_CR_26_EM_INSTRUCTIONS_0	반장: 지체할 시간이 없어. 올레가 클라인만을 트렁크에 싣고 달아나게 둬선 안 돼!
+L2_1509	SID_P_CR_26_EM_SUCCESS_0	반장: 좋았어! 오늘의 영웅은 자네야! 자네 덕분에 디터 클라인만이 무사히 풀려났어! 당장 내 사무실로 오게!
+L2_1510	SID_W_CR_00_CO_BEATING_0	안젤리나: 네 피자 식고 있어.
+L2_1511	SID_W_CR_00_CO_BEATING_1	안젤리나: 내가 이겼지!
+L2_1512	SID_W_CR_00_CO_BEATING_2	안젤리나: 네 손님들 굶어 죽겠다.
+L2_1513	SID_W_CR_00_CO_BEATING_3	안젤리나: 내가 한참 앞서 있어, 꼬마야.
+L2_1514	SID_W_CR_00_CO_BEATING_4	안젤리나: 또 봐!
+L2_1515	SID_W_CR_00_CO_BEATING_5	안젤리나: 넌 너무 느려.
+L2_1516	SID_W_CR_00_CO_BEINGBEAT_0	안젤리나: 바로 뒤에 있어.
+L2_1517	SID_W_CR_00_CO_BEINGBEAT_1	안젤리나: 내 다음 배달은 네 코앞에서 해 주지!
+L2_1518	SID_W_CR_00_CO_BEINGBEAT_2	안젤리나: 내 건 아직 따끈해.
+L2_1519	SID_W_CR_00_CO_BEINGBEAT_3	안젤리나: 금방 따라잡을 거야.
+L2_1520	SID_W_CR_00_CO_BEINGBEAT_4	안젤리나: 두고 봐.
+L2_1521	SID_W_CR_00_CO_BEINGBEAT_5	안젤리나: 네 목덜미까지 따라붙었어, 꼬마야.
+L2_1522	SID_W_CR_00_CO_BEINGHIT_0	안젤리나: 조심해!
+L2_1523	SID_W_CR_00_CO_BEINGHIT_1	안젤리나: 내 피자 뭉개지 마!
+L2_1524	SID_W_CR_00_CO_BEINGHIT_2	안젤리나: 꺄아아!
+L2_1525	SID_W_CR_00_CO_BEINGHIT_3	안젤리나: 야!
+L2_1526	SID_W_CR_00_CO_BEINGHIT_4	안젤리나: 이 녀석이!
+L2_1527	SID_W_CR_00_CO_BEINGHIT_5	안젤리나: 너야?
+L2_1528	SID_W_CR_00_CO_CUSTOM_0	안젤리나: 난 여유롭게 골인이야.
+L2_1529	SID_W_CR_00_CO_FAILURE_0	안젤리나: 네가 하루를 버티면 놀랄 거야.
+L2_1530	SID_W_CR_00_CO_FAILURE_1	안젤리나: 저분이 널 다음 비밀 재료로 안 만들면 다행인 줄 알아.
+L2_1531	SID_W_CR_00_CO_FAILURE_2	안젤리나: 다음엔 널 두 조각 낼걸.
+L2_1532	SID_W_CR_00_CO_HIT_0	안젤리나: 그거 으깬 토마토야?
+L2_1533	SID_W_CR_00_CO_HIT_1	안젤리나: 차 청소 좀 해야겠다!
+L2_1534	SID_W_CR_00_CO_HIT_2	안젤리나: 하!
+L2_1535	SID_W_CR_00_CO_HIT_3	안젤리나: 잡았다!
+L2_1536	SID_W_CR_00_CO_HIT_4	안젤리나: 아팠길 바라!
+L2_1537	SID_W_CR_00_CO_HIT_5	안젤리나: 다신 끼어들지 마!
+L2_1538	SID_W_CR_00_CO_SUCCESS_0	안젤리나: 내가 져 준 거야. 네가 지면 저 사람들이 널 어떻게 할지 생각하니 견딜 수가 있어야지.
+L2_1539	SID_W_CR_00_EM_FAILURE1_0	사장: 디오 미오! 우리 가문의 이름에 먹칠을 하는구나. 안젤리나는 돌아왔는데 넌 피자를 절반도 배달 못 했어.
+L2_1540	SID_W_CR_00_EM_FAILURE1_1	사장: 아, 안젤리나는 돌아왔는데 넌 어디 있냐? 이제 다른 피자 가게들이 우릴 비웃을 거야!
+L2_1541	SID_W_CR_00_EM_FAILURE1_2	사장: 안젤리나는 돌아왔는데 넌 아니구나! 맘마 미아, 내가 무슨 죄를 지었길래 너 같은 애를 만났을까?
+L2_1542	SID_W_CR_00_EM_FAILURE2_0	사장: 안젤리나가 선수를 쳤지만 넌 절반 넘게 배달했구나. 에, 그리 불만은 없다.
+L2_1543	SID_W_CR_00_EM_FAILURE2_1	사장: 아, 안젤리나가 방금 돌아왔어! 그래도 피자 절반은 배달했구나… 더 나쁠 수도 있었지.
+L2_1544	SID_W_CR_00_EM_FAILURE2_2	사장: 안젤리나가 돌아왔으니 좀 더 분발해라! 전부 배달해야 해! 카피셰?
+L2_1545	SID_W_CR_00_EM_INSTRUCTIONS_0	사장: 식기 전에 피자 배달해!
+L2_1546	SID_W_CR_00_EM_SUCCESS_0	사장: 아하하하, 브라비시모! 피자는 전부 배달했고, 네 친구 안젤리나는 한참 뒤처졌어! 아하하! 잘했다!
+L2_1547	SID_W_CR_01_B1_CUSTOM_0	마이클: 이봐, 꼬마. 그게 우리 새 피자야? 다신 망치지 마. 우린 토르텔리니 형제고, 누가 됐든 식은 피자는 안 받으니까! 그리고 이건 치즈가 듬뿍이면 좋겠군.
+L2_1548	SID_W_CR_01_B1_CUSTOM_1	마이클: 이봐, 꼬마. 그게 우리 새 피자야? 다신 망치지 마. 우린 토르텔리니 형제고, 누가 됐든 식은 피자는 안 받으니까!
+L2_1549	SID_W_CR_01_CO_BEINGHIT_0	안젤리나: 이런다고 너한테 도움이 될 것 같아?!
+L2_1550	SID_W_CR_01_CO_BEINGHIT_1	안젤리나: 야! 내가 널 들이받아야 하는 건데!
+L2_1551	SID_W_CR_01_CO_BEINGHIT_2	안젤리나: 뭐 하는 거야?
+L2_1552	SID_W_CR_01_CO_BEINGHIT_3	안젤리나: 으아!
+L2_1553	SID_W_CR_01_CO_BEINGHIT_4	안젤리나: 아! 이러면 더 열받잖아!
+L2_1554	SID_W_CR_01_CO_BEINGHIT_5	안젤리나: 좋아! 넌 이제 죽었어!
+L2_1555	SID_W_CR_01_CO_FAILURE_0	안젤리나: 다신 나한테 까불지 마, 꼬마야.
+L2_1556	SID_W_CR_01_CO_FAILURE_1	안젤리나: 꼴좋다, 애송이.
+L2_1557	SID_W_CR_01_CO_FAILURE_2	안젤리나: 날 속이려 들면 이렇게 되는 거야.
+L2_1558	SID_W_CR_01_CO_HIT_0	안젤리나: 네 피자를 납작하게 뭉개 줄게!
+L2_1559	SID_W_CR_01_CO_HIT_1	안젤리나: 넌 절대 못 해!
+L2_1560	SID_W_CR_01_CO_HIT_2	안젤리나: 이거나 받아!
+L2_1561	SID_W_CR_01_CO_HIT_3	안젤리나: 퍽!
+L2_1562	SID_W_CR_01_CO_HIT_4	안젤리나: 하하!
+L2_1563	SID_W_CR_01_CO_HIT_5	안젤리나: 쾅!
+L2_1564	SID_W_CR_01_CO_INSTRUCTIONS_0	안젤리나: 내가 실수했다고 네가 보너스를 탈 것 같아? 꿈 깨, 꼬마야!
+L2_1565	SID_W_CR_01_CO_SUCCESS_0	안젤리나: 날 또 바보로 만들면 파스타 쪽 사람들한테 팔아 버릴 거야.
+L2_1566	SID_W_CR_01_EM_FAILURE1_0	사장: 카타스트로페! 너무 늦었어. 피자가 식었잖아!
+L2_1567	SID_W_CR_01_EM_FAILURE1_1	사장: 에이, 스투피도! 피자는 식었고, 넌 안젤리나보다도 더 망쳤어!
+L2_1568	SID_W_CR_01_EM_FAILURE1_2	사장: 오, 넌 너무 느려! 피자는 식었고, 형제들은 어느 때보다 화가 났어!
+L2_1569	SID_W_CR_01_EM_FAILURE2_0	사장: 아이 아이 아이, 피자를 망가뜨렸어! 차가 온통 토마토랑 치즈 범벅이야!
+L2_1570	SID_W_CR_01_EM_FAILURE2_1	사장: 안 돼! 내 피자! 내 사랑스러운 피자! 무슨 짓이야?
+L2_1571	SID_W_CR_01_EM_FAILURE2_2	사장: 아아, 피자가 날아갔다! 이디오토 사크라멘토 임베칠로 알 덴테!
+L2_1572	SID_W_CR_03_B2_CUSTOM_0	경호원: 늦었어, 꼬마. 대통령께서 피자를 주문하신 지가 한참 됐어.
+L2_1573	SID_W_CR_03_B2_CUSTOM_1	경호원: 잘했어, 꼬마. 대통령께서 몹시 시장하셔.
+L2_1574	SID_W_CR_03_EM_FAILURE1_0	사장: 카타스트로페! 어딜 갔었냐? 시카고?
+L2_1575	SID_W_CR_03_EM_FAILURE1_1	사장: 아아... 어어... 이런 망신이... 이런 망신이...
+L2_1576	SID_W_CR_03_EM_FAILURE1_2	사장: 아, 다른 가게들이 우릴 비웃어! 넌 시상대에 설 자격도 못 얻었어.
+L2_1577	SID_W_CR_03_EM_FAILURE2_0	사장: 3등 안에 든 건 그리 나쁘지 않아. 하지만 우린 우승해야 해!
+L2_1578	SID_W_CR_03_EM_FAILURE2_1	사장: 2등이나 3등도 그리 나쁘진 않아. 하지만 모두를 이겨야지, 에! 카피셰?
+L2_1579	SID_W_CR_03_EM_FAILURE2_2	사장: 아주, 아주 좋아. 다음엔 1등 해라. 피자 한 판 공짜로 주마.
+L2_1580	SID_W_CR_03_EM_INSTRUCTIONS_0	사장: 우리 가족이 널 믿고 있으니 실망시키지 마라!
+L2_1581	SID_W_CR_03_EM_SUCCESS_0	사장: 마니피코! 에첼렌테! 아하하하, 브라비시모! 넌 정말 이 동네 최고의 피자 배달원이야! 오늘 밤은 맘마의 레시피로 특별히 구운 피자로 축하하자!
+L2_1582	SID_W_CR_03_EM_SUCCESS_1	사장: 마니피코! 브라비시모! 넌 정말 이 동네 최고의 피자 배달원이야!
+L2_1583	SID_W_CR_02_B1_CUSTOM_0	마이클: 이봐, 꼬마. 이 마이클한테 줄 피자 가져왔어? 고마워. 잘했어. 치즈 듬뿍이네. 이제 꺼져.
+L2_1584	SID_W_CR_02_EM_FAILURE1_0	사장: 아, 디오 미오, 카타스트로페! 피자가 배달이 안 됐어! 손님이 노발대발이야!
+L2_1585	SID_W_CR_02_EM_FAILURE1_1	사장: 어디 있냐? 그 사람들이 피자를 기다리는데 이제 다 식었어!
+L2_1586	SID_W_CR_02_EM_FAILURE1_2	사장: 아, 너무 오래 걸려! 치즈가 다 식었어! 맘마 미아!
+L2_1587	SID_W_CR_02_EM_FAILURE2_0	사장: 아이 아이 아이 아이, 피자가 조각났어! 이디오토!
+L2_1588	SID_W_CR_02_EM_FAILURE2_1	사장: 안 돼! 차가 온통 토마토랑 치즈 범벅이야! 무슨 짓이냐?
+L2_1589	SID_W_CR_02_EM_FAILURE2_2	사장: 아! 피자가 날아갔다! 내 장사도 날아갔고! 맘마 미아…
+L2_1590	SID_W_CR_02_EM_INSTRUCTIONS_0	사장: 내 새끼 살살 다뤄라, 알았지? 듀폰 서클에서 길 잃지 말고!
+L2_1591	SID_W_CR_04_CO_BEATING_1	안젤리나: 오늘 그 보너스는 내가 탄다.
+L2_1592	SID_W_CR_04_CO_BEATING_2	안젤리나: 뒤처지고 있네.
+L2_1593	SID_W_CR_04_CO_BEATING_3	안젤리나: 할당량에 한 걸음 더 가까워졌어.
+L2_1594	SID_W_CR_04_CO_BEATING_4	안젤리나: 오늘은 내가 이겨.
+L2_1595	SID_W_CR_04_CO_BEATING_5	안젤리나: 넌 끝장이야, 꼬마야.
+L2_1596	SID_W_CR_04_CO_BEINGBEAT_0	안젤리나: 아직 안 끝났어.
+L2_1597	SID_W_CR_04_CO_BEINGBEAT_1	안젤리나: 넌 아직 할당량도 못 채웠잖아.
+L2_1598	SID_W_CR_04_CO_BEINGBEAT_2	안젤리나: 그 보너스는 네가 못 타.
+L2_1599	SID_W_CR_04_CO_BEINGBEAT_3	안젤리나: 바로 뒤에 있다, 꼬마야.
+L2_1600	SID_W_CR_04_CO_BEINGBEAT_4	안젤리나: 내가 간다!
+L2_1601	SID_W_CR_04_CO_BEINGBEAT_5	안젤리나: 그래도 널 잡고 말 거야!
+L2_1602	SID_W_CR_04_CO_BEINGHIT_0	안젤리나: 저리 가!
+L2_1603	SID_W_CR_04_CO_BEINGHIT_1	안젤리나: 까불지 마.
+L2_1604	SID_W_CR_04_CO_BEINGHIT_2	안젤리나: 오, 오늘은 안 돼, 꼬마야.
+L2_1605	SID_W_CR_04_CO_BEINGHIT_3	안젤리나: 그만해!
+L2_1606	SID_W_CR_04_CO_BEINGHIT_4	안젤리나: 그만두라고!
+L2_1607	SID_W_CR_04_CO_BEINGHIT_5	안젤리나: 야!
+L2_1608	SID_W_CR_04_CO_CUSTOM_0	안젤리나: 그게 마지막이었어. 오늘 할당량 달성.
+L2_1609	SID_W_CR_04_CO_FAILURE_0	안젤리나: 음, 보너스 맛 참 좋네.
+L2_1610	SID_W_CR_04_CO_FAILURE_1	안젤리나: 렌터카 일도 너한텐 벅찬가 보네.
+L2_1611	SID_W_CR_04_CO_FAILURE_2	안젤리나: 그만두는 게 어때. 이 일을 하기엔 넌 너무 어려.
+L2_1612	SID_W_CR_04_CO_HIT_0	안젤리나: 하, 하, 하!
+L2_1613	SID_W_CR_04_CO_HIT_1	안젤리나: 어머!
+L2_1614	SID_W_CR_04_CO_HIT_2	안젤리나: 이거나 받아!
+L2_1615	SID_W_CR_04_CO_HIT_3	안젤리나: 자국 좀 남겠는걸.
+L2_1616	SID_W_CR_04_CO_HIT_4	안젤리나: 사장님이 그건 네 월급에서 까실 거야.
+L2_1617	SID_W_CR_04_CO_HIT_5	안젤리나: 네가 가로챈 피자들 몫이야.
+L2_1618	SID_W_CR_04_CO_INSTRUCTIONS_0	안젤리나: 하! 그건 내 거나 다름없어.
+L2_1619	SID_W_CR_04_CO_SUCCESS_0	안젤리나: 대단할 것도 없네. 보너스는 가져, 꼬마야, 내가 쏠게. 네 기준은 내 발끝에도 못 미쳐.
+L2_1620	SID_W_CR_04_EM_FAILURE1_0	사장: 이게 뭐야? 차를 절반도 못 배달했잖아? 이걸 할당량 채웠다고 할 순 없지.
+L2_1621	SID_W_CR_04_EM_FAILURE1_1	사장: 우웩. 이 구린내가 네 실적에서 나는 거냐?
+L2_1622	SID_W_CR_04_EM_FAILURE1_2	사장: 야, 그냥 그만두는 게 낫겠다. 안젤리나는 벌써 돌아왔어. 할당량도 채웠고.
+L2_1623	SID_W_CR_04_EM_FAILURE2_0	사장: 아, 포기해. 어차피 안젤리나는 돌아왔어. 완전히 망친 건 아닌 것 같지만, 그걸론 부족해.
+L2_1624	SID_W_CR_04_EM_FAILURE2_1	사장: 오늘은 여기까지야. 완전히 시간 낭비는 아니었던 것 같네. 하지만 안젤리나만은 못해.
+L2_1625	SID_W_CR_04_EM_FAILURE2_2	사장: 아, 할당량 거의 채웠는데. 시간이 다 됐고 안젤리나가 돌아왔어. 아이고, 안됐다, 얘야.
+L2_1626	SID_W_CR_04_EM_INSTRUCTIONS_0	사장: 다들 그 차들 배달해. 제일 먼저 돌아오는 사람이 보너스야.
+L2_1627	SID_W_CR_04_EM_SUCCESS_0	사장: 그렇지, 얘야! 바로 그 기세야! 넌 네 몸무게만큼의 복숭아 값어치는 해. 들었지, 안젤리나?
+L2_1628	SID_W_CR_05_B3_CRASH_0	피키 씨: 날 죽일 셈이군!
+L2_1629	SID_W_CR_05_B3_CRASH_1	피키 씨: 으, 살인자!
+L2_1630	SID_W_CR_05_B3_CRASH_2	피키 씨: 오, 내 머리!
+L2_1631	SID_W_CR_05_B3_CRASH_3	피키 씨: 아오오!
+L2_1632	SID_W_CR_05_B3_CRASH_4	피키 씨: 아우, 혀 깨물었어.
+L2_1633	SID_W_CR_05_B3_CRASH_5	피키 씨: 넌 이 대가를 치를 거다.
+L2_1634	SID_W_CR_05_B3_ENTER_0	피키 씨: 지난번 네 차는 날 거의 죽일 뻔했어. 내가 고소하지 않는 유일한 이유는 내가 아주 착하고 온화한 사람이라서야. 자, 출발해!
+L2_1635	SID_W_CR_05_B3_EXIT_0	피키 씨: 설마 내가 저걸 몰 거라고 생각하는 건 아니지? 자네 차가 훨씬 마음에 들어. 밀어 버리기 전에 내려!
+L2_1636	SID_W_CR_05_B3_JUMP_0	피키 씨: 안 돼애애!
+L2_1637	SID_W_CR_05_B3_JUMP_1	피키 씨: 아아 - 아아아!
+L2_1638	SID_W_CR_05_B3_JUMP_2	피키 씨: 우와아 - 오오!
+L2_1639	SID_W_CR_05_B3_JUMP_3	피키 씨: 아이이!
+L2_1640	SID_W_CR_05_B3_JUMP_4	피키 씨: 아이고!
+L2_1641	SID_W_CR_05_B3_JUMP_5	피키 씨: 오오 - 어어!
+L2_1642	SID_W_CR_05_B3_SPEED_0	피키 씨: 속도 줄여!
+L2_1643	SID_W_CR_05_B3_SPEED_1	피키 씨: 더 천천히!
+L2_1644	SID_W_CR_05_B3_SPEED_2	피키 씨: 너무 빨라!
+L2_1645	SID_W_CR_05_B3_SPEED_3	피키 씨: 방금은 너무 빨랐어.
+L2_1646	SID_W_CR_05_B3_SPEED_4	피키 씨: 자넨 속도광이야.
+L2_1647	SID_W_CR_05_B3_SPEED_5	피키 씨: 무책임하기 짝이 없군!
+L2_1648	SID_W_CR_05_EM_FAILURE1_0	사장: 지금 몇 신 줄 알아? 시간이 완전히 바닥났다니까!
+L2_1649	SID_W_CR_05_EM_FAILURE1_1	사장: 세상에, 아주 유람을 다니는구나! 아, 내가 직접 할 걸 그랬어.
+L2_1650	SID_W_CR_05_EM_FAILURE1_2	사장: 아, 너무 늦었어. 이래선 안 돼. 차 세워. 내가 다 창피하다.
+L2_1651	SID_W_CR_05_EM_FAILURE2_0	사장: 세상에, 어디 있는 거야? 차를 몰고 여기로 돌아와야지.
+L2_1652	SID_W_CR_05_EM_FAILURE2_1	사장: 길 잃었어? 제대로 못 하겠으면 안젤리나한테 맡길 거야.
+L2_1653	SID_W_CR_05_EM_FAILURE2_2	사장: 차를 찾아 놓고 여기로 안 가져와? 그럼 일을 반만 한 거잖아.
+L2_1654	SID_W_CR_05_EM_SUCCESS_0	사장: 어서 와. 그 피키 씨 정말 골칫거리지. 그래도 잘 해냈어. 자, 달달한 아이스티 좀 마셔.
+L2_1655	SID_W_CR_07_EM_FAILURE1_0	사장: 그렇게 형편없이 할 거면 결승선을 넘을 필요도 없었어.
+L2_1656	SID_W_CR_07_EM_FAILURE1_1	사장: 으, 최소한 시상대에는 올라갈 수 없었니?
+L2_1657	SID_W_CR_07_EM_FAILURE1_2	사장: 대체 왜 나간 거야? 꼴찌권이면 아예 안 나가느니만 못해!
+L2_1658	SID_W_CR_07_EM_FAILURE2_0	사장: 결국 3등 안에는 들었네. 나쁘지 않지만, 너한텐 더 기대하고 있어.
+L2_1659	SID_W_CR_07_EM_FAILURE2_1	사장: 자, 다시 해 봐. 다음엔 금메달을 노려. 날 자랑스럽게 해 줘!
+L2_1660	SID_W_CR_07_EM_FAILURE2_2	사장: 그만하면 나쁘지 않아. 그래도 중요한 건 금메달이야, 알지?
+L2_1661	SID_W_CR_07_EM_INSTRUCTIONS_0	사장: 자, 신사 숙녀 여러분. 제일 먼저 배달하고 두둑한 보너스를 챙겨 가.
+L2_1662	SID_W_CR_07_EM_SUCCESS_0	사장: 네가 결승선을 1등으로 통과했어! 정말 잘했다. 네가 너무 자랑스러워!
+L2_1663	SID_W_CR_06_B1_CUSTOM_0	마이클: 이제야 왔군. 다른 렌터카 업체에 전화하려던 참이었어. 이 차에선 묵은 치즈 냄새가 안 났으면 좋겠는데.
+L2_1664	SID_W_CR_06_CO_BEINGHIT_0	안젤리나: 차 찌그러뜨리지 마!
+L2_1665	SID_W_CR_06_CO_BEINGHIT_1	안젤리나: 차가 찌그러지잖아!
+L2_1666	SID_W_CR_06_CO_BEINGHIT_2	안젤리나: 네 손해만 커질걸.
+L2_1667	SID_W_CR_06_CO_BEINGHIT_3	안젤리나: 마음대로 해, 멍청아!
+L2_1668	SID_W_CR_06_CO_BEINGHIT_4	안젤리나: 야, 그만 들이받아!
+L2_1669	SID_W_CR_06_CO_BEINGHIT_5	안젤리나: 물러서!
+L2_1670	SID_W_CR_06_CO_CUSTOM_0	안젤리나: 마이클 씨께 차 한 대 배달 완료. 꼬마 광대는 코빼기도 안 보이네.
+L2_1671	SID_W_CR_06_CO_HIT_0	안젤리나: 어머, 차가 찌그러졌네.
+L2_1672	SID_W_CR_06_CO_HIT_1	안젤리나: 후후후, 찌그러졌다.
+L2_1673	SID_W_CR_06_CO_HIT_2	안젤리나: 저건 아프겠다.
+L2_1674	SID_W_CR_06_CO_HIT_3	안젤리나: 히히히히히.
+L2_1675	SID_W_CR_06_CO_HIT_4	안젤리나: 아야! 안에 괜찮아?
+L2_1676	SID_W_CR_06_CO_HIT_5	안젤리나: 하, 하, 그리고 하!
+L2_1677	SID_W_CR_06_CO_INSTRUCTIONS_0	안젤리나: 이번에도 내가 널 이길 거란 건 알고 있지?
+L2_1678	SID_W_CR_06_EM_FAILURE1_0	사장: 으, 차를 박살 냈네! 세상에. 네 월급에서 깔 거야.
+L2_1679	SID_W_CR_06_EM_FAILURE1_1	사장: 네가 박살 냈는데 이 차를 이제 어떻게 마이클한테 빌려주냐?
+L2_1680	SID_W_CR_06_EM_FAILURE1_2	사장: 워싱턴의 모든 판매 실적을 걸고, 네가 차를 박살 냈다니 믿을 수가 없다.
+L2_1681	SID_W_CR_06_EM_FAILURE2_0	사장: 끔찍하군! 안젤리나는 제시간에 차를 가져왔는데 넌 늦었어. 그래서 토르텔리니 씨가 다른 업체에 전화했어.
+L2_1682	SID_W_CR_06_EM_FAILURE2_1	사장: 안젤리나는 다녀왔는데 넌 너어어무 늦었어. 마이클이 화가 나서 나머지 한 대도 취소했다고! 으!
+L2_1683	SID_W_CR_06_EM_FAILURE2_2	사장: 됐어! 차 세워. 안젤리나는 제 몫을 했는데 넌 너무 늦었어. 마이클이 벌써 다른 업체에 전화했어.
+L2_1684	SID_W_CR_11_B3_CRASH_0	피키 씨: 오, 안 돼! 플러피 털!
+L2_1685	SID_W_CR_11_B3_CRASH_1	피키 씨: 아, 내 개 조심해!
+L2_1686	SID_W_CR_11_B3_CRASH_2	피키 씨: 안 돼! 플러피 털이 헝클어지잖아!
+L2_1687	SID_W_CR_11_B3_CRASH_3	피키 씨: 아, 플러피가 화났잖아!
+L2_1688	SID_W_CR_11_B3_CRASH_4	피키 씨: 으! 플러피, 말 좀 해 봐!
+L2_1689	SID_W_CR_11_B3_CRASH_5	피키 씨: 아허! 충돌은 제발 그만.
+L2_1690	SID_W_CR_11_B3_CUSTOM_0	피키 씨: 좋아. 플러피가 자넬 살려 주려나 보군. 자, 우리가 돌아올 때까지 여기 있어. 기다려.
+L2_1691	SID_W_CR_11_B3_CUSTOM_1	피키 씨: 심사위원이 우리 가엾은 플러피에게 스트레스를 줘서 플러피가 물어 버렸어. 착하지, 착해. 자, 다음 대회로.
+L2_1692	SID_W_CR_11_B3_CUSTOM_2	피키 씨: 훌륭해. 앉아! 곧 돌아올게. 앉아. 앉아.
+L2_1693	SID_W_CR_11_B3_CUSTOM_3	피키 씨: 플러피가 자극을 받아 미친 듯이 심사위원단을 공격했어. 심사위원은 이해심이 별로 없더군. 뭐, 다음 대회로!
+L2_1694	SID_W_CR_11_B3_CUSTOM_4	피키 씨: 좋아! 이제 죽은 척해. 돌아올게. 죽은 척.
+L2_1695	SID_W_CR_11_B3_CUSTOM_5	피키 씨: 흠, 플러피가 경쟁견 하나가 마음에 안 들어서 씹는 장난감으로 써 버렸어. 그랬지, 플러피, 그랬지. 자, 다음으로.
+L2_1696	SID_W_CR_11_B3_CUSTOM_6	피키 씨: 오늘의 마지막이야. 자, 굴러, 금방 올게.
+L2_1697	SID_W_CR_11_B3_CUSTOM_7	피키 씨: 아이고. 심사위원이 나랑 플러피를 경찰에 신고했어. 얼른 출발해, 서둘러. 경찰이 곧 들이닥칠 거야.
+L2_1698	SID_W_CR_11_B3_ENTER_0	피키 씨: 내 사랑스러운 개 플러피에게 인사하게. 오늘 운전 잘해, 안 그러면 자네 목을 물어뜯을 거야. 첫 번째 도그쇼를 향해 출발!
+L2_1699	SID_W_CR_11_B3_EXIT_0	피키 씨: 훌륭해, 정든 조지타운에 돌아왔군. 자네가 얼마나 훌륭한 운전사였는지 고용주에게 알려 주지. 그랬지, 그랬어, 자, 자, 간식 받아. 점프해서 받아, 옳지.
+L2_1700	SID_W_CR_11_B3_FAILURE1_0	피키 씨: 오, 안 돼. 시간이 다 됐어. 대체 무슨 생각이었나? 도그쇼는 이제 다 끝났다고.
+L2_1701	SID_W_CR_11_B3_FAILURE1_1	피키 씨: 그냥 차 세워. 도그쇼는 다 끝났고, 가엾은 플러피는 전부 우승할 시간이 없었어.
+L2_1702	SID_W_CR_11_B3_FAILURE1_2	피키 씨: 이봐, 느림보 운전사 양반. 이제 플러피가 모든 도그쇼에서 우승할 시간이 없어. 아주 실망이야!
+L2_1703	SID_W_CR_11_B3_FAILURE2_0	피키 씨: 그래, 결국 일을 냈군. 늦었는데 집에도 못 갔고, 좋아하는 연속극을 다 놓치고 있어. 세워, 당장 내려 줘!
+L2_1704	SID_W_CR_11_B3_FAILURE2_1	피키 씨: 늦었고, 피곤한데, 자넨 운전이 느려. 차 세워. 여기서부턴 택시를 타겠네.
+L2_1705	SID_W_CR_11_B3_FAILURE2_2	피키 씨: 너무 오래 걸려. 난 그저 집에 가고 싶어. 여기 세워. 걸어갈 테니.
+L2_1706	SID_W_CR_11_B3_JUMP_0	피키 씨: 아이이이이이이 - 오오!
+L2_1707	SID_W_CR_11_B3_JUMP_1	피키 씨: 안 돼애애 - 애!
+L2_1708	SID_W_CR_11_B3_JUMP_2	피키 씨: 내려 줘!
+L2_1709	SID_W_CR_11_B3_JUMP_3	피키 씨: 바퀴는 땅에 붙여 줘, 제발!
+L2_1710	SID_W_CR_11_B3_JUMP_4	피키 씨: 이게 무슨 짓인가?
+L2_1711	SID_W_CR_11_B3_JUMP_5	피키 씨: 도와줘, 플러피!
+L2_1712	SID_W_CR_11_B3_SPEED_0	피키 씨: 아이고, 조심해!
+L2_1713	SID_W_CR_11_B3_SPEED_1	피키 씨: 속도 줄여!
+L2_1714	SID_W_CR_11_B3_SPEED_2	피키 씨: 플러피한텐 너무 빨라.
+L2_1715	SID_W_CR_11_B3_SPEED_3	피키 씨: 거기 운전사, 속도 좀 줄이게.
+L2_1716	SID_W_CR_11_B3_SPEED_4	피키 씨: 부딪치지 마!
+L2_1717	SID_W_CR_11_B3_SPEED_5	피키 씨: 바람에 내 머리가 헝클어지잖아.
+L2_1718	SID_W_CR_09_B5_CRASH_0	신랑 들러리: 아, 반지 조심해!
+L2_1719	SID_W_CR_09_B5_CRASH_1	신랑 들러리: 워, 반지 잃어버릴 뻔했네.
+L2_1720	SID_W_CR_09_B5_CRASH_2	신랑 들러리: 조심해! 반지 떨어뜨리겠어.
+L2_1721	SID_W_CR_09_B5_CRASH_3	신랑 들러리: 반지, 반지!
+L2_1722	SID_W_CR_09_B5_CRASH_4	신랑 들러리: 안 돼애애!
+L2_1723	SID_W_CR_09_B5_CRASH_5	신랑 들러리: 이봐! 턱시도 조심해.
+L2_1724	SID_W_CR_09_B5_ENTER_0	신랑 들러리: 제시간에 교회에 못 가면 결혼식은 없어. 신부가 얼마나 화낼 수 있는지 넌 상상도 못 해.
+L2_1725	SID_W_CR_09_B5_EXIT_0	신랑 들러리: 좋았어, 시간도 남았네. 잘했어, 기사 양반! 축사할 때 당신 얘기를 할게.
+L2_1726	SID_W_CR_09_B5_FAILURE_0	신랑 들러리: 안 돼, 종소리, 종소리!
+L2_1727	SID_W_CR_09_B5_FAILURE_1	신랑 들러리: 끝이야, 우린 망했어!
+L2_1728	SID_W_CR_09_B5_FAILURE_2	신랑 들러리: 결혼식은 날아갔어!
+L2_1729	SID_W_CR_09_B5_JUMP_0	신랑 들러리: 으악!
+L2_1730	SID_W_CR_09_B5_JUMP_1	신랑 들러리: 다이이아아이!
+L2_1731	SID_W_CR_09_B5_JUMP_2	신랑 들러리: 워어!
+L2_1732	SID_W_CR_09_B5_JUMP_3	신랑 들러리: 아-아-어-어!
+L2_1733	SID_W_CR_09_B5_JUMP_4	신랑 들러리: 아이-어!
+L2_1734	SID_W_CR_09_B5_JUMP_5	신랑 들러리: 워-오-허!
+L2_1735	SID_W_CR_09_B5_SPEED_0	신랑 들러리: 좋아! 더 빨리!
+L2_1736	SID_W_CR_09_B5_SPEED_1	신랑 들러리: 그거야, 더 빨리 가!
+L2_1737	SID_W_CR_09_B5_SPEED_2	신랑 들러리: 속도 올려! 아직 늦지 않을 수 있어!
+L2_1738	SID_W_CR_09_B5_SPEED_3	신랑 들러리: 더 빨리, 종소리가 들리는 것 같아!
+L2_1739	SID_W_CR_09_B5_SPEED_4	신랑 들러리: 속도, 그래, 그래!
+L2_1740	SID_W_CR_09_B5_SPEED_5	신랑 들러리: 어서. 차 막히는 건 신경 쓰지 마.
+L2_1741	SID_W_CR_09_CO_BEINGHIT_0	안젤리나: 저리 가!
+L2_1742	SID_W_CR_09_CO_BEINGHIT_1	안젤리나: 그런다고 결혼식을 살리진 못해.
+L2_1743	SID_W_CR_09_CO_BEINGHIT_2	안젤리나: 유치하게 굴지 마!
+L2_1744	SID_W_CR_09_CO_BEINGHIT_3	안젤리나: 어, 뭐, 뭐라고?
+L2_1745	SID_W_CR_09_CO_BEINGHIT_4	안젤리나: 품위라곤 없네.
+L2_1746	SID_W_CR_09_CO_BEINGHIT_5	안젤리나: 날 내버려 둬!
+L2_1747	SID_W_CR_09_CO_FAILURE_0	안젤리나: 이건 다 네 탓이야. 네가 느려 터진 걸 나더러 어쩌라고.
+L2_1748	SID_W_CR_09_CO_FAILURE_1	안젤리나: 서두르면 웨딩 케이크 한 입은 먹을 수 있겠는걸.
+L2_1749	SID_W_CR_09_CO_FAILURE_2	안젤리나: 뭐, 널 기다렸어야 했다고 할 수도 있겠지. 그랬을 텐데... 알잖아.
+L2_1750	SID_W_CR_09_CO_HIT_0	안젤리나: 예-에! 히히히.
+L2_1751	SID_W_CR_09_CO_HIT_1	안젤리나: 어머, 방금 잃어버린 거 반지 아니야?
+L2_1752	SID_W_CR_09_CO_HIT_2	안젤리나: 난 멋진 결혼식이 참 좋더라.
+L2_1753	SID_W_CR_09_CO_HIT_3	안젤리나: 그건 미안.
+L2_1754	SID_W_CR_09_CO_HIT_4	안젤리나: 어머, 널 못 봤어.
+L2_1755	SID_W_CR_09_CO_HIT_5	안젤리나: 정마아알 미안해.
+L2_1756	SID_W_CR_09_CO_SUCCESS_0	안젤리나: 흠. 뭐, 적어도 결혼식은 살렸네. 꼭 뭔가 일이 생기지.
+L2_1757	SID_W_CR_09_EM_SUCCESS_1	사장: 행복한 부부를 위해 만세. 그리고 결혼식을 살린 너를 위해서도 만세.
+L2_1758	SID_W_CR_10_B6_CRASH_0	스테파노: 아, 놓치겠어!
+L2_1759	SID_W_CR_10_B6_CRASH_1	스테파노: 안 돼! 마이클이 도망간다!
+L2_1760	SID_W_CR_10_B6_CRASH_2	스테파노: 우리 형을 놓치겠어!
+L2_1761	SID_W_CR_10_B6_CRASH_3	스테파노: 안 돼, 마이클을 놓치겠어!
+L2_1762	SID_W_CR_10_B6_CRASH_4	스테파노: 아야!
+L2_1763	SID_W_CR_10_B6_CRASH_5	스테파노: 아야, 내 치즈!
+L2_1764	SID_W_CR_10_B6_CUSTOM_0	스테파노: 아, 저 배신자 돼지 같으니! 우리 형을 계속 따라가, 근데 들키면 안 돼.
+L2_1765	SID_W_CR_10_B6_CUSTOM_1	스테파노: 오, 마이클, 이 거짓말쟁이 썩은 치즈 덩어리야, 무슨 꿍꿍이야? 계속 따라가, 운전사.
+L2_1766	SID_W_CR_10_B6_CUSTOM_2	스테파노: 그래 마이클, 여기가 형이 비밀 회동을 하는 곳이었군. 무슨 꿍꿍이야, 형? 고마워 운전사, 그리고 잊지 마 - 이건 없었던 일이야.
+L2_1767	SID_W_CR_10_B6_ENTER_0	스테파노: 저 리무진만 따라가, 알았지. 그리고 아무것도 묻지 마. 그럴 기분 아니니까.
+L2_1768	SID_W_CR_10_B6_FAILURE1_0	스테파노: 아, 이런, 놓쳤잖아! 어디로 가는지 감도 안 잡히는데.
+L2_1769	SID_W_CR_10_B6_FAILURE1_1	스테파노: 야, 마이클 어디 갔어? 놓쳤어? 근처에도 못 갔는데.
+L2_1770	SID_W_CR_10_B6_FAILURE1_2	스테파노: 어디로 갔지? 놓쳤지, 그렇지? 난 아직 시작도 안 했는데.
+L2_1771	SID_W_CR_10_B6_FAILURE2_0	스테파노: 아, 가 버렸어. 거의 다 따라붙었는데.
+L2_1772	SID_W_CR_10_B6_FAILURE2_1	스테파노: 그냥 차 세워, 놓친 거 다 알아. 이제 뭔가에 가까워지는 느낌이었는데.
+L2_1773	SID_W_CR_10_B6_FAILURE2_2	스테파노: 끝이야, 놓쳤어. 거의 다 왔었는데.
+L2_1774	SID_W_CR_10_B6_JUMP_0	스테파노: 안 돼!
+L2_1775	SID_W_CR_10_B6_JUMP_1	스테파노: 이건 도움이 안 돼애애!
+L2_1776	SID_W_CR_10_B6_JUMP_2	스테파노: 세상에나!
+L2_1777	SID_W_CR_10_B6_JUMP_3	스테파노: 우와아!
+L2_1778	SID_W_CR_10_B6_JUMP_4	스테파노: 이이이이!
+L2_1779	SID_W_CR_10_B6_JUMP_5	스테파노: 우-오오오!
+L2_1780	SID_W_CR_10_B6_SPEED_0	스테파노: 살살해, 운전사!
+L2_1781	SID_W_CR_10_B6_SPEED_1	스테파노: 눈에 띄지 않게 해. 너무 빨리 가지 마!
+L2_1782	SID_W_CR_10_B6_SPEED_2	스테파노: 속도 조심해, 꼬마!
+L2_1783	SID_W_CR_10_B6_SPEED_3	스테파노: 이제 아무것도 들이받지 마.
+L2_1784	SID_W_CR_10_B6_SPEED_4	스테파노: 침착해, 꼬마.
+L2_1785	SID_W_CR_10_B6_SPEED_5	스테파노: 야, 리무진치고 좀 빠른 거 아니야?
+L2_1786	SID_W_CR_08_B1_CUSTOM_0	마이클: 어이, 잘나가는 제작자 양반, 타시죠. 계약서는 여기 있어요. 여기랑, 여기랑, 여기에 서명만 하시면 됩니다.
+L2_1787	SID_W_CR_08_B1_CUSTOM_1	마이클: 아, 아니, 내가 착각했어. 기차가 곧 떠나. 밟아!
+L2_1788	SID_W_CR_08_B1_ENTER_0	마이클: 출발해. 급히 기차역에 가야 하고, 가는 길에 기다리는 사람이 있어.
+L2_1789	SID_W_CR_08_B1_EXIT_0	마이클: 아슬아슬했어. 제시간에 도착해서 자넨 운이 좋았어.
+L2_1790	SID_W_CR_08_B1_FAILURE1_0	마이클: 뭐 하는 거야, 꼬마? 늦었잖아. 당장 다른 리무진 업체에 전화하겠어.
+L2_1791	SID_W_CR_08_B1_FAILURE1_1	마이클: 너 때문에 기차를 놓치게 생겼는데, 내 친구를 태우지도 않았잖아. 당장 내려 줘.
+L2_1792	SID_W_CR_08_B1_FAILURE1_2	마이클: 아니, 못 참겠어. 너무 오래 걸려. 내려 줘, 안 그러면 치즈를 던질 거야.
+L2_1793	SID_W_CR_08_B1_FAILURE2_0	마이클: 너무 늦었어, 기차가 떠나고 있어.
+L2_1794	SID_W_CR_08_B1_FAILURE2_1	마이클: 아, 아주 잘됐네, 기차를 놓치게 생겼어.
+L2_1795	SID_W_CR_08_B1_FAILURE2_2	마이클: 끝났어, 시간 다 됐어. 기차가 우릴 두고 떠나.
+L2_1796	SID_W_CR_08_B1_SPEED_0	마이클: 좋아! 기차를 놓치면 안 되지.
+L2_1797	SID_W_CR_08_B1_SPEED_1	마이클: 훌륭해! 더 빨리!
+L2_1798	SID_W_CR_08_B1_SPEED_2	마이클: 바로 그거야. 계속 그렇게!
+L2_1799	SID_W_CR_08_B1_SPEED_3	마이클: 이 리무진 빠른데!
+L2_1800	SID_W_CR_08_B1_SPEED_4	마이클: 좋아, 좋아!
+L2_1801	SID_W_CR_08_B1_SPEED_5	마이클: 시간 잘 봐, 꼬마!
+L2_1802	SID_W_CR_08_B7_CRASH_0	잘나가는 제작자: 젠장, 아프구만!
+L2_1803	SID_W_CR_08_B7_CRASH_1	잘나가는 제작자: 어허!
+L2_1804	SID_W_CR_08_B7_CRASH_2	잘나가는 제작자: 세상에, 무슨 일이야?
+L2_1805	SID_W_CR_08_B7_CRASH_3	잘나가는 제작자: 워, 이 녀석아!
+L2_1806	SID_W_CR_08_B7_CRASH_4	잘나가는 제작자: 이봐, 조심해, 친구!
+L2_1807	SID_W_CR_08_B7_CRASH_5	잘나가는 제작자: 이런 빌어먹을!
+L2_1808	SID_W_CR_08_B7_CUSTOM_0	잘나가는 제작자: 일자리 지키고 싶으면 서둘러.
+L2_1809	SID_W_CR_08_B7_ENTER_0	잘나가는 제작자: 안녕하신가, 마이클. 여기, 여기, 여기에 서명하지. 자, 이제 우린 동업자야. 그리고 이봐, 운전사가 망치면 잘라 버리자고.
+L2_1810	SID_W_CR_08_B7_EXIT_0	잘나가는 제작자: 또 보자고, 친구. 자, 1달러 받아.
+L2_1811	SID_W_CR_08_B7_FAILURE2_0	마이클: 일자리 지키고 싶으면 똑바로 하는 게 좋을 거야, 꼬마!
+L2_1812	SID_W_CR_08_B7_FAILURE2_1	마이클: 이번 일은 자네 사장한테 말해야겠어, 꼬마.
+L2_1813	SID_W_CR_08_B7_FAILURE2_2	마이클: 이봐, 진정해, 진정해. 그냥 저 꼬마를 자르게 하고 우린 스테이크나 먹으러 가지.
+L2_1814	SID_W_CR_08_B7_JUMP_0	잘나가는 제작자: 워, 이 녀석아.
+L2_1815	SID_W_CR_08_B7_JUMP_1	잘나가는 제작자: 못 견디겠어!
+L2_1816	SID_W_CR_08_B7_JUMP_2	잘나가는 제작자: 내 속이!
+L2_1817	SID_W_CR_12_B8_CRASH_0	카우보이: 워! 진정해, 파트너!
+L2_1818	SID_W_CR_12_B8_CRASH_1	카우보이: 젠장, 고향의 황소 한 마리 탄 기분이었어!
+L2_1819	SID_W_CR_12_B8_CRASH_2	카우보이: 아이고머니!
+L2_1820	SID_W_CR_12_B8_CRASH_3	카우보이: 이랴아!
+L2_1821	SID_W_CR_12_B8_CRASH_4	카우보이: 이런 젠장!
+L2_1822	SID_W_CR_12_B8_CRASH_5	카우보이: 워! 내 모자 날아간다!
+L2_1823	SID_W_CR_12_B8_ENTER_0	카우보이: 이 황소 녀석 제대로 한번 몰아 보라고, 알겠지?
+L2_1824	SID_W_CR_12_B8_EXIT_0	카우보이: 제법인데, 꼬마. 이봐! 우리 바비큐 파티에 초대해 줄지도 몰라. 아니, 안 할지도 모르고. 하!
+L2_1825	SID_W_CR_12_B8_JUMP_0	카우보이: 워! 차로 이런 것도 되는 거 맞아?
+L2_1826	SID_W_CR_12_B8_JUMP_1	카우보이: 워, 로데오가 따로 없구만!
+L2_1827	SID_W_CR_12_B8_JUMP_2	카우보이: 이야호!
+L2_1828	SID_W_CR_12_B8_SPEED_0	카우보이: 그거야, 끝까지 밟아!
+L2_1829	SID_W_CR_12_B8_SPEED_1	카우보이: 이랴!
+L2_1830	SID_W_CR_12_B8_SPEED_2	카우보이: 더 빨리! 더 빨리!
+L2_1831	SID_W_CR_12_B8_B8_SPEED_3	카우보이: 이야호!
+L2_1832	SID_W_CR_12_B8_SPEED_4	카우보이: 달려, 파트너, 달려!
+L2_1833	SID_W_CR_12_B8_SPEED_5	카우보이: 더 빨리 가, 파트너!
+L2_1834	SID_W_CR_12_B9_CRASH_0	워너비: 야! 내 손톱 조심해!
+L2_1835	SID_W_CR_12_B9_CRASH_1	워너비: 머리 망가뜨리지 마!
+L2_1836	SID_W_CR_12_B9_CRASH_2	워너비: 아우! 새로 산 신발인데!
+L2_1837	SID_W_CR_12_B9_CRASH_3	워너비: 어! 뭐야, 하나도 재미없어!
+L2_1838	SID_W_CR_12_B9_CRASH_4	워너비: 그만해!
+L2_1839	SID_W_CR_12_B9_CRASH_5	워너비: 우우우!
+L2_1840	SID_W_CR_12_B9_ENTER_0	워너비: 음, 내가 말이지, 그러니까, 이 '영화'에 나오는데, 뭐랄까, 진짜 멋진 차를 찾고 있거든. 그러니까 가자, 응?
+L2_1841	SID_W_CR_12_B9_EXIT_0	워너비: 생각해 볼게. 어쨌든 고마워.
+L2_1842	SID_W_CR_12_B9_JUMP_0	워너비: 있잖아, 우린, 막, 맨날 이러고 놀거든.
+L2_1843	SID_W_CR_12_B9_JUMP_1	워너비: 완전 졸려!
+L2_1844	SID_W_CR_12_B9_JUMP_2	워너비: 다신 이러지 마, 알았지?
+L2_1845	SID_W_CR_12_B9_SPEED_0	워너비: 저어어언혀 감동 없거든.
+L2_1846	SID_W_CR_12_B9_SPEED_1	워너비: 지이인짜 구려.
+L2_1847	SID_W_CR_12_B9_SPEED_2	워너비: 뭐래!
+L2_1848	SID_W_CR_12_B9_SPEED_3	워너비: 지이인짜 느려.
+L2_1849	SID_W_CR_12_B9_SPEED_4	워너비: 막, 하품, 하품, 하품.
+L2_1850	SID_W_CR_12_B9_SPEED_5	워너비: 저기, 이거 끝나면, 막, 나 좀 깨워 줄래?
+L2_1851	SID_W_CR_12_B10_CRASH_0	서퍼: 진정해, 친구.
+L2_1852	SID_W_CR_12_B10_CRASH_1	서퍼: 야, 릴랙스해, 인마.
+L2_1853	SID_W_CR_12_B10_CRASH_2	서퍼: 에이! 진정 좀, 응?
+L2_1854	SID_W_CR_12_B10_CRASH_3	서퍼: 아, 김샜네!
+L2_1855	SID_W_CR_12_B10_CRASH_4	서퍼: 에! 평화롭게 가자고!
+L2_1856	SID_W_CR_12_B10_CRASH_5	서퍼: 친구! 진정해!
+L2_1857	SID_W_CR_12_B10_ENTER_0	서퍼: 야 친구, 여기 내 서핑보드 들어갈까? 모래밭 한번 태워 보자!
+L2_1858	SID_W_CR_12_B10_EXIT_0	서퍼: 어… 좋아. 또 보자, 친구.
+L2_1859	SID_W_CR_12_B10_JUMP_0	서퍼: 끝내준다!
+L2_1860	SID_W_CR_12_B10_JUMP_1	서퍼: 바로 그거야!
+L2_1861	SID_W_CR_12_B10_JUMP_2	서퍼: 어... 저거 구름이야?
+L2_1862	SID_W_CR_12_B10_SPEED_0	서퍼: 예!
+L2_1863	SID_W_CR_12_B10_SPEED_1	서퍼: 하, 친구, 나 완전 신났어!
+L2_1864	SID_W_CR_12_B10_SPEED_2	서퍼: 죽인다.
+L2_1865	SID_W_CR_12_B10_SPEED_3	서퍼: 끝내주네.
+L2_1866	SID_W_CR_12_B10_SPEED_4	서퍼: 치이이이인구!
+L2_1867	SID_W_CR_12_B10_SPEED_5	서퍼: 오우, 예.
+L2_1868	SID_W_CR_12_CO_BEATING_0	안젤리나: 하! 오늘 굼뜨네!
+L2_1869	SID_W_CR_12_CO_BEATING_1	안젤리나: 난 다음 손님이야. 보너스 냄새가 나는걸.
+L2_1870	SID_W_CR_12_CO_BEATING_2	안젤리나: 또 한 대 해치웠어!
+L2_1871	SID_W_CR_12_CO_BEINGBEAT_0	안젤리나: 넌 아직 할당량도 못 채웠잖아.
+L2_1872	SID_W_CR_12_CO_BEINGBEAT_1	안젤리나: 보너스는 아직 네 것이 아니야.
+L2_1873	SID_W_CR_12_CO_BEINGBEAT_2	안젤리나: 아직 내가 이길 수 있어.
+L2_1874	SID_W_CR_12_CO_BEINGHIT_0	안젤리나: 야!
+L2_1875	SID_W_CR_12_CO_BEINGHIT_1	안젤리나: 차 조심해!
+L2_1876	SID_W_CR_12_CO_BEINGHIT_2	안젤리나: 내 차 찌그러지잖아!
+L2_1877	SID_W_CR_12_CO_BEINGHIT_3	안젤리나: 아우! 너 미쳤어?
+L2_1878	SID_W_CR_12_CO_BEINGHIT_4	안젤리나: 야! 차에 손님 타고 있다고!
+L2_1879	SID_W_CR_12_CO_BEINGHIT_5	안젤리나: 당장 그만두지 못해, 꼬마야!
+L2_1880	SID_W_CR_12_CO_CUSTOM_0	안젤리나: 그게 마지막이었어! 하, 하! 보너스는 내 거야.
+L2_1881	SID_W_CR_12_CO_FAILURE_0	안젤리나: 이번에도 내가 한 수 위네.
+L2_1882	SID_W_CR_12_CO_FAILURE_1	안젤리나: 너무 애쓴다, 꼬마야. 렌터카로 돌아가서 연습이나 더 해.
+L2_1883	SID_W_CR_12_CO_FAILURE_2	안젤리나: 이건 네 수준으론 무리야. 지금 그만둬도 아무도 뭐라 안 해.
+L2_1884	SID_W_CR_12_CO_HIT_0	안젤리나: 어디 이제 그거 팔아 보시지.
+L2_1885	SID_W_CR_12_CO_HIT_1	안젤리나: 내가 망쳐 줄게.
+L2_1886	SID_W_CR_12_CO_HIT_2	안젤리나: 그 계약은 날아갔네.
+L2_1887	SID_W_CR_12_CO_HIT_3	안젤리나: 어머. 누구 다친 건 아니겠지!
+L2_1888	SID_W_CR_12_CO_HIT_4	안젤리나: 자, 내가 망가뜨려 줄게.
+L2_1889	SID_W_CR_12_CO_HIT_5	안젤리나: 하, 하! 오늘 최고의 한 방!
+L2_1890	SID_W_CR_12_CO_SUCCESS_0	안젤리나: 흥. 그깟 보너스 누가 필요하대?
+L2_1891	SID_W_CR_12_EM_FAILURE1_0	사장: 아이고, 속 터져! 안젤리나는 돌아왔는데 넌 어디 있는 거야? 나 원…
+L2_1892	SID_W_CR_12_EM_FAILURE1_1	사장: 야! 할당량이 뭔지 알아? 오늘 네가 판 것보다 차를 더 팔아야 한다는 거야! 안젤리나한테 좀 배워, 응?
+L2_1893	SID_W_CR_12_EM_FAILURE1_2	사장: 아이고, 내 동생이 널 추천했는데! 안젤리나는 돌아왔고, 넌 디트로이트에 가 있냐! 장사 한번 잘한다!
+L2_1894	SID_W_CR_12_EM_FAILURE2_0	사장: 아, 아깝다! 할당량 거의 채웠는데! 안젤리나한테 져서 안됐네.
+L2_1895	SID_W_CR_12_EM_FAILURE2_1	사장: 아슬아슬했어, 꼬마. 마지막 계약을 거의 따낼 뻔했는데. 그래도 역시 안젤리나가 최고야.
+L2_1896	SID_W_CR_12_EM_FAILURE2_2	사장: 아, 지이인짜 아슬아슬했는데, 보너스는 안젤리나 거야.
+L2_1897	SID_W_CR_12_EM_SUCCESS_0	사장: 이야, 살맛 나네, 바로 이런 거지! 내 동생이 네 운전 솜씨가 끝내준다더니. 오늘 장사 좋았어. 계속 그렇게만 해.
+L2_1898	SID_W_CR_13_B1_CRASH_0	마이클: 워, 조심해!
+L2_1899	SID_W_CR_13_B1_CRASH_1	마이클: 운전 솜씨 끝내주는데!
+L2_1900	SID_W_CR_13_B1_CRASH_2	마이클: 워! 하, 하, 하!
+L2_1901	SID_W_CR_13_B1_CRASH_3	마이클: 오우! 배짱 있네, 꼬마!
+L2_1902	SID_W_CR_13_B1_CRASH_4	마이클: 하, 하, 하! 엄청난 충돌이야!
+L2_1903	SID_W_CR_13_B1_CRASH_5	마이클: 끝내준다! 꼭 필요할 때 카메라가 어디 간 거야?
+L2_1904	SID_W_CR_13_B1_CRASH_6	마이클: 더! 더! 더!
+L2_1905	SID_W_CR_13_B1_CRASH_7	마이클: 아주 좋아!
+L2_1906	SID_W_CR_13_B1_CRASH_8	마이클: 그래! 훌륭해!
+L2_1907	SID_W_CR_13_B1_CUSTOM_0	마이클: 좋아, 밟아. 속도의 악마가 우릴 덮칠 때까지 이 예쁜이를 몰아붙여!
+L2_1908	SID_W_CR_13_B1_CUSTOM_1	마이클: 좋아. 계속 이대로.
+L2_1909	SID_W_CR_13_B1_CUSTOM_2	마이클: 하는 김에 피자나 사러 갈까, 응?
+L2_1910	SID_W_CR_13_B1_CUSTOM_3	마이클: 이런, 자네의 친애하는 동료 안젤리나 아닌가. 뒤 좀 따라가 봐.
+L2_1911	SID_W_CR_13_B1_CUSTOM_4	마이클: 자, 최대한 빨리 차를 제대로 박살 내!
+L2_1912	SID_W_CR_13_B1_CUSTOM_5	마이클: 경찰이랑 경주해 보자. 이 녀석이 경찰의 조그만 장난감보다 빠르다는 걸 보여 줘.
+L2_1913	SID_W_CR_13_B1_CUSTOM_6	마이클: 가서 아무거나 들이받아. 아주 세게. 날 위해 박아 줘!
+L2_1914	SID_W_CR_13_B1_CUSTOM_7	마이클: 유리 좀 깨 보자. 가게 진열창 몇 개 들이받아 줘, 응?
+L2_1915	SID_W_CR_13_B1_CUSTOM_8	마이클: 땅을 박차고 날아서 점프 몇 번 해 봐, 꼬마.
+L2_1916	SID_W_CR_13_B1_CUSTOM_9	마이클: 이런, 자네의 친애하는 친구 안젤리나 아닌가. 뒤 좀 따라가 봐.
+L2_1917	SID_W_CR_13_B1_CUSTOM_10	마이클: 이봐! 저 차를 쫓아. 추격전으로 만들자고!
+L2_1918	SID_W_CR_13_B1_CUSTOM_11	마이클: 이거 얼마나 빨리 달리게 할 수 있어?
+L2_1919	SID_W_CR_13_B1_CUSTOM_12	마이클: 얼마나 빨리 멈출 수 있지? 바로 여기서 세워!
+L2_1920	SID_W_CR_13_B1_CUSTOM_13	마이클: 이제 최대한 빨리 달려!
+L2_1921	SID_W_CR_13_B1_CUSTOM_14	마이클: 쓰레기통을 몇 개나 칠 수 있는지 보자!
+L2_1922	SID_W_CR_13_B1_CUSTOM_15	마이클: 보행자 몇 명이나 몸을 날려 피하게 만들 수 있어?
+L2_1923	SID_W_CR_13_B1_CUSTOM_16	마이클: 이 녀석 코너링이 어떤지 보자!
+L2_1924	SID_W_CR_13_B1_CUSTOM_17	마이클: 차를 들이받을 시간이야! 좀 찌그러뜨려 보자고!
+L2_1925	SID_W_CR_13_B1_CUSTOM_18	마이클: 다른 차들을 들이받아! 박아! 박아! 박아!
+L2_1926	SID_W_CR_13_B1_CUSTOM_19	마이클: 인도에 집중하자. 인도로만 달려!
+L2_1927	SID_W_CR_13_B1_CUSTOM_20	마이클: 차들 사이를 요리조리 빠져나가. 핸들링을 시험해 보자!
+L2_1928	SID_W_CR_13_B1_ENTER_0	마이클: 좋아, 이 차가 뭘 할 수 있는지 보여 줘!
+L2_1929	SID_W_CR_13_B1_EXIT_0	마이클: 잘했어, 꼬마! 치즈 한 접시 먹으면서 진지하게 생각해 볼게. 태워 줘서 고마워.
+L2_1930	SID_W_CR_13_B1_FAILURE1_0	마이클: 됐어 됐어, 그만해. 볼 만큼 봤어. 나쁘진 않은데, 어, 자네 회사는 이 일을 감당할 만하지 않은 것 같아.
+L2_1931	SID_W_CR_13_B1_FAILURE1_1	마이클: 그냥 여기서 그만두는 게 낫겠어. 기어 넣는 게 너무 느려. 오늘은 여기까지.
+L2_1932	SID_W_CR_13_B1_FAILURE1_2	마이클: 시간 다 됐어, 차 세워. 난 치즈나 먹으러 갈래. 다음엔 좀 더 감명 깊게 해 봐.
+L2_1933	SID_W_CR_13_B1_FAILURE2_0	마이클: 됐어, 오늘은 이만하면 충분히 본 것 같아. 나쁘진 않은데, 어, 더 짧은 시간에 더 많은 액션이 필요해, 알겠지?
+L2_1934	SID_W_CR_13_B1_FAILURE2_1	마이클: 여기서 끝내지. 괜찮았지만 더 필요해. 다음엔 시간 좀 신경 써.
+L2_1935	SID_W_CR_13_B1_FAILURE2_2	마이클: 좋아, 이제 세워. 난 치즈가 먹고 싶고, 자넨 이 녀석의 실력을 다 보여 주지도 않아. 또 보자고.
+L2_1936	SID_W_CR_13_B1_JUMP_0	마이클: 멋져!
+L2_1937	SID_W_CR_13_B1_JUMP_1	마이클: 아름다워!
+L2_1938	SID_W_CR_13_B1_JUMP_2	마이클: 그래!
+L2_1939	SID_W_CR_13_B1_SPEED_0	마이클: 바로 그 기세야!
+L2_1940	SID_W_CR_13_B1_SPEED_1	마이클: 빠르고 미꾸라지 같기까지 하군, 꼬마!
+L2_1941	SID_W_CR_13_B1_SPEED_2	마이클: 그대로 안정적으로.
+L2_1942	SID_W_CR_13_B1_SPEED_3	마이클: 좋아, 좋아!
+L2_1943	SID_W_CR_13_B1_SPEED_4	마이클: 좋아, 좋아!
+L2_1944	SID_W_CR_13_B1_SPEED_5	마이클: 그래!
+L2_1945	SID_W_CR_13_CO_BEINGHIT_0	안젤리나: 용기 있으면 해 보시지!
+L2_1946	SID_W_CR_13_CO_BEINGHIT_1	안젤리나: 네 손님 좀 챙겨!
+L2_1947	SID_W_CR_13_CO_BEINGHIT_2	안젤리나: 이건 네 업무가 아니잖아!
+L2_1948	SID_W_CR_13_CO_BEINGHIT_3	안젤리나: 네 손해만 커질걸!
+L2_1949	SID_W_CR_13_CO_BEINGHIT_4	안젤리나: 워… 야!
+L2_1950	SID_W_CR_13_CO_BEINGHIT_5	안젤리나: 또 그러기만 해 봐!
+L2_1951	SID_W_CR_13_CO_HIT_0	안젤리나: 이제 스턴트 드라이버라도 된 것 같아?
+L2_1952	SID_W_CR_13_CO_HIT_1	안젤리나: 마이클한테 내 안부 전해!
+L2_1953	SID_W_CR_13_CO_HIT_2	안젤리나: 잡을 수 있으면 잡아 봐!
+L2_1954	SID_W_CR_13_CO_HIT_3	안젤리나: 안녀어엉, 마이클!
+L2_1955	SID_W_CR_13_CO_HIT_4	안젤리나: 봤죠! 이 정도면 영화에 한 자리 주나요?
+L2_1956	SID_W_CR_13_CO_HIT_5	안젤리나: 쾅! 하, 하... 효과음 맘에 들어?
+L2_1957	SID_W_CR_13_CO_INSTRUCTIONS_0	안젤리나: 네 하루를 화끈하게 만들어 줄게, 꼬마야.
+L2_1958	SID_W_CR_13_CO_SUCCESS_0	안젤리나: 그래, 뭐, 제작자 하나 기쁘게 했다고 벌써 스타가 됐다고 생각하진 마.
+L2_1959	SID_W_CR_14_B11_CRASH_0	영화배우: 쾅이야, 베이비!
+L2_1960	SID_W_CR_14_B11_CRASH_1	영화배우: 워! 광택 조심해!
+L2_1961	SID_W_CR_14_B11_CRASH_2	영화배우: 조심해, 차차차!
+L2_1962	SID_W_CR_14_B11_CRASH_3	영화배우: 워! 내 머리!
+L2_1963	SID_W_CR_14_B11_CRASH_4	영화배우: 워! 내 손톱!
+L2_1964	SID_W_CR_14_B11_CRASH_5	영화배우: 야! 화장!
+L2_1965	SID_W_CR_14_B11_CUSTOM_0	영화배우: 진짜 빨리 가자! 경찰은 우릴 못 건드려. 난 스타잖아, 잊었어?
+L2_1966	SID_W_CR_14_B11_CUSTOM_1	영화배우: 워! 경찰이야! 너 이제 큰일 났다. 여기서 튀는 게 좋겠어!
+L2_1967	SID_W_CR_14_B11_ENTER_0	영화배우: 이봐 자기, 난 블록버스터 영화배우고 존중을 요구해. 그럴 자격이 있으니까. 그러니 시키는 대로 해, 안 그럼 토르텔리니 씨를 부를 거야.
+L2_1968	SID_W_CR_14_B11_EXIT_0	영화배우: 평생 못 잊을 드라이브였어. 있잖아, 내가 이렇게 대단한 영화배우만 아니었어도 우린 친구가 됐을 거야. 꿈은 꿔 봐.
+L2_1969	SID_W_CR_14_B11_EXIT_1	영화배우: 다이아몬드급이야, 베이비! 운전 끝내줬어! 햄프턴 집에 한 대, 말리부 집에 한 대, 스페인 집에 한 대 살게! 그라시아스.
+L2_1970	SID_W_CR_14_B11_FAILURE1_0	영화배우: 빨리 가라고 했잖아? 쓸 만한 사람 구하기 참 힘들어! 됐어, 내릴래.
+L2_1971	SID_W_CR_14_B11_FAILURE1_1	영화배우: 이건 너무 시시해. 당장 세워, 질렸어.
+L2_1972	SID_W_CR_14_B11_FAILURE1_2	영화배우: 평범한 사람들은 정말 따분해. 차 세워. 내 트레일러로 돌아갈래.
+L2_1973	SID_W_CR_14_B11_FAILURE2_0	영화배우: 이런. 너 딱 걸렸네. 창피해서 어쩌니.
+L2_1974	SID_W_CR_14_B11_FAILURE2_1	영화배우: 어이쿠. 경찰한테 잡혔어. 너한텐 안 좋은 기사가 나겠는걸.
+L2_1975	SID_W_CR_14_B11_FAILURE2_2	영화배우: 아, 저런. 잡혔네. 넌 이제 감옥행이야. 난 납치 피해자로서 신문사에 내 사연을 팔 거고.
+L2_1976	SID_W_CR_14_B11_FAILURE3_0	영화배우: 너무 오래 나와 있었어. 지루해. 여기 세워.
+L2_1977	SID_W_CR_14_B11_FAILURE3_1	영화배우: 너무 느려. 차 세워, 안 그럼 살려 달라고 소리칠 거야.
+L2_1978	SID_W_CR_14_B11_FAILURE3_2	영화배우: 네가 너무 느려서 내 아름다운 치아가 다 아파. 세워, 안 그럼 네 회사를 사서 널 해고할 거야.
+L2_1979	SID_W_CR_14_B11_JUMP_0	영화배우: 끝내준다!
+L2_1980	SID_W_CR_14_B11_JUMP_1	영화배우: 이 녀석 죽이는데!
+L2_1981	SID_W_CR_14_B11_JUMP_2	영화배우: 오 마이!
+L2_1982	SID_W_CR_14_B11_SPEED_0	영화배우: 예, 베이비!
+L2_1983	SID_W_CR_14_B11_SPEED_1	영화배우: 장관이야!
+L2_1984	SID_W_CR_14_B11_SPEED_2	영화배우: 짜릿해!
+L2_1985	SID_W_CR_14_B11_SPEED_3	영화배우: 대박이야, 베이비!
+L2_1986	SID_W_CR_14_B11_SPEED_4	영화배우: 야, 이거 재밌으려고 하네!
+L2_1987	SID_W_CR_14_B11_SPEED_5	영화배우: 이제야 좀 그럴듯하네!
+L2_1988	SID_W_CR_14_EM_SUCCESS_0	사장: 좋았어! 네 운전 덕분에 그 영화배우가 차를 왕창 주문했어! 햄프턴 집에 한 대, 말리부 집에 한 대, 스페인 집에 한 대… 기타 등등. 어쨌든 난 부자가 됐고, 헤헤, 넌 퇴근해! 고마워.
+L2_1989	SID_W_CR_14_PO_CUSTOM_0	경찰: 경찰이다! 차 세워, 안 그러면 너랑 그 영화배우를 들이받을 수밖에 없다!
+L2_1990	SID_W_CR_15_B3_CUSTOM_0	피키 씨: 내 차 조심히 다뤄. 오랫동안 함께한 녀석이야. 박살 냈다간 플러피가 대가를 치르게 할 거다.
+L2_1991	SID_W_CR_15_B3_CUSTOM_1	피키 씨: 좋아. 훌륭해. 아주 만족스럽군. 플러피도 그렇고. 사실 우리 둘 다 너무 만족해서, 둘 중 누구도 자네 다리를 물지 않겠네.
+L2_1992	SID_W_CR_15_EM_CUSTOM_0	사장: 저 양반 농담 아니야, 알겠어? 그러니까 이번 건은 제발 망치지 마.
+L2_1993	SID_W_CR_15_EM_FAILURE1_0	사장: 세상에! 피키 씨 차를 박살 냈어! 아, 우린 이제 큰일 났다.
+L2_1994	SID_W_CR_15_EM_FAILURE1_1	사장: 무슨 짓을 한 거야? 차가 흔적도 안 남았잖아! 피키 씨가 우리 목을 가져갈 거야!
+L2_1995	SID_W_CR_15_EM_FAILURE1_2	사장: 그 계약은 날아갔군! 네가 차를 산산조각 냈다고 피키 씨한테 어떻게 설명하냐?
+L2_1996	SID_W_CR_15_EM_FAILURE2_0	사장: 피키 씨가 노발대발하며 나갔어! 자기 푸들을 데려오겠대! 우린 끝장이야.
+L2_1997	SID_W_CR_15_EM_FAILURE2_1	사장: 어디 있는 거야? 피키 씨는 벌써 갔어. 마이클한테 내 가게를 사서 우릴 다 자르라고 할 거야! 아니면 더 끔찍하게, 푸들을 데려오겠지!
+L2_1998	SID_W_CR_15_EM_FAILURE2_2	사장: 아, 큰일 났다! 넌 늦었고, 피키 씨는 푸들을 데리러 갔어! 그게 무슨 뜻인지 다들 알지.
+L2_1999	SID_W_CR_16_CO_BEATING_0	안젤리나: 착지 성공! 나중에 봐!
+L2_2000	SID_W_CR_16_CO_BEATING_1	안젤리나: 선 넘어간다! 이야, 나 좀 하는데!
+L2_2001	SID_W_CR_16_CO_BEINGBEAT_0	안젤리나: 바로 뒤에 있다, 꼬마야!
+L2_2002	SID_W_CR_16_CO_BEINGHIT_0	안젤리나: 야! 뭐 하는 거야?
+L2_2003	SID_W_CR_16_CO_BEINGHIT_1	안젤리나: 컷! 너 날 치고 있잖아!
+L2_2004	SID_W_CR_16_CO_BEINGHIT_2	안젤리나: 그거 다 찍혔어!
+L2_2005	SID_W_CR_16_CO_BEINGHIT_3	안젤리나: 아야!
+L2_2006	SID_W_CR_16_CO_BEINGHIT_4	안젤리나: 그만 좀 해!
+L2_2007	SID_W_CR_16_CO_BEINGHIT_5	안젤리나: 꺄아!
+L2_2008	SID_W_CR_16_CO_HIT_0	안젤리나: 히히히…
+L2_2009	SID_W_CR_16_CO_HIT_1	안젤리나: 네 차 부수는 거 재밌네.
+L2_2010	SID_W_CR_16_CO_HIT_2	안젤리나: 야, 영화일 뿐이잖아!
+L2_2011	SID_W_CR_16_CO_HIT_3	안젤리나: 비켜!
+L2_2012	SID_W_CR_16_CO_HIT_4	안젤리나: 퍽! 쾅! 펑!
+L2_2013	SID_W_CR_16_CO_HIT_5	안젤리나: 이거나 받아!
+L2_2014	SID_W_CR_16_CO_SUCCESS_1	안젤리나: 저 남자, 나한테 계속 저런 식으로 말하면 스턴트 운전으로 깔아뭉개 버릴 거야.
+L2_2015	SID_W_CR_16_EM_FAILURE1_0	사장: 컷, 컷, 컷! 이걸론 안 돼! 옥상에서부터 다시 가자!
+L2_2016	SID_W_CR_16_EM_FAILURE1_1	사장: 컷! 자, 여러분, 5분 휴식. 이거 다시 찍어야겠어!
+L2_2017	SID_W_CR_16_EM_FAILURE1_2	사장: 카메라 멈춰! 이걸론 안 돼! 다들 쉬어, 나중에 이어서 하자!
+L2_2018	SID_W_CR_16_EM_FAILURE2_0	사장: 좋아, 그만 돌려! 시도는 좋았어, 꼬마, 하지만 안젤리나가 너무 잘해! 처음부터 다시, 좀 따라가 봐, 응?
+L2_2019	SID_W_CR_16_EM_FAILURE2_1	사장: 컷, 그리고 대기! 꼬마! 결승선까지 안젤리나를 이겨야지! 그걸 몰라?
+L2_2020	SID_W_CR_16_EM_FAILURE2_2	사장: 아, 망했어, 망했어! 야 꼬마, 안젤리나를 이기라고 했잖아! 다들 다시 가자!
+L2_2021	SID_W_CR_16_EM_INSTRUCTIONS_0	사장: 모두 제자리. 하늘에서 본 워싱턴을 보여 줘!
+L2_2022	SID_W_CR_16_EM_SUCCESS_0	사장: 그리이고 운전자는 철창 안, 촬영 끝! 이야, 화끈한 추격전이었어! 머리카락이 날아갈 뻔했네. 이봐, 안젤리나: 다음엔 더 잘할 수 있지?
+L2_2023	SID_W_CR_16_EM_SUCCESS_1	사장: 컷! 아름다워! 촬영 끝! 이야, 화끈한 추격전이었어! 머리카락이 날아갈 뻔했어! 이봐, 안젤리나: 다음엔 더 잘할 수 있지?
+L2_2024	SID_W_CR_17_CO_BEATING_0	안젤리나: 또 하나 나가떨어졌네.
+L2_2025	SID_W_CR_17_CO_BEATING_1	안젤리나: 또 하나 해치웠어!
+L2_2026	SID_W_CR_17_CO_BEATING_2	안젤리나: 아직 안 끝났지, 꼬마야?
+L2_2027	SID_W_CR_17_CO_BEINGBEAT_0	안젤리나: 까불지 마.
+L2_2028	SID_W_CR_17_CO_BEINGBEAT_1	안젤리나: 바로 뒤에 있어!
+L2_2029	SID_W_CR_17_CO_BEINGBEAT_2	안젤리나: 아직 이긴 거 아니야.
+L2_2030	SID_W_CR_17_CO_BEINGHIT_0	안젤리나: 반칙이야! 컷!
+L2_2031	SID_W_CR_17_CO_BEINGHIT_1	안젤리나: 야! 그건 대본에 없잖아!
+L2_2032	SID_W_CR_17_CO_BEINGHIT_2	안젤리나: 저리 가, 꼬마야!
+L2_2033	SID_W_CR_17_CO_BEINGHIT_3	안젤리나: 그건 반칙이지!
+L2_2034	SID_W_CR_17_CO_BEINGHIT_4	안젤리나: 끼어들지 마!
+L2_2035	SID_W_CR_17_CO_BEINGHIT_5	안젤리나: 다 봤어!
+L2_2036	SID_W_CR_17_CO_FAILURE_0	안젤리나: 이번엔 내가 아주 박살 냈지?
+L2_2037	SID_W_CR_17_CO_FAILURE_1	안젤리나: 뭐, 난 프로니까.
+L2_2038	SID_W_CR_17_CO_FAILURE_2	안젤리나: 저분 말 잘 들어. 뭘 좀 아는 분이야.
+L2_2039	SID_W_CR_17_CO_HIT_0	안젤리나: 음하하!
+L2_2040	SID_W_CR_17_CO_HIT_1	안젤리나: 여기 정말 재밌는걸.
+L2_2041	SID_W_CR_17_CO_HIT_2	안젤리나: 이거나 받아!
+L2_2042	SID_W_CR_17_CO_HIT_3	안젤리나: 이게 바로 오락이지.
+L2_2043	SID_W_CR_17_CO_HIT_4	안젤리나: 쾅, 명중입니다!
+L2_2044	SID_W_CR_17_CO_HIT_5	안젤리나: 스트라아이크!
+L2_2045	SID_W_CR_17_CO_INSTRUCTIONS_0	안젤리나: 너한테 하는 말이야, 꼬마야.
+L2_2046	SID_W_CR_17_CO_SUCCESS_0	안젤리나: 확실하진 않지만, 내 평생 저렇게 대단한 (삐-)는 처음 보는 것 같아. 그리고 이번만큼은 네 얘기가 아니야!
+L2_2047	SID_W_CR_17_CO_SUCCESS_1	안젤리나: 확실하진 않지만, 내 평생 저렇게 대단한 멍청이는 처음 보는 것 같아. 그리고 이번만큼은 네 얘기가 아니야!
+L2_2048	SID_W_CR_17_EM_FAILURE1_0	사장: 그게 최선이었어? 그렇다면 너랑 오래 일할 것 같진 않네.
+L2_2049	SID_W_CR_17_EM_FAILURE1_1	사장: 아, 좀! 그보단 잘할 수 있잖아!
+L2_2050	SID_W_CR_17_EM_FAILURE1_2	사장: 야, 여긴 속성 교육장이지 놀이터가 아니야! 안젤리나를 보고 배워!
+L2_2051	SID_W_CR_17_EM_FAILURE2_0	사장: 이보다 못한 운전도 봤지만, 친구, 다음엔 결승선을 '1등'으로 통과하는 걸 보고 싶어!
+L2_2052	SID_W_CR_17_EM_FAILURE2_1	사장: 운전 좋았어, 하지만 더 잘할 수 있어! 안젤리나랑 정면 승부해서 승리를 가져와!
+L2_2053	SID_W_CR_17_EM_FAILURE2_2	사장: 꽤 좋았지만 더 치열한 승부를 원해! 안젤리나를 이겨!
+L2_2054	SID_W_CR_17_EM_INSTRUCTIONS_0	사장: 모두 제자리. 멋진 쇼를 보여 줘, 안 그러면 내일 나오지 마!
+L2_2055	SID_W_CR_17_EM_SUCCESS_0	사장: 운전 정말 끝내줬어. 그런데 안젤리나는 어디 갔지? 난 못 봤는데, 넌 봤어? 잘했어, 근데 난 가 봐야 해. 치즈 먹을 시간이야.
+L2_2056	SID_W_CR_18_CO_BEINGHIT_0	안젤리나: 아우! 넌 이게 재밌겠지.
+L2_2057	SID_W_CR_18_CO_BEINGHIT_1	안젤리나: 아악! 이거 끝나면 가만 안 둬.
+L2_2058	SID_W_CR_18_CO_BEINGHIT_2	안젤리나: 으아! 두고 봐.
+L2_2059	SID_W_CR_18_CO_BEINGHIT_3	안젤리나: 그래, 그래, 그래.
+L2_2060	SID_W_CR_18_CO_BEINGHIT_4	안젤리나: 그건 기억해 두겠어!
+L2_2061	SID_W_CR_18_CO_BEINGHIT_5	안젤리나: 으아! 호들갑 떨지 마, 영화일 뿐이야!
+L2_2062	SID_W_CR_18_CO_FAILURE_0	안젤리나: 멍도 거의 안 들었거든.
+L2_2063	SID_W_CR_18_CO_FAILURE_1	안젤리나: 넌 약해. 다음엔 네 차를 박살 낼 거야. 그땐 카메라도 안 돌아갈걸.
+L2_2064	SID_W_CR_18_CO_FAILURE_2	안젤리나: 상대가 약하면 잘하기 쉽지.
+L2_2065	SID_W_CR_18_CO_HIT_0	안젤리나: 누군 못 할 줄 알아!
+L2_2066	SID_W_CR_18_CO_HIT_1	안젤리나: 나보다 네가 더 아플걸.
+L2_2067	SID_W_CR_18_CO_HIT_2	안젤리나: 아팠길 바라.
+L2_2068	SID_W_CR_18_CO_HIT_3	안젤리나: 복수다!
+L2_2069	SID_W_CR_18_CO_HIT_4	안젤리나: 쾅! 네가 졌어!
+L2_2070	SID_W_CR_18_CO_HIT_5	안젤리나: 나한테 까불면 이렇게 되는 거야!
+L2_2071	SID_W_CR_18_CO_SUCCESS_0	안젤리나: 아빠의 클래식 카 컬렉션을 걸고 맹세하는데, 저 (삐-)가 계속 날 이렇게 깔보면 저놈 필름을 갈기갈기 찢어 버릴 거야
+L2_2072	SID_W_CR_18_CO_SUCCESS_1	안젤리나: 아빠의 클래식 카 컬렉션을 걸고 맹세하는데, 저 재수 없는 놈이 계속 날 이렇게 깔보면 저놈 필름을 갈기갈기 찢어 버릴 거야!
+L2_2073	SID_W_CR_18_EM_FAILURE1_0	사장: 아니, 아니, 아니, 이건 너무 약해! 쟤 차는 나사 하나 빠진 게 다잖아. 더 잘해, 안 그러면 치즈로 속을 꽉 채워 버린다.
+L2_2074	SID_W_CR_18_EM_FAILURE1_1	사장: 컷, 컷, 너무 오래 걸려! 안젤리나 차에선 연기조차 안 나잖아. 여러분, 잔해를 보여 달라고! 그리고 하는 김에 치즈도 좀 줘!
+L2_2075	SID_W_CR_18_EM_FAILURE1_2	사장: 시간 다 됐어! 안젤리나가 네 주위를 뱅뱅 돌잖아. 네가 쟤를 박살 내야지, 반대가 아니라!
+L2_2076	SID_W_CR_18_EM_FAILURE2_0	사장: 자, 타임아웃! 아깝다, 거의 잡을 뻔했는데.
+L2_2077	SID_W_CR_18_EM_FAILURE2_1	사장: 잠깐, 여러분! 5분 쉬고 나중에 다시 찍자. 나쁘지 않았어, 꼬마, 근데 밟는 게 좀 약해.
+L2_2078	SID_W_CR_18_EM_FAILURE2_2	사장: 컷! 좋아! 그 레이스에선 지옥불 냄새가 날 것 같더군. 다음엔 쟤를 완전히 박살 내, 알았지?
+L2_2079	SID_W_CR_18_EM_INSTRUCTIONS_0	사장: 좋아, 가서 잡아! 너도 분명 즐거울 거야.
+L2_2080	SID_W_CR_18_EM_SUCCESS_0	사장: 훌륭한 박살이었어! 잘했어, 꼬마! 그리고 이봐, 안젤리나. 한번 곰곰이 생각해 보지 그래? 오늘 뭔가 배웠을지도 몰라.
+L2_2081	SID_W_CR_19_EM_FAILURE1_0	사장: 휴! 어디서 썩은 치즈 냄새 안 나? 이번 레이스 순위를 보면, 지금 안 잘리는 걸 다행으로 알아!
+L2_2082	SID_W_CR_19_EM_FAILURE1_1	사장: 우리 엄마가 해도 그보단 낫겠다. 자전거 타고도!
+L2_2083	SID_W_CR_19_EM_FAILURE1_2	사장: 다음에 더 잘하지 않으면 잘라 버릴 거야. 세상 모든 치즈를 걸고 맹세해.
+L2_2084	SID_W_CR_19_EM_FAILURE2_0	사장: 그리 나쁘진 않지만, 다음 판을 이겨야 안 잘려. 아마도.
+L2_2085	SID_W_CR_19_EM_FAILURE2_1	사장: 아주 구리진 않았지만, 난 네가 1등이길 바라, 알겠어?
+L2_2086	SID_W_CR_19_EM_FAILURE2_2	사장: 이만하길 다행이지. 나가서 다시 해 봐, 안 그러면 치즈로 배를 꽉 채워 버린다.
+L2_2087	SID_W_CR_19_EM_INSTRUCTIONS_0	사장: 좋아, 결승선까지 달려! 게으름 피우면 잘릴 수도 있어!
+L2_2088	SID_W_CR_19_EM_SUCCESS_0	사장: 좋았어! 바로 이거야! 1등! 나머지 녀석들은 다 자르고, 한둘쯤 남길까, 그리고 네가 그 사랑스러운 겸손함을 잃지 않게 월급은 깎아 주지.
+L2_2089	SID_W_CR_20_B12_CRASH_0	해커: 야! 프레임 레이트 조심해!
+L2_2090	SID_W_CR_20_B12_CRASH_1	해커: 아우!
+L2_2091	SID_W_CR_20_B12_CRASH_2	해커: 아야!
+L2_2092	SID_W_CR_20_B12_CRASH_3	해커: 워! 충돌 처리 루틴 좋은데!
+L2_2093	SID_W_CR_20_B12_CRASH_4	해커: 야! 램 조심해!
+L2_2094	SID_W_CR_20_B12_CRASH_5	해커: 아우! 거의 진짜 같았어!
+L2_2095	SID_W_CR_20_B12_ENTER_0	해커: 난 정부 컴퓨터 시스템을 해킹한 게 아니라 게임을 하고 있었어! 진짜 해커들이나 쫓지 그래?
+L2_2096	SID_W_CR_20_B12_EXIT_0	해커: 알았어 알았어, 내가 유죄야. 근데 원하면 무선 네트워크 설치는 도와줄 수 있어!
+L2_2097	SID_W_CR_20_B12_JUMP_0	해커: 중력 핵 좋은데!
+L2_2098	SID_W_CR_20_B12_JUMP_1	해커: 아아악!
+L2_2099	SID_W_CR_20_B12_JUMP_2	해커: 우오오!
+L2_2100	SID_W_CR_20_B12_SPEED_0	해커: 야, 속도 좀 줄여, 응?
+L2_2101	SID_W_CR_20_B12_SPEED_1	해커: 렉은 안 걸리네.
+L2_2102	SID_W_CR_20_B12_SPEED_2	해커: 속이 울렁거려.
+L2_2103	SID_W_CR_20_B12_SPEED_3	해커: 천천히 가, 난 안 급해.
+L2_2104	SID_W_CR_20_B12_SPEED_4	해커: 난 빠른 건 프로세서만 좋아해!
+L2_2105	SID_W_CR_20_B12_SPEED_5	해커: 네 제어 루틴, 이 속도에 맞게 튜닝된 거야?
+L2_2106	SID_W_CR_20_B13_CRASH_0	임원: 아우! 자백할게요! 자백할게!
+L2_2107	SID_W_CR_20_B13_CRASH_1	임원: 아야! 그래, 내가 했어, 때리지 마!
+L2_2108	SID_W_CR_20_B13_CRASH_2	임원: 나였어! 나였다고! 내보내 줘!
+L2_2109	SID_W_CR_20_B13_CRASH_3	임원: 아! 그래, 내가 했어! 치지 마!
+L2_2110	SID_W_CR_20_B13_CRASH_4	임원: 아악! 다신 안 그럴게, 약속해!
+L2_2111	SID_W_CR_20_B13_CRASH_5	임원: 아아아!
+L2_2112	SID_W_CR_20_B13_ENTER_0	임원: 이건 말도 안 되는 처사요. 변호사와 얘기하기 전엔 아무 말도 안 하겠소.
+L2_2113	SID_W_CR_20_B13_EXIT_0	임원: 차 안에서 한 말은 전부 비공식이고 전해 들은 얘기요! 그리고 새 바지 좀 주시오!
+L2_2114	SID_W_CR_20_B13_JUMP_0	임원: 아, 내려 줘!
+L2_2115	SID_W_CR_20_B13_JUMP_1	임원: 아, 방금 속옷에 실례했어!
+L2_2116	SID_W_CR_20_B13_JUMP_2	임원: 아아악!
+L2_2117	SID_W_CR_20_B13_SPEED_0	임원: 알았으니 속도 좀 줄여, 응?
+L2_2118	SID_W_CR_20_B13_SPEED_1	임원: 아우우!
+L2_2119	SID_W_CR_20_B13_SPEED_2	임원: 이렇게까지 빨리 달려야 합니까?
+L2_2120	SID_W_CR_20_B13_SPEED_3	임원: 경관님, 좀 천천히 갑시다.
+L2_2121	SID_W_CR_20_B13_SPEED_4	임원: 너무 빠른 것 같은데.
+L2_2122	SID_W_CR_20_B13_SPEED_5	임원: 속도를 줄이는 게 좋겠소.
+L2_2123	SID_W_CR_20_B14_CRASH_0	회계사: 아우! 당신 미쳤어, 시포위츠!
+L2_2124	SID_W_CR_20_B14_CRASH_1	회계사: 나한테 거칠게 나오기야, 해리?
+L2_2125	SID_W_CR_20_B14_CRASH_2	회계사: 아야! 진정해, 프라이데이, 응?
+L2_2126	SID_W_CR_20_B14_CRASH_3	회계사: 아! 살살해, 브리스코!
+L2_2127	SID_W_CR_20_B14_CRASH_4	회계사: 아이! 내 안경!
+L2_2128	SID_W_CR_20_B14_CRASH_5	회계사: 폴리! 아팠잖아!
+L2_2129	SID_W_CR_20_B14_ENTER_0	회계사: 내가 빠져나갈 수만 있다면 우리 상사를 불겠어. 어차피 돼지 같은 놈이야! 게다가 남의 바지를 망쳐 놔!
+L2_2130	SID_W_CR_20_B14_EXIT_0	회계사: 우리 상사는 끝장이야. 그 인간 때문에 감옥 갈 순 없어.
+L2_2131	SID_W_CR_20_B14_JUMP_0	회계사: 좋아, 불릿, 땅에 붙어!
+L2_2132	SID_W_CR_20_B14_JUMP_1	회계사: 이봐, 매그넘, 당신 차가 날고 있어.
+L2_2133	SID_W_CR_20_B14_JUMP_2	회계사: 이봐, 샤프트, 잘난 척 마!
+L2_2134	SID_W_CR_20_B14_SPEED_0	회계사: 이봐, 코작, 어디 불났어?
+L2_2135	SID_W_CR_20_B14_SPEED_1	회계사: 좋아, 크로켓, 속도 줄여.
+L2_2136	SID_W_CR_20_B14_SPEED_2	회계사: 너무 빨라, 텁스!
+L2_2137	SID_W_CR_20_B14_SPEED_3	회계사: 천천히 가, 핸슨!
+L2_2138	SID_W_CR_20_B14_SPEED_4	회계사: 좋아, 브리지스, 속도 좀 줄여 줘.
+L2_2139	SID_W_CR_20_B14_SPEED_5	회계사: 워커! 너무 빨리 몰잖아!
+L2_2140	SID_W_CR_20_B15_CRASH_0	범인4: 아! 조심해!
+L2_2141	SID_W_CR_20_B15_CRASH_1	범인4: 아우! 내 양파 조심해!
+L2_2142	SID_W_CR_20_B15_CRASH_2	범인4: 아! 아프잖아!
+L2_2143	SID_W_CR_20_B15_CRASH_3	범인4: 뭐 하는 거요?
+L2_2144	SID_W_CR_20_B15_CRASH_4	범인4: 으아!
+L2_2145	SID_W_CR_20_B15_CRASH_5	범인4: 내 양파 다 으깨지잖아!
+L2_2146	SID_W_CR_20_B15_ENTER_0	범인4: 쿠아? 난 중요한 서류가 아니라 어머니의 양파 수프 레시피를 나르고 있었다고! 제발 보내 줘요!
+L2_2147	SID_W_CR_20_B15_EXIT_0	범인4: 말도 안 돼. 당장 안 풀어 주면 양파 입김을 불어 버릴 거요!
+L2_2148	SID_W_CR_20_B15_JUMP_0	범인4: 으아아!
+L2_2149	SID_W_CR_20_B15_JUMP_1	범인4: 우우우!
+L2_2150	SID_W_CR_20_B15_JUMP_2	범인4: 이이익!
+L2_2151	SID_W_CR_20_B15_JUMP_3	범인4: 아아!
+L2_2152	SID_W_CR_20_B15_JUMP_4	범인4: 땅에 붙어! 땅에!
+L2_2153	SID_W_CR_20_B15_JUMP_5	범인4: 이봐, 내 양파 조심해요!
+L2_2154	SID_W_CR_20_B15_SPEED_0	범인4: 당신네 미국인들은 운전을 미친 듯이 해!
+L2_2155	SID_W_CR_20_B15_SPEED_1	범인4: 천천히 가, 미국 양반!
+L2_2156	SID_W_CR_20_B15_SPEED_2	범인4: 너무 빨라!
+L2_2157	SID_W_CR_20_B15_SPEED_3	범인4: 트로 비트! 트로 비트!
+L2_2158	SID_W_CR_20_B15_SPEED_4	범인4: 여긴 아우토반이 아니라고!
+L2_2159	SID_W_CR_20_B15_SPEED_5	범인4: 당장 가속 페달에서 발 떼요!
+L2_2160	SID_W_CR_20_B16_CRASH_0	교수: 내 숟가락 조심해, 이 악당아!
+L2_2161	SID_W_CR_20_B16_CRASH_1	교수: 조심해! 내 숟가락 부러질라!
+L2_2162	SID_W_CR_20_B16_CRASH_2	교수: 내 숟가락을 두 동강 낼 셈이냐?
+L2_2163	SID_W_CR_20_B16_CRASH_3	교수: 워! 레이저와 연기다!
+L2_2164	SID_W_CR_20_B16_CRASH_4	교수: 아! 파멸이 닥쳐온다!
+L2_2165	SID_W_CR_20_B16_CRASH_5	교수: 아! 달에 충돌하는 것 같군!
+L2_2166	SID_W_CR_20_B16_ENTER_0	교수: 하! 드디어 날 잡았군! 하지만 내 세계 정복 계획은 이제 시작이다! 이 나무 숟가락으로 은하계를 지배하리라!
+L2_2167	SID_W_CR_20_B16_EXIT_0	교수: 정복할 곳이 하나 더 늘었군! 가자, 충직한 숟가락아, 오늘이 가기 전에 이 경찰서를 지배하자.
+L2_2168	SID_W_CR_20_B16_JUMP_0	교수: 아하! 그 낡은 자동차 점프 수법이냐?
+L2_2169	SID_W_CR_20_B16_JUMP_1	교수: 점프해 봤자 소용없다!
+L2_2170	SID_W_CR_20_B16_JUMP_2	교수: 내 숟가락은 나무라고! 나무, 젠장, 나무!
+L2_2171	SID_W_CR_20_B16_SPEED_0	교수: 아하! 추월 차선으로 달리시겠다?
+L2_2172	SID_W_CR_20_B16_SPEED_1	교수: 세계 정복은 따돌릴 수 없다!
+L2_2173	SID_W_CR_20_B16_SPEED_2	교수: 내 우주선이 너보다 빠르다!
+L2_2174	SID_W_CR_20_B16_SPEED_3	교수: 이게 광속인가?
+L2_2175	SID_W_CR_20_B16_SPEED_4	교수: 아! 음속 장벽을 돌파했어!
+L2_2176	SID_W_CR_20_B16_SPEED_5	교수: 너희 지도자에게 날 데려가라.
+L2_2177	SID_W_CR_20_EM_FAILURE1_0	반장: 근무 끝났는데 영 효율적이지 못했어. 자네 임무는 다른 사람을 보내 마무리해야겠군.
+L2_2178	SID_W_CR_20_EM_FAILURE1_1	반장: 젠장, 경관, 어디 있나? 근무는 끝났는데 범인들을 다 철창에 넣지 못했잖아!
+L2_2179	SID_W_CR_20_EM_FAILURE1_2	오늘은 여기까지네, 경관. 훨씬 잘할 수 있었을 텐데. 이제 자네가 못 끝낸 임무를 마치게 지원 병력을 보내야겠어.
+L2_2180	SID_W_CR_20_EM_FAILURE2_0	반장: 경관! 근무 종료네. 잘했지만, 자네 같은 자질을 가진 사람에겐 더 기대하고 있어. 더 분발하게!
+L2_2181	SID_W_CR_20_EM_FAILURE2_1	반장: 반장이다. 시간은 다 됐지만 꽤 잘했네. 그래도 다음엔 한 발 더 힘써 주길 바라네.
+L2_2182	SID_W_CR_20_EM_FAILURE2_2	반장: 근무 끝이네, 경관. 나쁘지 않은 하루였지만 앞으로 더 좋은 성과를 기대하겠네.
+L2_2183	SID_W_CR_20_EM_INSTRUCTIONS_0	반장: 오늘의 첫 임무는 정부 컴퓨터 시스템에 침입하려 한 해커를 체포하는 거다.
+L2_2184	SID_W_CR_20_EM_INSTRUCTIONS_1	반장: 한 기업 임원이 기밀 설계도를 촬영하려다 걸렸다... 하지만 우릴 속일 만큼 똑똑하진 못했지.
+L2_2185	SID_W_CR_20_EM_INSTRUCTIONS_2	반장: 처음부터 사기에 가담한 그 임원의 비서를 찾아냈다. 증언하게 데려오는 게 좋겠어.
+L2_2186	SID_W_CR_20_EM_INSTRUCTIONS_3	반장: 중요한 서류를 갖고 달아나려고 공항으로 가던 도둑을 잡았다. 이리 데려오게.
+L2_2187	SID_W_CR_20_EM_INSTRUCTIONS_4	반장: 오늘의 마지막은 세계를 정복하겠다고 협박한 미치광이 과학자다. 가서 잡아 오면 오늘 일은 끝이야.
+L2_2188	SID_W_CR_20_EM_SUCCESS_0	반장: 훌륭했네, 경관. 오늘 한 일을 자랑스러워해도 좋아. 나도 그러니까.
+L2_2189	SID_W_CR_21_B1_CUSTOM_0	마이클: 날 내버려 둬, 스테파노! 너 미쳤어!
+L2_2190	SID_W_CR_21_B1_CUSTOM_1	마이클: 그만해, 스테파노!
+L2_2191	SID_W_CR_21_B1_CUSTOM_2	마이클: 날 죽일 셈이야?
+L2_2192	SID_W_CR_21_B1_CUSTOM_3	마이클: 너 돌았구나, 동생아!
+L2_2193	SID_W_CR_21_B1_CUSTOM_4	마이클: 안 돼애!
+L2_2194	SID_W_CR_21_B1_CUSTOM_5	마이클: 으아악!
+L2_2195	SID_W_CR_21_B1_CUSTOM_6	마이클: 날 내버려 둬, 스테파노!
+L2_2196	SID_W_CR_21_B6_BEINGHIT_0	스테파노: 넌 빠져!
+L2_2197	SID_W_CR_21_B6_BEINGHIT_1	스테파노: 가까이 오지 마!
+L2_2198	SID_W_CR_21_B6_BEINGHIT_2	스테파노: 야! 이건 나랑 형 사이의 일이야!
+L2_2199	SID_W_CR_21_B6_BEINGHIT_3	스테파노: 날 내버려 둬, 경관!
+L2_2200	SID_W_CR_21_B6_BEINGHIT_4	스테파노: 꺼져, 짭새!
+L2_2201	SID_W_CR_21_B6_BEINGHIT_5	스테파노: 저리 가!
+L2_2202	SID_W_CR_21_B6_CUSTOM_0	스테파노: 이봐 마이클, 스턴트맨이 된 기분이 어때? 하하하!
+L2_2203	SID_W_CR_21_B6_CUSTOM_1	스테파노: 왜 그런 거야? 네가 다 망쳐 버렸어!
+L2_2204	SID_W_CR_21_B6_HIT_0	스테파노: 이거나 받아, 마이클!
+L2_2205	SID_W_CR_21_B6_HIT_1	스테파노: 배신자!
+L2_2206	SID_W_CR_21_B6_HIT_2	스테파노: 넌 끝장이야, 마이클!
+L2_2207	SID_W_CR_21_B6_HIT_3	스테파노: 당해도 싸, 형!
+L2_2208	SID_W_CR_21_B6_HIT_4	스테파노: 치즈 같은 자식!
+L2_2209	SID_W_CR_21_B6_HIT_5	스테파노: 하하하!
+L2_2210	SID_W_CR_21_EM_FAILURE1_0	반장: 그만하게, 경관! 자네가 일을 더 망치기 전에 다른 팀을 보내겠어!
+L2_2211	SID_W_CR_21_EM_FAILURE1_1	반장: 비키게, 경관, 전문가가 가는 중이야! 자넨 그 차를 감당 못 해!
+L2_2212	SID_W_CR_21_EM_FAILURE1_2	반장: 자넨 여기서 제동이야, 경관. 지원 병력이 가고 있네.
+L2_2213	SID_W_CR_21_EM_FAILURE2_0	반장: 잘 들이받았네, 경관, 하지만 충분하진 않아. 여기부턴 다른 사람에게 맡기겠네.
+L2_2214	SID_W_CR_21_EM_FAILURE2_1	반장: 잘했네, 경관, 하지만 이제 전문가들을 투입하겠어. 마무리는 그들이 할 거야.
+L2_2215	SID_W_CR_21_EM_FAILURE2_2	반장: 나쁘지 않아, 경관, 하지만 이제 물러나고 여기부턴 우리에게 맡기게.
+L2_2216	SID_W_CR_21_EM_SUCCESS_0	반장: 잘했네, 경관! 나라도 그보단 잘 못 했을 거야. 이제 스테파노를 연행하겠네.
+L2_2217	SID_W_CR_21_EM_INSTRUCTIONS_0	반장: 스테파노가 지금 이 순간에도 일을 벌이고 있어, 어서 가게!
+L2_2218	SID_W_CR_21_EM_INSTRUCTIONS_1	반장: 스테파노가 자기 형을 쫓고 있어! 막아야 해!
+L2_2219	SID_W_CR_22_EM_FAILURE1_0	반장: 차를 세워도 돼. 신호를 놓쳤어.
+L2_2220	SID_W_CR_22_EM_FAILURE1_1	반장: 안 돼! 신호를 놓쳤어! 근처에도 못 갔는데.
+L2_2221	SID_W_CR_22_EM_FAILURE1_2	반장: 오늘은 여기까지네, 경관. 신호가 사라졌어.
+L2_2222	SID_W_CR_22_EM_FAILURE2_0	반장: 워, 아까웠어! 거의 잡을 뻔했는데! 장비를 조정하고 다시 해 보세!
+L2_2223	SID_W_CR_22_EM_FAILURE2_1	반장: 아, 잡았다가 놓쳤어! 그래도 점점 가까워지고 있어. 이번 건은 해낼 수 있을 것 같네.
+L2_2224	SID_W_CR_22_EM_FAILURE2_2	반장: 아슬아슬했어, 진짜 스릴 넘쳤지. 아직 신호를 추적할 수 있으니 다시 해 보게.
+L2_2225	SID_W_CR_22_EM_INSTRUCTIONS_0	반장: 지금 신호가 약하니 지체할 시간이 없어. 빨리 흔적을 따라가게!
+L2_2226	SID_W_CR_22_EM_INSTRUCTIONS_1	반장: 좋아, 이제 잡힌다, 신호가 세졌어. 서쪽 어딘가에서 오고 있네.
+L2_2227	SID_W_CR_22_EM_INSTRUCTIONS_2	반장: 이런, 그건 라디오 채널이었나 봐. 미안하네. 동쪽이야, 빨리!
+L2_2228	SID_W_CR_22_EM_INSTRUCTIONS_3	반장: 그래, 이거야, 이 근처 어딘가에 있어.
+L2_2229	SID_W_CR_22_EM_SUCCESS_0	반장: 잡았다! 지금쯤 도착했겠지! 어? 여긴 그 아파트 앞 아닌가? 저 문에서 나오는 건 누구지! 스테파노잖아! 자기 형한테 장난 전화를 걸고 있었어!
+L2_2230	SID_W_CR_22_EM_SUCCESS_1	반장: 잡았다! 지금쯤 도착했겠지! 잠깐! 스테파노잖아! 자기 형한테 장난 전화를 걸고 있었어!
+L2_2231	SID_W_CR_23_EM_FAILURE1_0	반장: 아직 범인이 여럿 남았네, 경관. 이래선 안 되겠어, 당장 지원을 부르겠네.
+L2_2232	SID_W_CR_23_EM_FAILURE1_1	반장: 일부러 용의자들을 놓아주는 건가, 경관? 이걸 마무리할 다른 사람을 보내겠어.
+L2_2233	SID_W_CR_23_EM_FAILURE1_2	반장: 안 돼, 이래선 안 되네, 경관. 다른 사람에게 맡기겠어. 자넨 차 세우고 멈추게.
+L2_2234	SID_W_CR_23_EM_FAILURE2_0	반장: 나쁘지 않아, 경관, 애쓰는 건 아네. 하지만 비켜서고 여기부턴 우리에게 맡기게.
+L2_2235	SID_W_CR_23_EM_FAILURE2_1	반장: 잘했네, 경관, 하지만 마무리할 다른 팀을 보내겠어.
+L2_2236	SID_W_CR_23_EM_FAILURE2_2	반장: 잘하긴 했지만 아직 풀려 있는 용의자들이 있네, 경관. 여기부턴 내가 맡지.
+L2_2237	SID_W_CR_23_EM_INSTRUCTIONS_0	반장: 저 영화배우들을 쫓아가서, 법은 그들에게도 적용된다는 걸 보여 주게!
+L2_2238	SID_W_CR_23_EM_SUCCESS_0	반장: 뛰어난 활약이었네, 경관! 용의자 전원 체포! 워싱턴은 자네 같은 경관이 있어 자랑스럽네!
+L2_2239	SID_W_CR_24_EM_FAILURE_0	사장: 너 회의에 빠졌어. 난 화나면 이렇게 말해.
+L2_2240	SID_W_CR_24_EM_FAILURE_1	사장: 이봐 꼬마, 회의에 빠졌더군. 네가 이미 아는 것 말고 내가 무슨 말을 하겠냐?
+L2_2241	SID_W_CR_24_EM_FAILURE_2	사장: 랑데부를 놓쳤어. 난 프랑스어도 못 하는데 말이야.
+L2_2242	SID_W_CR_24_EM_INSTRUCTIONS_0	사장: 근사한 모자를 써, 꼬마. 파티를 덮칠 시간이야.
+L2_2243	SID_W_CR_24_EM_SUCCESS_0	사장: 훌륭해. 자, 저기 잘나가는 제작자가 있고, 저건... 잠깐. 스테파노잖아! 스테파노가 왜 잘나가는 제작자랑 같이 있지?
+L2_2244	SID_W_CR_25_B1_CUSTOM_0	마이클: 스테파노? 네가 여기서 뭐 해? 난 만나기로 한 사람이...
+L2_2245	SID_W_CR_25_B1_CUSTOM_1	마이클: 아, 그래.
+L2_2246	SID_W_CR_25_B1_CUSTOM_2	마이클: 뭐? 너도 그 사람이랑 거래 중이야?
+L2_2247	SID_W_CR_25_B1_CUSTOM_3	마이클: 내가 바보였어. 우린 당한 거야.
+L2_2248	SID_W_CR_25_B6_CRASH_0	스테파노: 아아! 우리 늦겠어!
+L2_2249	SID_W_CR_25_B6_CRASH_1	스테파노: 아야!
+L2_2250	SID_W_CR_25_B6_CRASH_2	스테파노: 야! 치즈 조심해!
+L2_2251	SID_W_CR_25_B6_CRASH_3	스테파노: 너 진짜 이 일로 돈 받냐?
+L2_2252	SID_W_CR_25_B6_CRASH_4	스테파노: 아아아!
+L2_2253	SID_W_CR_25_B6_CRASH_5	스테파노: 아프잖아!
+L2_2254	SID_W_CR_25_B6_CUSTOM_0	스테파노: 이봐 마이클, 형이 여기서 뭐 해? 난 잘나가는 제작자를 만나는 줄 알았는데.
+L2_2255	SID_W_CR_25_B6_CUSTOM_1	스테파노: 이봐 마이클, 형이 여기서 뭐 해?
+L2_2256	SID_W_CR_25_B6_CUSTOM_2	스테파노: 잘나가는 제작자!
+L2_2257	SID_W_CR_25_B6_CUSTOM_3	스테파노: 뭐, 나도 그래.
+L2_2258	SID_W_CR_25_B6_CUSTOM_4	스테파노: 그 잘나가는 제작자 놈 속을 치즈로 꽉 채워 주자고.
+L2_2259	SID_W_CR_25_B6_FAILURE_0	스테파노: 너무 오래 걸려. 어차피 그 제작자는 벌써 갔을 거야.
+L2_2260	SID_W_CR_25_B6_FAILURE_1	스테파노: 급했는데, 네가 너무 꾸물대서 이젠 상관도 없어.
+L2_2261	SID_W_CR_25_B6_FAILURE_2	스테파노: 차 세워, 이젠 소용없어. 그 잘나가는 제작자는 분명 벌써 갔어.
+L2_2262	SID_W_CR_25_B6_INSTRUCTIONS_0	스테파노: 안녕, 낯이 익네. 그 잘나가는 제작자의 운전사야? 아무튼 날 데려다줘. 분명 기다리고 있을 거야.
+L2_2263	SID_W_CR_25_B6_JUMP_0	스테파노: 야호!
+L2_2264	SID_W_CR_25_B6_JUMP_1	스테파노: 우후!
+L2_2265	SID_W_CR_25_B6_JUMP_2	스테파노: 우후!
+L2_2266	SID_W_CR_25_B6_SPEED_0	스테파노: 그래! 그 제작자는 성미가 급해.
+L2_2267	SID_W_CR_25_B6_SPEED_1	스테파노: 좋아, 우린 급하거든.
+L2_2268	SID_W_CR_25_B6_SPEED_2	스테파노: 운전 끝내주는데.
+L2_2269	SID_W_CR_25_B6_SPEED_3	스테파노: 빠르다!
+L2_2270	SID_W_CR_25_B6_SPEED_4	스테파노: 널 영화에 출연시켜야겠어.
+L2_2271	SID_W_CR_25_B6_SPEED_5	스테파노: 지체할 시간 없어!
+L2_2272	SID_W_CR_26_B7_BEINGHIT_0	잘나가는 제작자: 날 내버려 둬!
+L2_2273	SID_W_CR_26_B7_BEINGHIT_1	잘나가는 제작자: 이봐, 썩 꺼져!
+L2_2274	SID_W_CR_26_B7_BEINGHIT_2	잘나가는 제작자: 멈춰! 필름 다 망가지잖아!
+L2_2275	SID_W_CR_26_B7_BEINGHIT_3	잘나가는 제작자: 내가 너한테 뭘 어쨌다고?
+L2_2276	SID_W_CR_26_B7_BEINGHIT_4	잘나가는 제작자: 가까이 오지 마!
+L2_2277	SID_W_CR_26_B7_BEINGHIT_5	잘나가는 제작자: 나한테서 떨어져!
+L2_2278	SID_W_CR_26_B7_CUSTOM_0	잘나가는 제작자: 나한테서 떨어지라고, 이 카우보이야!
+L2_2279	SID_W_CR_26_B7_HIT_0	잘나가는 제작자: 떨어져, 안 그럼 박살 난다!
+L2_2280	SID_W_CR_26_B7_HIT_1	잘나가는 제작자: 네가 상관할 바 아니야!
+L2_2281	SID_W_CR_26_B7_HIT_2	잘나가는 제작자: 나한테 까분 대가다!
+L2_2282	SID_W_CR_26_B7_HIT_3	잘나가는 제작자: 꺼져!
+L2_2283	SID_W_CR_26_B7_HIT_4	잘나가는 제작자: 이거나 받아라!
+L2_2284	SID_W_CR_26_B7_HIT_5	잘나가는 제작자: 꼴좋다!
+L2_2285	SID_W_CR_26_EM_FAILURE1_0	사장: 형편없었어, 꼬마. 잘나가는 제작자가 필름을 갖고 달아나게 놔뒀잖아.
+L2_2286	SID_W_CR_26_EM_FAILURE1_1	사장: 미안하지만 꼬마, 잘나가는 제작자가 필름을 갖고 튀었어. 그놈 차는 프로레슬러보다 더 많이 얻어맞아야 했는데.
+L2_2287	SID_W_CR_26_EM_FAILURE1_2	사장: 잘 들어 꼬마, 잘나가는 제작자가 필름을 갖고 달아나기 전에 막아야 해. 안전벨트 매고 다시 해 봐.
+L2_2288	SID_W_CR_26_EM_SUCCESS_0	사장: 운전 좋았어 꼬마, 잡았구나. 내 사무실에서 보자.
